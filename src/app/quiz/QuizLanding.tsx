@@ -72,8 +72,8 @@ export default function QuizLanding() {
 
       <div className="space-y-5 max-w-prose mb-8">
         <p className="font-serif text-body-lg text-text-secondary/90 leading-article">
-          Seven traditions on one page, cast for you. The Mirror was a glimpse;
-          this goes several rooms deeper &mdash; five axes, six vocabularies, a
+          Eight traditions on one page, cast for you. The Mirror was a glimpse;
+          this goes several rooms deeper &mdash; five axes, eight vocabularies, a
           confidence tier for every mapping &mdash; in about six minutes,
           sixteen questions across four short chambers.
         </p>

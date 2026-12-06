@@ -29,6 +29,8 @@ function shadowLineFor(match: PerSystemMatch, name: string): string {
       return `In the tarot grammar, ${name}'s shadow is the card reversed — the same image read backwards, the light returning through the wrong door.`;
     case "polarity":
       return `In the zodiac, ${name}'s shadow is the opposite sign across the wheel — the axis the sign forgets it belongs to, the half it left behind to become itself.`;
+    case "imbalance":
+      return `In the chakra grammar, ${name}'s shadow is imbalance — the center running too hot or too cold, excess or deficiency circling the one feeling it has not yet metabolized.`;
   }
 }
 
@@ -40,6 +42,7 @@ const SYSTEM_ORDER: SystemId[] = [
   "heros-journey",
   "tarot",
   "astrology",
+  "chakras",
 ];
 
 export default function ShadowReading({ classification }: Props) {

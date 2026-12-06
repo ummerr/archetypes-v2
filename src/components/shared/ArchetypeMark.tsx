@@ -1,4 +1,5 @@
 import ClusterTotem from "@/components/viz/ClusterTotem";
+import ChakraYantra from "@/components/ChakraYantra";
 import { HeroJourneyArchetypeIcon } from "@/components/HeroJourneyArchetypeIcon";
 import { getEnneagramBySlug } from "@/data/enneagram/archetypes";
 import { getMbtiBySlug } from "@/data/mbti/archetypes";
@@ -79,6 +80,8 @@ export default function ArchetypeMark({ system, slug, color, size = 22, title }:
     }
     case "astrology":
       return <GlyphInCircle slug={slug} color={color} size={size} title={title} />;
+    case "chakras":
+      return <ChakraYantra slug={slug} color={color} size={size} strokeWidth={1.4} bare title={title} />;
     default:
       return null;
   }

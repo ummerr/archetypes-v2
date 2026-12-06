@@ -11,6 +11,7 @@ import { ALL_TAROT } from "@/data/tarot/archetypes";
 import { ALL_HEROSJOURNEY } from "@/data/herosjourney/archetypes";
 import { ALL_MBTI } from "@/data/mbti/archetypes";
 import { ALL_ASTROLOGY } from "@/data/astrology/archetypes";
+import { ALL_CHAKRAS } from "@/data/chakras/archetypes";
 import { archetypeDisplayName, systemAccent } from "@/lib/resonance";
 import {
   clustersForArchetype,
@@ -33,6 +34,7 @@ const OPTIONS: Record<SystemId, { slug: string; label: string }[]> = {
   tarot: ALL_TAROT.map((a) => ({ slug: a.slug, label: a.name })),
   "heros-journey": ALL_HEROSJOURNEY.map((a) => ({ slug: a.slug, label: a.name })),
   mbti: ALL_MBTI.map((a) => ({ slug: a.slug, label: `${a.code} — ${a.nickname}` })),
+  chakras: ALL_CHAKRAS.map((a) => ({ slug: a.slug, label: `${a.english} — ${a.name}` })),
   astrology: ALL_ASTROLOGY.map((a) => ({ slug: a.slug, label: a.name })),
 };
 

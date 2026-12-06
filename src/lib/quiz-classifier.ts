@@ -27,6 +27,7 @@ const SYSTEM_IDS: SystemId[] = [
   "heros-journey",
   "tarot",
   "astrology",
+  "chakras",
 ];
 
 const STAGE_ORDER: Stage[] = STAGES;

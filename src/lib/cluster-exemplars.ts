@@ -6,6 +6,7 @@ import { MBTI_EXEMPLARS } from "@/data/mbti/exemplars";
 import { HEROSJOURNEY_EXEMPLARS } from "@/data/herosjourney/exemplars";
 import { TAROT_EXEMPLARS } from "@/data/tarot/exemplars";
 import { ASTROLOGY_EXEMPLARS } from "@/data/astrology/exemplars";
+import { CHAKRA_EXEMPLARS } from "@/data/chakras/exemplars";
 import type { ExemplarSet, ExemplarCultural, ExemplarHistorical } from "@/components/shared/ExemplarsTabs";
 
 const REGISTRY: Record<SystemId, Record<string, ExemplarSet>> = {
@@ -16,6 +17,7 @@ const REGISTRY: Record<SystemId, Record<string, ExemplarSet>> = {
   "heros-journey": HEROSJOURNEY_EXEMPLARS,
   tarot: TAROT_EXEMPLARS,
   astrology: ASTROLOGY_EXEMPLARS,
+  chakras: CHAKRA_EXEMPLARS,
 };
 
 export type AnyExemplar =

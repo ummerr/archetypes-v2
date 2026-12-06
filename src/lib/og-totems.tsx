@@ -1,6 +1,7 @@
 import type { SystemId } from "@/data/resonance";
 import ArcanaGlyph from "@/components/tarot/ArcanaGlyph";
 import { asterismFor } from "@/lib/zodiac-asterisms";
+import { yantraPaths } from "@/lib/chakra-yantras";
 
 const S = 200;
 const HJ_S = 200;
@@ -223,6 +224,26 @@ function astroConstellation(slug: string, color: string): TotemJsx | null {
   );
 }
 
+// Chakra lotus — the same yantra paths as ChakraYantra / ChakraTotemCanvas,
+// drawn at OG scale. Paths are cubic/straight only (Satori-safe).
+function chakraLotus(slug: string, color: string): TotemJsx | null {
+  const paths = yantraPaths(slug);
+  if (!paths) return null;
+  const dense = paths.petals.length > 16;
+  return (
+    <svg width={S} height={S} viewBox="0 0 100 100" fill="none">
+      {paths.petals.map((d, i) => (
+        <path key={`p${i}`} d={d} stroke={color} strokeWidth={dense ? 0.7 : 1} fill={color} fillOpacity={0.08} opacity={0.85} />
+      ))}
+      <path key="hub" d={paths.hub} stroke={color} strokeWidth={1} opacity={0.7} />
+      {paths.figure.map((d, i) => (
+        <path key={`f${i}`} d={d} stroke={color} strokeWidth={1.1} opacity={0.95} />
+      ))}
+      <circle key="bindu" cx={50} cy={50} r={2.4} fill={color} />
+    </svg>
+  );
+}
+
 export function ogTotem(
   system: SystemId,
   slug: string,
@@ -232,6 +253,8 @@ export function ogTotem(
   switch (system) {
     case "astrology":
       return astroConstellation(slug, accent);
+    case "chakras":
+      return chakraLotus(slug, accent);
     case "heros-journey":
       return hjIcons[slug]?.(accent) ?? null;
     case "kwml":

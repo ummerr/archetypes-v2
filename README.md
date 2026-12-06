@@ -1,10 +1,10 @@
 # Maps of the Inner World
 
-A comparative hermeneutic atlas of archetype systems. It sets **seven** vocabularies for the psyche side by side, maps the resonances between them, and — this is the point — grades every cross-system claim with a citation, a dissent, and a confidence tier. It does not argue that these traditions describe one universal psyche; it argues that reading them together is sometimes more illuminating than reading any one alone.
+A comparative hermeneutic atlas of archetype systems. It sets **eight** vocabularies for the psyche side by side, maps the resonances between them, and — this is the point — grades every cross-system claim with a citation, a dissent, and a confidence tier. It does not argue that these traditions describe one universal psyche; it argues that reading them together is sometimes more illuminating than reading any one alone.
 
 Live at [archetypes.ummerr.com](https://archetypes.ummerr.com).
 
-## The seven systems
+## The eight systems
 
 | System | Framework | Count | Shadow grammar |
 |---|---|---|---|
@@ -15,8 +15,9 @@ Live at [archetypes.ummerr.com](https://archetypes.ummerr.com).
 | **Hero's Journey** | Campbell / Vogler — the monomyth | 8 | dramatic mask |
 | **Tarot** | The Major Arcana | 22 | card reversal |
 | **Astrology** | The tropical zodiac | 12 | polarity (opposite sign) |
+| **Chakras** | Tantra (Ṣaṭ-cakra-nirūpaṇa) read through Jung & Judith | 7 | imbalance (excess / deficiency) |
 
-**87 archetypes** in total, drawn together into **20 thematic clusters** by **170 grounded mappings**.
+**94 archetypes** in total, drawn together into **20 thematic clusters** by **187 grounded mappings**.
 
 ## The stance
 
@@ -24,21 +25,23 @@ The map is **weak-hermeneutic**. Apparent convergence between systems is treated
 
 Astrology is held to a deliberately different standard: it is the one system here that makes a falsifiable claim about the sky, that claim has failed every controlled test, and so it is read strictly as *projected psychology* — entering the map through the Golden Dawn's tarot correspondences and the Greene/Rudhyar reading, always tiered and always dissented. See `/astrology/about`.
 
+The Chakras carry a different caution: they come from living tantric traditions, and the seven-chakra body is a Western composite — one 1577 text via Woodroffe (1919), Jung's 1932 Kundalini seminar, a 1970s rainbow, and Judith's developmental psychology (1987–96). They enter the map as that composite, every link dissented as a translation. See `/chakras/about`.
+
 The full account of how the map was built — an eleven-mission research pipeline, adversarial review, the counter-canon and shadow-structure corrections — lives at `/about/methodology` and in `research/00-pipeline.md`.
 
 ## Surfaces
 
 - **Per-system pages** — `/<system>`, `/<system>/about`, `/<system>/archetype/[slug]`, each with a bespoke visual dialect (see `DESIGN.md`).
 - **Atlas** — `/atlas` — the cross-system resonance constellation, cluster pages, contested-mapping debates, and shared exemplars.
-- **Reading** — `/quiz` — a ~30-minute cast that places you across all seven systems from a single vector; nothing is stored, the reading lives in its URL.
+- **Reading** — `/quiz` — a ~30-minute cast that places you across all eight systems from a single vector; nothing is stored, the reading lives in its URL.
 - **Mirror** — `/mirror` — a twelve-choice cross-system snapshot.
 - **Today** — `/today` — a daily archetype draw for the collective.
 - **Index** — `/archetypes` — every figure across every system, filterable.
-- **About** — methodology, bibliography, counter-canon, and the six theories of shadow the map refuses to flatten.
+- **About** — methodology, bibliography, counter-canon, and the seven theories of shadow the map refuses to flatten.
 
 ## Design
 
-Each system speaks its own visual **dialect** grounded in what the system is *for* — KWML's platonic solids, Jungian organic forms, Enneagram instruments, MBTI cognitive geometry, Tarot arcana, Hero's Journey myth-lines, and Astrology's constellation figures — while sharing one grammar (stroke primacy, one accent per archetype, a 5.5–6s breath, four motion primitives). Iconography parity across every surface is enforced by the `design-audit` skill. The full constitution is in `DESIGN.md`.
+Each system speaks its own visual **dialect** grounded in what the system is *for* — KWML's platonic solids, Jungian organic forms, Enneagram instruments, MBTI cognitive geometry, Tarot arcana, Hero's Journey myth-lines, Astrology's constellation figures, and the Chakras' lotus yantras — while sharing one grammar (stroke primacy, one accent per archetype, a 5.5–6s breath, four motion primitives). Iconography parity across every surface is enforced by the `design-audit` skill. The full constitution is in `DESIGN.md`.
 
 **Typography** — Cormorant Garamond (serif), Supreme (sans), Space Mono (mono). **Palette** — warm-black canvas `#06060A`, gold accent `#D4AF37`, per-system and per-cluster accent hues.
 

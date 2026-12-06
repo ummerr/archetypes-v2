@@ -19,7 +19,8 @@ export type ShadowGrammar =
   | "stack-inversion"
   | "mirror"
   | "reversal"
-  | "polarity";
+  | "polarity"
+  | "imbalance";
 
 // A discrete archetype position in feature-vectors.json.
 export interface ArchetypeFeatureVector {

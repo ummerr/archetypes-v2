@@ -5,7 +5,7 @@ import IndexView from "./IndexView";
 export const metadata = buildPageMetadata({
   title: "All Archetypes — Index",
   description:
-    "Eighty-seven archetypes across seven systems - Jungian, Enneagram, KWML, Myers-Briggs, Hero's Journey, Tarot, and Astrology. Browse, group, and search the whole field.",
+    "Ninety-four archetypes across eight systems - Jungian, Enneagram, KWML, Myers-Briggs, Hero's Journey, Tarot, Astrology, and the Chakras. Browse, group, and search the whole field.",
   path: "/archetypes",
 });
 

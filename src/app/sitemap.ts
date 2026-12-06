@@ -8,6 +8,7 @@ import { ALL_TAROT } from "@/data/tarot/archetypes";
 import { ALL_HEROSJOURNEY } from "@/data/herosjourney/archetypes";
 import { ALL_MBTI } from "@/data/mbti/archetypes";
 import { ALL_ASTROLOGY } from "@/data/astrology/archetypes";
+import { ALL_CHAKRAS } from "@/data/chakras/archetypes";
 import { CLUSTERS } from "@/data/resonance";
 import { getContestedEntries, debateSlugFor } from "@/lib/resonance";
 import { META_DEBATES } from "@/data/debates";
@@ -22,6 +23,7 @@ const SYSTEM_SLUGS: Record<string, SlugRecord[]> = {
   "heros-journey": ALL_HEROSJOURNEY,
   mbti: ALL_MBTI,
   astrology: ALL_ASTROLOGY,
+  chakras: ALL_CHAKRAS,
 };
 
 const SYSTEMS_WITH_ABOUT = new Set([
@@ -32,6 +34,7 @@ const SYSTEMS_WITH_ABOUT = new Set([
   "heros-journey",
   "mbti",
   "astrology",
+  "chakras",
 ]);
 
 export default function sitemap(): MetadataRoute.Sitemap {

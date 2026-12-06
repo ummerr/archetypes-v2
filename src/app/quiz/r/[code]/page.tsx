@@ -42,7 +42,7 @@ export async function generateMetadata(
     ...buildPageMetadata({
       title,
       description:
-        "A cross-system reading in seven traditions. Nothing stored, nothing sent — the reading lives in its URL.",
+        "A cross-system reading in eight traditions. Nothing stored, nothing sent — the reading lives in its URL.",
       path: `/quiz/r/${code}`,
       ogImage: absoluteUrl(`/api/og/reading?r=${encodeURIComponent(code)}`),
     }),

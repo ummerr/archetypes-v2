@@ -159,6 +159,17 @@
             "system": "tarot",
             "argument": "By the Golden Dawn attribution Aries is the Emperor, routing it to the Sovereign rather than the Warrior."
           }
+        },
+        {
+          "system": "chakras",
+          "slug": "manipura",
+          "note": "Will, agency, fire — the solar plexus is purposeful action in the body.",
+          "strength": "primary",
+          "confidence": "strong",
+          "primarySourceCitation": "Judith, Wheels of Life (1987)",
+          "scholarlyCitation": "Jung, The Psychology of Kundalini Yoga (1932 seminar; ed. Shamdasani, 1996)",
+          "dissent": "The psychological reading of the chakras is a 20th-century Western overlay — Jung (1932) and Judith (1987/1996) grafted depth and developmental psychology onto a tantric meditation map; the resemblance is a deliberate translation, not independent convergence.",
+          "adversarialNote": "Jung read manipura less as disciplined will than as the place of the passions — being seized by emotion, which is the Warrior's shadow, not its fullness."
         }
       ]
     },
@@ -261,6 +272,16 @@
           "primarySourceCitation": "Greene, The Astrology of Fate (1984)",
           "scholarlyCitation": "Tarnas, Prometheus the Awakener (1995)",
           "dissent": "Astrology's sign-claims fail controlled testing (Carlson, Nature 1985); read here as projected psychology, not celestial fact."
+        },
+        {
+          "system": "chakras",
+          "slug": "ajna",
+          "note": "Vision, insight, symbolic sight — Judith's 'archetypal identity' sits at the third eye.",
+          "strength": "primary",
+          "confidence": "strong",
+          "primarySourceCitation": "Judith, Eastern Body, Western Mind (1996)",
+          "scholarlyCitation": "Jung, The Psychology of Kundalini Yoga (1932 seminar; ed. Shamdasani, 1996)",
+          "dissent": "The psychological reading of the chakras is a 20th-century Western overlay — Jung (1932) and Judith (1987/1996) grafted depth and developmental psychology onto a tantric meditation map; the resemblance is a deliberate translation, not independent convergence."
         }
       ]
     },
@@ -343,6 +364,26 @@
           "primarySourceCitation": "Rudhyar, The Astrology of Personality (1936)",
           "scholarlyCitation": "Greene, The Astrology of Fate (1984)",
           "dissent": "Astrology's sign-claims fail controlled testing (Carlson, Nature 1985); read here as projected psychology, not celestial fact."
+        },
+        {
+          "system": "chakras",
+          "slug": "svadhisthana",
+          "note": "Desire, pleasure, sensuality — the sacral center is eros in its plainest bodily register.",
+          "strength": "primary",
+          "confidence": "strong",
+          "primarySourceCitation": "Judith, Wheels of Life (1987)",
+          "scholarlyCitation": "Judith, Eastern Body, Western Mind (1996)",
+          "dissent": "The psychological reading of the chakras is a 20th-century Western overlay — Jung (1932) and Judith (1987/1996) grafted depth and developmental psychology onto a tantric meditation map; the resemblance is a deliberate translation, not independent convergence."
+        },
+        {
+          "system": "chakras",
+          "slug": "anahata",
+          "note": "The heart as love beyond appetite — eros refined into relation, the Lover's mature form.",
+          "strength": "secondary",
+          "confidence": "moderate",
+          "primarySourceCitation": "Judith, Eastern Body, Western Mind (1996)",
+          "scholarlyCitation": "Campbell, The Mythic Image (1974)",
+          "dissent": "The psychological reading of the chakras is a 20th-century Western overlay — Jung (1932) and Judith (1987/1996) grafted depth and developmental psychology onto a tantric meditation map; the resemblance is a deliberate translation, not independent convergence."
         }
       ]
     },
@@ -423,6 +464,27 @@
           "primarySourceCitation": "Greene, The Astrology of Fate (1984)",
           "scholarlyCitation": "Rudhyar, The Astrology of Personality (1936)",
           "dissent": "Astrology's sign-claims fail controlled testing (Carlson, Nature 1985); read here as projected psychology, not celestial fact."
+        },
+        {
+          "system": "chakras",
+          "slug": "muladhara",
+          "note": "Judith's window for the root — womb to twelve months — is Erikson's trust vs. mistrust: the Innocent's founding question, posed to the body.",
+          "strength": "secondary",
+          "confidence": "speculative",
+          "primarySourceCitation": "Judith, Eastern Body, Western Mind (1996)",
+          "scholarlyCitation": "Erikson, Childhood and Society (1950)",
+          "dissent": "The psychological reading of the chakras is a 20th-century Western overlay — Jung (1932) and Judith (1987/1996) grafted depth and developmental psychology onto a tantric meditation map; the resemblance is a deliberate translation, not independent convergence."
+        },
+        {
+          "system": "chakras",
+          "slug": "sahasrara",
+          "note": "Earned innocence at the crown — union after the whole ascent, the trust of the root returned at the top of the column.",
+          "strength": "secondary",
+          "confidence": "contested",
+          "primarySourceCitation": "Judith, Wheels of Life (1987)",
+          "scholarlyCitation": "Wilber, 'The Pre/Trans Fallacy' (1980)",
+          "dissent": "Wilber's pre/trans fallacy is the exact warning: confusing pre-personal fusion (the infant) with trans-personal union (the crown) is the error this mapping invites.",
+          "adversarialNote": "The tantric texts do not describe sahasrara as a return to anything; it is the dissolution of the individual who could have been innocent."
         }
       ]
     },
@@ -663,6 +725,16 @@
             "system": "tarot",
             "argument": "Golden Dawn attribution (Cancer=Chariot) reads the sign as armored will, placing it nearer the Warrior."
           }
+        },
+        {
+          "system": "chakras",
+          "slug": "anahata",
+          "note": "Compassion and its shadow — Judith's heart in excess is codependency, the Caregiver's martyr trap almost word for word.",
+          "strength": "primary",
+          "confidence": "strong",
+          "primarySourceCitation": "Judith, Eastern Body, Western Mind (1996)",
+          "scholarlyCitation": "Judith, Wheels of Life (1987)",
+          "dissent": "The psychological reading of the chakras is a 20th-century Western overlay — Jung (1932) and Judith (1987/1996) grafted depth and developmental psychology onto a tantric meditation map; the resemblance is a deliberate translation, not independent convergence."
         }
       ]
     },
@@ -817,6 +889,26 @@
           "confidence": "moderate",
           "primarySourceCitation": "Golden Dawn, Book T (c. 1888); Waite, Pictorial Key to the Tarot (1910)",
           "dissent": "The Jungian reading of the signs is a 20th-century retrofit — Rudhyar (1936) and Greene grafted Jung onto a divinatory frame; the resemblance is borrowed vocabulary, not independent convergence."
+        },
+        {
+          "system": "chakras",
+          "slug": "svadhisthana",
+          "note": "Judith pairs sexuality and creativity in the sacral center — the generative water out of which things are made.",
+          "strength": "secondary",
+          "confidence": "moderate",
+          "primarySourceCitation": "Judith, Wheels of Life (1987)",
+          "scholarlyCitation": "Judith, Eastern Body, Western Mind (1996)",
+          "dissent": "The psychological reading of the chakras is a 20th-century Western overlay — Jung (1932) and Judith (1987/1996) grafted depth and developmental psychology onto a tantric meditation map; the resemblance is a deliberate translation, not independent convergence."
+        },
+        {
+          "system": "chakras",
+          "slug": "vishuddha",
+          "note": "Judith's 'creative identity' — the throat as the center where inner life takes communicable form.",
+          "strength": "secondary",
+          "confidence": "moderate",
+          "primarySourceCitation": "Judith, Eastern Body, Western Mind (1996)",
+          "scholarlyCitation": "Jung, The Psychology of Kundalini Yoga (1932 seminar; ed. Shamdasani, 1996)",
+          "dissent": "The psychological reading of the chakras is a 20th-century Western overlay — Jung (1932) and Judith (1987/1996) grafted depth and developmental psychology onto a tantric meditation map; the resemblance is a deliberate translation, not independent convergence."
         }
       ]
     },
@@ -881,6 +973,17 @@
           "primarySourceCitation": "Rudhyar, The Astrology of Personality (1936)",
           "scholarlyCitation": "Greene, The Astrology of Fate (1984)",
           "dissent": "Astrology's sign-claims fail controlled testing (Carlson, Nature 1985); read here as projected psychology, not celestial fact."
+        },
+        {
+          "system": "chakras",
+          "slug": "muladhara",
+          "note": "The root as tribal belonging — the right to be here, secured by the group that keeps one alive.",
+          "strength": "primary",
+          "confidence": "moderate",
+          "primarySourceCitation": "Judith, Wheels of Life (1987)",
+          "scholarlyCitation": "Judith, Eastern Body, Western Mind (1996)",
+          "dissent": "The psychological reading of the chakras is a 20th-century Western overlay — Jung (1932) and Judith (1987/1996) grafted depth and developmental psychology onto a tantric meditation map; the resemblance is a deliberate translation, not independent convergence.",
+          "adversarialNote": "In the tantric source muladhara is not a social center at all; it is the seat of the sleeping kundalini and the earth-element. 'Tribe' is Judith's (and Caroline Myss's) addition."
         }
       ]
     },
@@ -1136,6 +1239,17 @@
           "strength": "secondary",
           "confidence": "moderate",
           "note": "Ne/Fi - enthusiastic awakener"
+        },
+        {
+          "system": "chakras",
+          "slug": "vishuddha",
+          "note": "The call is a sound — vishuddha is the center of vibration, and the Herald is a voice that disrupts.",
+          "strength": "secondary",
+          "confidence": "speculative",
+          "primarySourceCitation": "Judith, Wheels of Life (1987)",
+          "scholarlyCitation": "Campbell, The Mythic Image (1974)",
+          "dissent": "The psychological reading of the chakras is a 20th-century Western overlay — Jung (1932) and Judith (1987/1996) grafted depth and developmental psychology onto a tantric meditation map; the resemblance is a deliberate translation, not independent convergence.",
+          "adversarialNote": "The Herald is a dramatic function in someone else's story; the throat chakra is a capacity of one's own body. Matching them on 'voice' alone is thin."
         }
       ]
     },
@@ -1326,6 +1440,26 @@
           "confidence": "strong",
           "primarySourceCitation": "Golden Dawn, Book T (c. 1888); Waite, Pictorial Key to the Tarot (1910)",
           "dissent": "The Jungian reading of the signs is a 20th-century retrofit — Rudhyar (1936) and Greene grafted Jung onto a divinatory frame; the resemblance is borrowed vocabulary, not independent convergence."
+        },
+        {
+          "system": "chakras",
+          "slug": "anahata",
+          "note": "The bridge of the column — three centers below, three above; Jung placed the first glimpse of the Self here.",
+          "strength": "secondary",
+          "confidence": "speculative",
+          "primarySourceCitation": "Jung, The Psychology of Kundalini Yoga (1932 seminar; ed. Shamdasani, 1996)",
+          "scholarlyCitation": "Judith, Eastern Body, Western Mind (1996)",
+          "dissent": "The psychological reading of the chakras is a 20th-century Western overlay — Jung (1932) and Judith (1987/1996) grafted depth and developmental psychology onto a tantric meditation map; the resemblance is a deliberate translation, not independent convergence."
+        },
+        {
+          "system": "chakras",
+          "slug": "sahasrara",
+          "note": "The thousand-petalled lotus as the end of the ascent — kundalini united with consciousness.",
+          "strength": "primary",
+          "confidence": "moderate",
+          "primarySourceCitation": "Avalon (Woodroffe), The Serpent Power (1919)",
+          "scholarlyCitation": "Jung, The Psychology of Kundalini Yoga (1932 seminar; ed. Shamdasani, 1996)",
+          "dissent": "Jung himself refused this equation: sahasrara, he said, is beyond experience and has no psychological content — there is no one left to be integrated."
         }
       ]
     },
@@ -1396,6 +1530,16 @@
           "confidence": "moderate",
           "primarySourceCitation": "Golden Dawn, Book T (c. 1888); Waite, Pictorial Key to the Tarot (1910)",
           "dissent": "Precession has pulled the tropical signs ~24° off the constellations, so sidereal (Vedic) practice already disputes what sign this is."
+        },
+        {
+          "system": "chakras",
+          "slug": "vishuddha",
+          "note": "The throat as transmission — the word that carries what was learned below to someone who needs it.",
+          "strength": "secondary",
+          "confidence": "speculative",
+          "primarySourceCitation": "Judith, Wheels of Life (1987)",
+          "scholarlyCitation": "Judith, Eastern Body, Western Mind (1996)",
+          "dissent": "The psychological reading of the chakras is a 20th-century Western overlay — Jung (1932) and Judith (1987/1996) grafted depth and developmental psychology onto a tantric meditation map; the resemblance is a deliberate translation, not independent convergence."
         }
       ]
     },
@@ -1465,6 +1609,16 @@
           "confidence": "moderate",
           "primarySourceCitation": "Greene, The Astrology of Fate (1984)",
           "dissent": "The Jungian reading of the signs is a 20th-century retrofit — Rudhyar (1936) and Greene grafted Jung onto a divinatory frame; the resemblance is borrowed vocabulary, not independent convergence."
+        },
+        {
+          "system": "chakras",
+          "slug": "manipura",
+          "note": "Judith's window — eighteen months to four years — is autonomy vs. shame: the will proving itself before it knows what it is for.",
+          "strength": "secondary",
+          "confidence": "moderate",
+          "primarySourceCitation": "Judith, Eastern Body, Western Mind (1996)",
+          "scholarlyCitation": "Erikson, Childhood and Society (1950)",
+          "dissent": "The psychological reading of the chakras is a 20th-century Western overlay — Jung (1932) and Judith (1987/1996) grafted depth and developmental psychology onto a tantric meditation map; the resemblance is a deliberate translation, not independent convergence."
         }
       ]
     },
@@ -1556,6 +1710,26 @@
           "primarySourceCitation": "Golden Dawn, Book T (c. 1888); Waite, Pictorial Key to the Tarot (1910)",
           "scholarlyCitation": "Greene, The Astrology of Fate (1984)",
           "dissent": "Precession has pulled the tropical signs ~24° off the constellations, so sidereal (Vedic) practice already disputes what sign this is."
+        },
+        {
+          "system": "chakras",
+          "slug": "ajna",
+          "note": "Dream, image, active imagination — the third eye is where the inner world becomes visible as a place.",
+          "strength": "secondary",
+          "confidence": "moderate",
+          "primarySourceCitation": "Jung, The Psychology of Kundalini Yoga (1932 seminar; ed. Shamdasani, 1996)",
+          "scholarlyCitation": "Judith, Eastern Body, Western Mind (1996)",
+          "dissent": "The psychological reading of the chakras is a 20th-century Western overlay — Jung (1932) and Judith (1987/1996) grafted depth and developmental psychology onto a tantric meditation map; the resemblance is a deliberate translation, not independent convergence."
+        },
+        {
+          "system": "chakras",
+          "slug": "sahasrara",
+          "note": "The dissolution of form — the crown is the place beyond the column, where the self that travelled it no longer holds.",
+          "strength": "secondary",
+          "confidence": "moderate",
+          "primarySourceCitation": "Avalon (Woodroffe), The Serpent Power (1919)",
+          "scholarlyCitation": "Jung, The Psychology of Kundalini Yoga (1932 seminar; ed. Shamdasani, 1996)",
+          "dissent": "The psychological reading of the chakras is a 20th-century Western overlay — Jung (1932) and Judith (1987/1996) grafted depth and developmental psychology onto a tantric meditation map; the resemblance is a deliberate translation, not independent convergence."
         }
       ]
     }
@@ -1607,6 +1781,7 @@
     "mbti": "Most psychometrically contested system here. Type-stability across retests weaker than the system implies; corporate use widely criticized. Retained for pedagogical accessibility as a doorway to Jung's four functions.",
     "heros-journey": "Sustained folklorist critique (Dundes, Toelken, Ellwood) of universality-by-cherry-picking. Campbell's Jungian credentials contested (Segal, Rensma, IAJS). Vogler's flexible-function framing preferred over character-type framing. Murdock's Heroine's Journey (1990) at /about/counter-canon as first-class parallel.",
     "tarot": "Jung wrote essentially nothing on Tarot - one 1933 aside and a single experiment he reported as failed. 'Jungian Tarot' is a 1970–87 American retrofit (Gray, Nichols, Pollack, Arrien). Cardinality mismatches preclude principled 1-to-1 mapping. Pollack later complicated her own Jungian framing as a trans author.",
-    "astrology": "Astrology is the only system here that makes an empirical claim about the sky, and that claim has failed every controlled test — Carlson's Nature double-blind (1985), Dean & Kelly's time-twins (2003), the collapsed Mars effect. Its Jungian vocabulary is a 20th-century retrofit (Rudhyar 1936, Greene 1976) grafted onto a divinatory tradition Jung himself read as projected psychology, never celestial fact; even Tarnas, its most rigorous modern defender, found no signal in the signs and staked everything on the planets. And the zodiac's own house is divided: precession has pulled the tropical signs ~24° off the constellations, so sidereal practitioners already disagree about what sign you are."
+    "astrology": "Astrology is the only system here that makes an empirical claim about the sky, and that claim has failed every controlled test — Carlson's Nature double-blind (1985), Dean & Kelly's time-twins (2003), the collapsed Mars effect. Its Jungian vocabulary is a 20th-century retrofit (Rudhyar 1936, Greene 1976) grafted onto a divinatory tradition Jung himself read as projected psychology, never celestial fact; even Tarnas, its most rigorous modern defender, found no signal in the signs and staked everything on the planets. And the zodiac's own house is divided: precession has pulled the tropical signs ~24° off the constellations, so sidereal practitioners already disagree about what sign you are.",
+    "chakras": "The seven-chakra body is a Western composite, not a tantric given. The Ṣaṭ-cakra-nirūpaṇa (1577) is one text among many — Śaiva and Buddhist sources count four, five, six, nine or more centers — and it reached the West through Woodroffe's 1919 translation, Theosophy (Leadbeater, 1927), and Jung's 1932 seminar. The rainbow colors date to the 1970s (Leland, Rainbow Body, 2016); the 'rights', 'demons' and developmental ages are Judith's 1987–96 synthesis of Erikson and Reich. What remains is a body-based vocabulary that the other systems lack — and an appropriation question it cannot fully answer."
   }
 }

@@ -9,6 +9,7 @@ import { ALL_HEROSJOURNEY } from "@/data/herosjourney/archetypes";
 import { ALL_TAROT } from "@/data/tarot/archetypes";
 import { ALL_MBTI } from "@/data/mbti/archetypes";
 import { ALL_ASTROLOGY } from "@/data/astrology/archetypes";
+import { ALL_CHAKRAS } from "@/data/chakras/archetypes";
 import { systemAccent } from "@/lib/resonance";
 import type { SystemId } from "@/data/resonance";
 
@@ -62,6 +63,11 @@ function lookup(system: SystemId, slug: string): Card | null {
       const a = ALL_ASTROLOGY.find((x) => x.slug === slug);
       if (!a) return null;
       return { eyebrow: `Zodiac · ${a.dates}`, title: a.name, subtitle: truncate(a.description, 180), accent: a.accentColor ?? fallback, symbol: a.glyph, motto: a.motto };
+    }
+    case "chakras": {
+      const a = ALL_CHAKRAS.find((x) => x.slug === slug);
+      if (!a) return null;
+      return { eyebrow: `Chakra ${a.order} · ${a.name}`, title: a.english, subtitle: truncate(a.description, 180), accent: a.accentColor ?? fallback, motto: a.motto };
     }
     default:
       return null;

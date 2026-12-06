@@ -163,6 +163,14 @@ export const INDEX_TAGS: Record<Key, IndexTagSet> = {
   "astrology:capricorn": { age: "elder", valence: "mixed", introversion: "inward" },
   "astrology:aquarius": { age: "adult", valence: "mixed", introversion: "outward" },
   "astrology:pisces": { age: "adult", valence: "mixed", introversion: "inward" },
+  // ── Chakras ────────────────────────────────────────────
+  "chakras:muladhara": { age: "child", valence: "light", introversion: "inward" },
+  "chakras:svadhisthana": { age: "child", valence: "bright", introversion: "outward" },
+  "chakras:manipura": { age: "adolescent", valence: "bright", introversion: "outward" },
+  "chakras:anahata": { age: "adult", valence: "light", introversion: "outward" },
+  "chakras:vishuddha": { age: "adult", valence: "bright", introversion: "outward" },
+  "chakras:ajna": { age: "adult", valence: "mixed", introversion: "inward" },
+  "chakras:sahasrara": { age: "elder", valence: "light", introversion: "inward" },
 };
 
 export function tagsFor(systemId: string, slug: string): IndexTagSet {

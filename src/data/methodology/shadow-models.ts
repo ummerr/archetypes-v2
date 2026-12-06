@@ -41,4 +41,10 @@ export const SHADOW_MODELS: ShadowModel[] = [
     body:
       "The zodiac locates a sign's shadow not inside it but across the wheel, in the sign it opposes: Aries in Libra, Taurus in Scorpio, Cancer in Capricorn. Each sign over-develops one half of an axis and disowns the other, so its completion and its shadow are the same absent pole. The grammar is spatial rather than developmental - and, unlike the others, it rests on a system whose empirical claims have not survived testing, so read the axis as a figure of psychological one-sidedness, not a fact about the sky.",
   },
+  {
+    id: "chakras",
+    heading: "Chakras - imbalance around a named affect",
+    body:
+      "Judith gives every chakra two failure modes - deficiency (the center running too cold) and excess (running too hot) - both organized around one 'demon' the center must metabolize: fear at the root, guilt in the sacral, shame in the solar plexus, grief in the heart, lies in the throat, illusion at the brow, attachment at the crown. Structurally it is the nearest cousin to KWML's inflated and deflated poles, but the poles circle an affect rather than an archetype, and the grammar is vertical: one center's deficiency is often compensated by a neighbour's excess. It is also a 1990s psychological overlay on a tantric meditation map, and is read as such.",
+  },
 ];

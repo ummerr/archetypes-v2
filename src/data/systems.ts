@@ -105,4 +105,17 @@ export const SYSTEMS: ArchetypeSystem[] = [
     count: 12,
     framework: "Tropical Zodiac",
   },
+  {
+    id: "chakras",
+    name: "Chakras",
+    subtitle: "The Seven Centers",
+    description:
+      "Seven lotuses threaded on the spine, root to crown - earth, water, fire, air, ether, light, thought. A tantric map of the subtle body, read through Jung's 1932 seminar and Judith's developmental psychology; the seven-chakra rainbow itself is a modern Western composite.",
+    href: "/chakras",
+    status: "live",
+    accent: "#4F9A8A",
+    accentLight: "#2C6658",
+    count: 7,
+    framework: "Tantra & Judith",
+  },
 ];

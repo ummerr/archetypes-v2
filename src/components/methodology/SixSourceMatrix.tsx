@@ -56,13 +56,20 @@ const SYSTEMS: SystemCard[] = [
     scholarship: "Golden Dawn tarot bridge; Jung on projection (Barbault letter, 1954); Arroyo on the four elements",
     critique: "Carlson double-blind (Nature 1985); Dean & Kelly time-twins (2003); Adorno; precession / tropical-sidereal split",
   },
+  {
+    system: "Chakras",
+    mission: "13",
+    primary: "Ṣaṭ-cakra-nirūpaṇa (1577), tr. Avalon, The Serpent Power (1919); Jung, Kundalini seminar (1932); Judith, Wheels of Life (1987)",
+    scholarship: "Judith, Eastern Body, Western Mind (1996); Campbell, The Mythic Image (1974); Erikson's stages",
+    critique: "Leland, Rainbow Body (2016); Samuel, Origins of Yoga and Tantra (2008); Urban on Western tantra; appropriation",
+  },
 ];
 
 export default function SixSourceMatrix() {
   return (
     <figure
       role="img"
-      aria-label="Each of seven traditions triangulated through primary sources, scholarship, and cultural critique"
+      aria-label="Each of eight traditions triangulated through primary sources, scholarship, and cultural critique"
       className="my-10"
     >
       <div className="grid grid-cols-1 md:grid-cols-2 gap-3">

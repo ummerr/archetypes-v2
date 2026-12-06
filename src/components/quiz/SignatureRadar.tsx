@@ -46,6 +46,8 @@ const SYSTEM_ORDER: SystemId[] = [
   "mbti",
   "heros-journey",
   "tarot",
+  "astrology",
+  "chakras",
 ];
 
 export default function SignatureRadar({ classification, size = 420 }: Props) {

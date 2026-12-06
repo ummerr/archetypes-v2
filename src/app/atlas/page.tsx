@@ -106,7 +106,7 @@ export default function AtlasPage() {
             Four Lenses · One Atlas
           </p>
           <p className="font-serif italic text-xs text-text-secondary/70">
-            {layout.nodes.length} archetypes · {layout.edges.length} resonances · seven traditions
+            {layout.nodes.length} archetypes · {layout.edges.length} resonances · eight traditions
           </p>
         </div>
         <AtlasInteractive
@@ -116,7 +116,7 @@ export default function AtlasPage() {
           nodeMeta={nodeMeta}
         />
         <p className="mt-4 font-serif text-sm italic text-text-secondary/75 max-w-3xl">
-          Switch lenses to see the same 87 archetypes regroup along a different structural claim —
+          Switch lenses to see the same 94 archetypes regroup along a different structural claim —
           developmental arc, affective seat, or relational stance. Each cluster carries its own totem.
           Hover a tile to isolate its members in the map above; click to step into the cluster.
         </p>
@@ -227,11 +227,11 @@ export default function AtlasPage() {
                 The Exemplars →
               </p>
               <p className="font-mono text-kicker tracking-label uppercase text-text-secondary/60">
-                {exemplarCount} across seven traditions
+                {exemplarCount} across eight traditions
               </p>
             </div>
             <p className="font-serif text-body-sm italic text-text-secondary/80 leading-relaxed">
-              The exemplars the seven traditions read. A cross-system view of who gets tagged where
+              The exemplars the eight traditions read. A cross-system view of who gets tagged where
               — and what surviving translation looks like in practice. Sorted by the number of
               traditions that claim them, with the most-read exemplars kept on top.
             </p>

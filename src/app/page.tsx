@@ -54,14 +54,14 @@ export default function Home() {
                 Archetypal Systems
               </p>
               <h1 className="font-serif text-[2rem] sm:text-5xl md:text-6xl leading-display font-medium text-text-primary tracking-tight mb-4 md:mb-5">
-                Seven traditions keep circling the same{" "}
+                Eight traditions keep circling the same{" "}
                 <span className={light ? "text-text-primary italic" : "text-gold glow-text-subtle animate-flicker italic"}>
                   figures
                 </span>
                 .
               </h1>
               <p className="text-text-secondary text-body md:text-lg leading-relaxed max-w-xl font-light">
-                170 mappings across 20 clusters — every one carrying its
+                187 mappings across 20 clusters — every one carrying its
                 citations, dissent, and confidence tier.
               </p>
               <div className="mt-6 md:mt-7 flex flex-wrap items-center gap-x-6 gap-y-3">

@@ -10,6 +10,7 @@ import { ALL_MBTI, TEMPERAMENT_GROUPS } from "./mbti/archetypes";
 import { ALL_HEROSJOURNEY } from "./herosjourney/archetypes";
 import { ALL_TAROT, TAROT_PHASES } from "./tarot/archetypes";
 import { ALL_ASTROLOGY, ZODIAC_ELEMENTS } from "./astrology/archetypes";
+import { ALL_CHAKRAS, CHAKRA_REALMS } from "./chakras/archetypes";
 
 export type IndexSystemId =
   | "jungian"
@@ -18,7 +19,8 @@ export type IndexSystemId =
   | "mbti"
   | "heros-journey"
   | "tarot"
-  | "astrology";
+  | "astrology"
+  | "chakras";
 
 export interface IndexEntry {
   systemId: IndexSystemId;
@@ -54,6 +56,9 @@ const mbtiTempMap = Object.fromEntries(
 const tarotPhaseMap = Object.fromEntries(TAROT_PHASES.map((p) => [p.id, p]));
 const zodiacElementMap = Object.fromEntries(
   ZODIAC_ELEMENTS.map((e) => [e.id, e])
+);
+const chakraRealmMap = Object.fromEntries(
+  CHAKRA_REALMS.map((r) => [r.id, r])
 );
 
 function titleCase(slug: string): string {
@@ -199,6 +204,25 @@ const astrologyEntries: IndexEntry[] = ALL_ASTROLOGY.map((a) => {
   };
 });
 
+const chakraEntries: IndexEntry[] = ALL_CHAKRAS.map((a) => {
+  const realm = chakraRealmMap[a.realm];
+  const { name: systemName, accent } = systemMeta("chakras");
+  return {
+    systemId: "chakras",
+    systemName,
+    systemAccent: accent,
+    slug: a.slug,
+    href: `/chakras/archetype/${a.slug}`,
+    name: `${a.english} · ${a.name}`,
+    sortName: a.english,
+    motto: a.motto,
+    symbol: String(a.order),
+    accentColor: a.accentColor,
+    innerGroup: { id: `chakras-${realm.id}`, label: realm.label, color: realm.color },
+    tags: tagsFor("chakras", a.slug),
+  };
+});
+
 export const ALL_INDEX_ENTRIES: IndexEntry[] = [
   ...jungianEntries,
   ...enneagramEntries,
@@ -207,6 +231,7 @@ export const ALL_INDEX_ENTRIES: IndexEntry[] = [
   ...hjEntries,
   ...tarotEntries,
   ...astrologyEntries,
+  ...chakraEntries,
 ];
 
 export const SYSTEM_ORDER: IndexSystemId[] = [
@@ -217,4 +242,5 @@ export const SYSTEM_ORDER: IndexSystemId[] = [
   "heros-journey",
   "tarot",
   "astrology",
+  "chakras",
 ];

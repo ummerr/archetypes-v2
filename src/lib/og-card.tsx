@@ -334,6 +334,7 @@ const SYSTEM_DOTS = [
   "#B85C38", // heros-journey
   "#8C3A5E", // tarot
   "#7C8CB0", // astrology
+  "#4F9A8A", // chakras
 ];
 
 export async function renderHomepageOgCard(opts?: { format?: OgFormat }) {
@@ -435,7 +436,7 @@ export async function renderHomepageOgCard(opts?: { format?: OgFormat }) {
               display: "flex",
             }}
           >
-            Seven traditions keep circling the same figures.
+            Eight traditions keep circling the same figures.
           </div>
 
           {/* Tagline */}
@@ -452,7 +453,7 @@ export async function renderHomepageOgCard(opts?: { format?: OgFormat }) {
               display: "flex",
             }}
           >
-            170 mappings across 20 clusters — every one carrying its citations, dissent, and confidence tier.
+            187 mappings across 20 clusters — every one carrying its citations, dissent, and confidence tier.
           </div>
 
           {/* System dots */}

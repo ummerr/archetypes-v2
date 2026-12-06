@@ -18,6 +18,7 @@ import { HeroJourneyArchetypeIcon } from "@/components/HeroJourneyArchetypeIcon"
 import JungianSilhouette from "@/components/JungianSilhouette";
 import EnneagramSilhouette from "@/components/EnneagramSilhouette";
 import AstrologyConstellation from "@/components/AstrologyConstellation";
+import ChakraYantra from "@/components/ChakraYantra";
 import type { JungianArchetype } from "@/types/jungian";
 import type { EnneagramArchetype } from "@/types/enneagram";
 import { registerTotem } from "@/data/totem-registry";
@@ -217,6 +218,18 @@ function AstrologyRenderer({ entry, hovered }: { entry: IndexEntry; hovered: boo
   );
 }
 
+function ChakraRenderer({ entry, hovered }: { entry: IndexEntry; hovered: boolean }) {
+  return (
+    <MotifShell
+      label={`${entry.name} — ${entry.systemName}`}
+      color={entry.accentColor}
+      hovered={hovered}
+    >
+      <ChakraYantra slug={entry.slug} color={entry.accentColor} size={36} strokeWidth={1.3} />
+    </MotifShell>
+  );
+}
+
 registerTotem("mbti", (entry, hovered) => <MbtiRenderer entry={entry} hovered={hovered} />);
 registerTotem("kwml", (entry, hovered) => <KwmlRenderer entry={entry} hovered={hovered} />);
 registerTotem("heros-journey", (entry, hovered) => (
@@ -231,4 +244,7 @@ registerTotem("enneagram", (entry, hovered) => (
 ));
 registerTotem("astrology", (entry, hovered) => (
   <AstrologyRenderer entry={entry} hovered={hovered} />
+));
+registerTotem("chakras", (entry, hovered) => (
+  <ChakraRenderer entry={entry} hovered={hovered} />
 ));

@@ -6,6 +6,7 @@ import { ALL_HEROSJOURNEY } from "./herosjourney/archetypes";
 import { ALL_TAROT } from "./tarot/archetypes";
 import { ALL_MBTI } from "./mbti/archetypes";
 import { ALL_ASTROLOGY } from "./astrology/archetypes";
+import { ALL_CHAKRAS } from "./chakras/archetypes";
 
 export type NavLink = {
   label: string;
@@ -54,6 +55,8 @@ export function archetypesForSystem(systemId: string): NavLink[] {
       return ALL_MBTI.map((a) => ({ label: `${a.code} · ${a.nickname}`, href: `/mbti/archetype/${a.slug}` }));
     case "astrology":
       return ALL_ASTROLOGY.map((a) => ({ label: a.name, href: `/astrology/archetype/${a.slug}` }));
+    case "chakras":
+      return ALL_CHAKRAS.map((a) => ({ label: `${a.order} · ${a.english}`, href: `/chakras/archetype/${a.slug}` }));
     default:
       return [];
   }
@@ -75,7 +78,7 @@ export const ATLAS_LINKS: NavLink[] = [
 export const PRACTICE_LINKS: NavLink[] = [
   { label: "Today", href: "/today", desc: "A daily archetype for the collective" },
   { label: "Mirror", href: "/mirror", desc: "A cross-system snapshot in twelve choices" },
-  { label: "Reading", href: "/quiz", desc: "A longer reading across all seven systems" },
+  { label: "Reading", href: "/quiz", desc: "A longer reading across all eight systems" },
   { label: "Profile", href: "/profile", desc: "Build a cross-system reflection", soon: true },
 ];
 

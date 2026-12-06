@@ -569,7 +569,7 @@ function RootSheet({
         />
         <SheetGroupRow
           label="Systems"
-          caption="Seven traditions"
+          caption="Eight traditions"
           active={inSystems}
           onClick={() => onSelect("systems")}
           leading="02"
@@ -613,7 +613,7 @@ function SubSheet({
 }) {
   const heading =
     section === "systems"
-      ? "Seven Systems"
+      ? "Eight Systems"
       : section === "atlas"
         ? "Atlas"
         : section === "practice"

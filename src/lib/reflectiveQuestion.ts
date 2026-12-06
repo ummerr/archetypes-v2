@@ -6,6 +6,7 @@ import { getEnneagramBySlug } from "@/data/enneagram/archetypes";
 import { getMbtiBySlug } from "@/data/mbti/archetypes";
 import { getHeroJourneyBySlug } from "@/data/herosjourney/archetypes";
 import { getAstrologyBySlug } from "@/data/astrology/archetypes";
+import { getChakraBySlug } from "@/data/chakras/archetypes";
 import { getFunction } from "@/data/mbti/functions";
 
 export type QuestionFragment =
@@ -146,6 +147,22 @@ function astrology(slug: string): ReflectiveQuestion | null {
   };
 }
 
+function chakras(slug: string): ReflectiveQuestion | null {
+  const c = getChakraBySlug(slug);
+  if (!c) return null;
+  return {
+    fragments: [
+      t("Where is your "),
+      a(c.english.toLowerCase()),
+      t(" center running too hot, and where too cold? Its right is "),
+      a(c.right.toLowerCase()),
+      t("; the feeling it asks you to metabolize is "),
+      a(c.demon.toLowerCase()),
+      t("."),
+    ],
+  };
+}
+
 export function reflectiveQuestion(system: SystemId, slug: string): ReflectiveQuestion {
   const q =
     system === "kwml"
@@ -162,6 +179,8 @@ export function reflectiveQuestion(system: SystemId, slug: string): ReflectiveQu
                 ? heroJourney(slug)
                 : system === "astrology"
                   ? astrology(slug)
-                  : null;
+                  : system === "chakras"
+                    ? chakras(slug)
+                    : null;
   return q ?? FALLBACK;
 }

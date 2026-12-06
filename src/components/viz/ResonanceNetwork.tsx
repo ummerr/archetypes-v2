@@ -32,6 +32,8 @@ const SYSTEM_ORDER: SystemId[] = [
   "mbti",
   "heros-journey",
   "tarot",
+  "astrology",
+  "chakras",
 ];
 
 const EDGE_STYLE: Record<
@@ -90,6 +92,7 @@ export default function ResonanceNetwork({
     "heros-journey": [],
     tarot: [],
     astrology: [],
+    chakras: [],
   };
   for (const n of neighbors) bySystem[n.system].push(n);
 

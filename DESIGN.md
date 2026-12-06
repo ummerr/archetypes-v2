@@ -18,6 +18,7 @@ Each system's totem language is grounded in what the system is actually *for*. D
 | **MBTI** | Animated cognitive geometry (N/S/T/F glyph layers); 3D extrusion at hero | Functions as circuitry. 2D glyph at ambient scale, same vocabulary re-extruded in z at ceremonial hero. |
 | **Tarot** | Bespoke 2.5D arcana compositions (layered motifs); card flip to shadow | The card *is* the totem. Each major arcana drawn from a shared motif vocabulary (pillar, chalice, crown, wreath…), z-layered for depth. |
 | **Hero's Journey** | Mythic line drawing (silhouette) | Narrative archetypes sketched as myth. Currently static; see §8 Future Work. |
+| **Chakras** | Lotus yantras (2D stroke ↔ 3D cupped lotus) | The subtle body as a column. One primitive (`src/lib/chakra-yantras.ts`) — petals, pericarp, element yantra, bindu — drives `ChakraYantra` (2D/ambient/atlas), `ChakraTotemCanvas` (3D grid/hero) and the OG card. Element tunes motion. |
 | **Atlas cluster** | Distilled 2D motif (`ClusterTotem`) | Essences extracted from the systems. Reduced glyphic form — the lowest-common-denominator sign. |
 
 ---
@@ -86,6 +87,7 @@ Enneagram     →  numeral + ring         EnneagramTotemCanvas            Enneag
 MBTI          →  MbtiGlyph 2D           MbtiTotemCanvas (3D, 128px)     MbtiTotemCanvas (3D, 208px)
 Tarot         →  halo + ArcanaGlyph     ArcanaGlyph inside TarotCard    TarotCard (flip + foil + parallax)
 Hero's Journey → HeroJourneyIcon        HeroJourneyIcon                 [gap — see §8]
+Chakras       →  ChakraYantra 2D        ChakraTotemCanvas (3D)          ChakraTotemCanvas + ChakraColumn
 Atlas cluster →  ClusterTotem           ClusterTotem                    ClusterTotem hero
 ```
 

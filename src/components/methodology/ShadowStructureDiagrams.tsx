@@ -6,7 +6,8 @@ type Variant =
   | "enneagram"
   | "jungian"
   | "heros-journey"
-  | "astrology";
+  | "astrology"
+  | "chakras";
 
 interface ShadowStructureDiagramProps {
   variant: Variant;
@@ -20,6 +21,7 @@ const TINT: Record<Variant, string> = {
   jungian: "#8C8A82",
   "heros-journey": "#C0392B",
   astrology: "#7C8CB0",
+  chakras: "#4F9A8A",
 };
 
 const SHAPE_LABEL: Record<Variant, string> = {
@@ -29,6 +31,7 @@ const SHAPE_LABEL: Record<Variant, string> = {
   jungian: "unipolar",
   "heros-journey": "mask",
   astrology: "polarity",
+  chakras: "imbalance",
 };
 
 function Node({
@@ -457,6 +460,36 @@ function AstrologyDiagram() {
   );
 }
 
+function ChakrasDiagram() {
+  const tint = TINT.chakras;
+  return (
+    <DiagramFrame
+      variant="chakras"
+      caption="A chakra's shadow is imbalance in either direction around the feeling it has not metabolized — the heart too closed or too merged, both circling grief. The column runs through it: a deficient center leans on its neighbours."
+    >
+      <text
+        x={200}
+        y={28}
+        textAnchor="middle"
+        className="font-mono"
+        fontSize={8}
+        letterSpacing={1.4}
+        fill={`${tint}aa`}
+      >
+        TOO COLD · THE DEMON · TOO HOT
+      </text>
+      <line x1={200} y1={40} x2={200} y2={168} stroke={`${tint}44`} strokeWidth={1} />
+      <circle cx={200} cy={44} r={2} fill={`${tint}88`} />
+      <circle cx={200} cy={164} r={2} fill={`${tint}88`} />
+      <Node x={200} y={84} label="Heart" sub="grief" tint={tint} tone="full" />
+      <Arrow x1={170} y1={100} x2={110} y2={132} tint={tint} label="deficiency" dashed />
+      <Arrow x1={230} y1={100} x2={290} y2={132} tint={tint} label="excess" dashed />
+      <Node x={88} y={142} label="Closure" sub="walled off" tint={tint} tone="ghost" />
+      <Node x={312} y={142} label="Codependence" sub="merged" tint={tint} tone="ghost" width={100} />
+    </DiagramFrame>
+  );
+}
+
 export default function ShadowStructureDiagram({
   variant,
   className,
@@ -475,6 +508,8 @@ export default function ShadowStructureDiagram({
         return <HerosJourneyDiagram />;
       case "astrology":
         return <AstrologyDiagram />;
+      case "chakras":
+        return <ChakrasDiagram />;
     }
   })();
   return <div className={className}>{content}</div>;
@@ -487,6 +522,7 @@ const MINI_ORDER: { variant: Variant; label: string; shape: string }[] = [
   { variant: "jungian", label: "Pearson", shape: "unipolar" },
   { variant: "heros-journey", label: "Hero's Journey", shape: "mask" },
   { variant: "astrology", label: "Astrology", shape: "polarity" },
+  { variant: "chakras", label: "Chakras", shape: "imbalance" },
 ];
 
 function MiniShape({ variant }: { variant: Variant }) {
@@ -584,6 +620,17 @@ function MiniShape({ variant }: { variant: Variant }) {
           {dot(64, 20, 5, false)}
         </svg>
       );
+    case "chakras":
+      return (
+        <svg viewBox="0 0 80 40" className="w-full h-auto">
+          <line x1={40} y1={2} x2={40} y2={38} stroke={stroke} strokeWidth={0.8} opacity={0.5} />
+          <line x1={36} y1={20} x2={18} y2={20} stroke={stroke} strokeWidth={1} strokeDasharray="3 2" />
+          <line x1={44} y1={20} x2={62} y2={20} stroke={stroke} strokeWidth={1} strokeDasharray="3 2" />
+          {dot(14, 20, 4, false)}
+          {dot(40, 20, 5)}
+          {dot(66, 20, 4, false)}
+        </svg>
+      );
   }
 }
 
@@ -591,10 +638,10 @@ export function ShadowShapeOverview() {
   return (
     <figure
       role="img"
-      aria-label="Six different shadow shapes across six traditions"
+      aria-label="Seven different shadow shapes across seven traditions"
       className="my-10"
     >
-      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-2">
+      <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-7 gap-2">
         {MINI_ORDER.map(({ variant, label, shape }) => (
           <div
             key={variant}

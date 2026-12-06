@@ -13,6 +13,7 @@ import { getMbtiBySlug } from "@/data/mbti/archetypes";
 import { getHeroJourneyBySlug } from "@/data/herosjourney/archetypes";
 import { getTarotBySlug } from "@/data/tarot/archetypes";
 import { getAstrologyBySlug } from "@/data/astrology/archetypes";
+import { getChakraBySlug } from "@/data/chakras/archetypes";
 
 export function getClustersForArchetype(system: SystemId, slug: string): ThematicCluster[] {
   return CLUSTERS.filter((c) => c.archetypes.some((a) => a.system === system && a.slug === slug));
@@ -101,6 +102,10 @@ export function archetypeDisplayName(system: SystemId, slug: string): string | u
       return getTarotBySlug(slug)?.name;
     case "astrology":
       return getAstrologyBySlug(slug)?.name;
+    case "chakras": {
+      const c = getChakraBySlug(slug);
+      return c ? `${c.english} (${c.name})` : undefined;
+    }
   }
 }
 

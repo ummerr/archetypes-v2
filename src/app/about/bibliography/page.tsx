@@ -26,6 +26,9 @@ const PRIMARY: Entry[] = [
   { text: "Greene, Liz - Saturn: A New Look at an Old Devil (1976); The Astrology of Fate (1984)", href: "https://en.wikipedia.org/wiki/Liz_Greene" },
   { text: "Tarnas, Richard - Prometheus the Awakener (1995); Cosmos and Psyche (2006)", href: "https://en.wikipedia.org/wiki/Richard_Tarnas" },
   { text: "Golden Dawn - Book T (c. 1888); Crowley, Aleister - The Book of Thoth (1944) — zodiac / Major Arcana correspondences", href: "https://en.wikipedia.org/wiki/Hermetic_Order_of_the_Golden_Dawn" },
+  { text: "Pūrṇānanda - Ṣaṭ-cakra-nirūpaṇa (1577); Avalon, Arthur (Woodroffe, John) - The Serpent Power (1919)", href: "https://en.wikipedia.org/wiki/The_Serpent_Power" },
+  { text: "Jung, C. G. - The Psychology of Kundalini Yoga (1932 seminar; ed. Shamdasani, 1996)", href: "https://press.princeton.edu/books/paperback/9780691006765/the-psychology-of-kundalini-yoga" },
+  { text: "Judith, Anodea - Wheels of Life (1987); Eastern Body, Western Mind (1996)", href: "https://en.wikipedia.org/wiki/Anodea_Judith" },
 ];
 
 const COUNTER_CANON: Entry[] = [
@@ -46,6 +49,8 @@ const SECONDARY: Entry[] = [
   { text: "Hillman, James - The Soul's Code (1996)", href: "https://en.wikipedia.org/wiki/James_Hillman" },
   { text: "Arroyo, Stephen - Astrology, Psychology and the Four Elements (1975)", href: "https://en.wikipedia.org/wiki/Stephen_Arroyo" },
   { text: "Rossi, Safron & Le Grice, Keiron (eds.) - Jung on Astrology (2017)", href: "https://www.routledge.com/Jung-on-Astrology/Jung-Rossi-Le-Grice/p/book/9781138289147" },
+  { text: "Campbell, Joseph - The Mythic Image (1974) — the kundalini chakras as stages of consciousness" },
+  { text: "Leadbeater, C. W. - The Chakras (1927)", href: "https://en.wikipedia.org/wiki/Charles_Webster_Leadbeater" },
 ];
 
 const CRITICAL: Entry[] = [
@@ -60,6 +65,9 @@ const CRITICAL: Entry[] = [
   { text: "Carlson, Shawn - A double-blind test of astrology (Nature 318, 1985)", href: "https://www.nature.com/articles/318419a0" },
   { text: "Dean, Geoffrey & Kelly, Ivan - Is Astrology Relevant to Consciousness and Psi? (J. Consciousness Studies, 2003)", href: "https://philpapers.org/rec/DEAIAR" },
   { text: "Adorno, Theodor - The Stars Down to Earth (1974)", href: "https://en.wikipedia.org/wiki/The_Stars_Down_to_Earth" },
+  { text: "Leland, Kurt - Rainbow Body: A History of the Western Chakra System (2016)" },
+  { text: "Samuel, Geoffrey - The Origins of Yoga and Tantra (2008)" },
+  { text: "Urban, Hugh - Tantra: Sex, Secrecy, Politics, and Power in the Study of Religion (2003)" },
   { text: "Bok, Jerome & Kurtz - Objections to Astrology (The Humanist, 1975); the Gauquelin 'Mars effect' dispute", href: "https://en.wikipedia.org/wiki/Mars_effect" },
 ];
 

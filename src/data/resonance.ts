@@ -7,7 +7,8 @@ export type SystemId =
   | "mbti"
   | "heros-journey"
   | "tarot"
-  | "astrology";
+  | "astrology"
+  | "chakras";
 
 export type ConfidenceTier =
   | "canonical"

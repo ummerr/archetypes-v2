@@ -30,6 +30,7 @@ const SYSTEMS: SystemId[] = [
   "heros-journey",
   "tarot",
   "astrology",
+  "chakras",
 ];
 
 let cache: ExemplarRecord[] | undefined;
