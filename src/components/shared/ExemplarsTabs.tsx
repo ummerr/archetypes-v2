@@ -142,14 +142,14 @@ function Row({
     >
       <div className="flex items-baseline justify-between gap-3 mb-1">
         <p
-          className="font-serif text-base md:text-lg font-medium leading-tight"
+          className="font-serif text-base md:text-lg font-medium leading-tight min-w-0"
           style={{ color }}
         >
           {name}
         </p>
         {tag ? (
           <span
-            className="font-mono text-kicker tracking-kicker uppercase shrink-0"
+            className="font-mono text-kicker tracking-kicker uppercase text-right min-w-0 max-w-[55%] break-words"
             style={{ color: color + "99" }}
           >
             {tag}

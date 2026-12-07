@@ -32,13 +32,13 @@ import {
 import { getChakraBySlug } from "@/data/chakras/archetypes";
 import type { ChakraElement } from "@/types/chakras";
 
-const SCALE = 1.05;
+const SCALE = 0.9;
 const CUP = 0.32;
 
 // spin = lotus rotation; breathe = petal-cup pulse; flicker = high-freq jitter;
 // bob = vertical drift.
 const ELEMENT_MOTION: Record<ChakraElement, { spin: number; breathe: number; bAmp: number; flicker: number; bob: number }> = {
-  earth:   { spin: 0.05, breathe: 0.8, bAmp: 0.03, flicker: 0,   bob: 0.0 },
+  earth:   { spin: 0,    breathe: 0.8, bAmp: 0.03, flicker: 0,   bob: 0.0 },
   water:   { spin: 0.09, breathe: 1.1, bAmp: 0.07, flicker: 0,   bob: 0.05 },
   fire:    { spin: 0.14, breathe: 1.6, bAmp: 0.05, flicker: 0.05, bob: 0.02 },
   air:     { spin: 0.12, breathe: 0.9, bAmp: 0.06, flicker: 0,   bob: 0.06 },
@@ -122,7 +122,7 @@ function LotusTotem({ slug, color, intensity, light }: TotemProps) {
 
   const thread = useMemo(() => {
     const g = new THREE.BufferGeometry();
-    g.setAttribute("position", new THREE.Float32BufferAttribute([0, -1.6, -0.25, 0, 1.6, -0.25], 3));
+    g.setAttribute("position", new THREE.Float32BufferAttribute([0, -1.2, -0.25, 0, 1.2, -0.25], 3));
     return g;
   }, []);
 
@@ -150,7 +150,7 @@ function LotusTotem({ slug, color, intensity, light }: TotemProps) {
     <group ref={group}>
       {/* suṣumnā — the central channel every lotus is threaded on */}
       <lineSegments geometry={thread}>
-        <lineBasicMaterial color={accent} transparent opacity={(light ? 0.22 : 0.18) * intensity} />
+        <lineBasicMaterial color={color} transparent opacity={(light ? 0.2 : 0.22) * intensity} />
       </lineSegments>
 
       <group ref={lotus}>
@@ -159,14 +159,14 @@ function LotusTotem({ slug, color, intensity, light }: TotemProps) {
             <meshBasicMaterial
               color={color}
               transparent
-              opacity={(light ? 0.1 : 0.05) * intensity}
+              opacity={(light ? 0.1 : 0.035) * intensity}
               side={THREE.DoubleSide}
               depthWrite={false}
             />
           </mesh>
         ))}
         <lineSegments geometry={petalLines}>
-          <lineBasicMaterial color={accent} transparent opacity={(light ? 0.7 : 0.55) * intensity} />
+          <lineBasicMaterial color={color} transparent opacity={(light ? 0.7 : 0.9) * Math.min(intensity, 1.1)} />
         </lineSegments>
         <lineSegments geometry={hubLine}>
           <lineBasicMaterial color={color} transparent opacity={(light ? 0.6 : 0.5) * intensity} />

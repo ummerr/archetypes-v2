@@ -799,12 +799,12 @@
     },
     "chakras": {
       "muladhara": {
-        "stability_risk": 0.9,
-        "belonging_independence": 0.6,
+        "stability_risk": 0.6,
+        "belonging_independence": 0.3,
         "developmental_stage": "pre-initiation",
         "shadow_structure": "imbalance",
         "affect_center": "fear",
-        "narrative_position": "departure",
+        "narrative_position": "initiation",
         "relational_stance": "toward"
       },
       "svadhisthana": {
@@ -841,7 +841,7 @@
         "shadow_structure": "imbalance",
         "affect_center": "fear",
         "narrative_position": "return",
-        "relational_stance": "balanced"
+        "relational_stance": "against"
       },
       "ajna": {
         "stability_risk": 0.1,
