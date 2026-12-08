@@ -9,6 +9,7 @@ import { ZodiacArchetype } from "@/types/astrology";
 import CanvasSkeleton from "@/components/shared/CanvasSkeleton";
 import ZodiacWheel from "@/components/ZodiacWheel";
 import ZodiacGlyph from "@/components/ZodiacGlyph";
+import { ElementGlyph, ModalityGlyph, SignRulerGlyphs } from "@/components/AstrologySymbols";
 
 const AstrologyTotemCanvas = dynamic(
   () => import("@/components/AstrologyTotemCanvas"),
@@ -79,9 +80,16 @@ export default function AstrologyHome() {
                 <div className="mb-8">
                   <div className="flex items-center gap-4 mb-3">
                     <span
-                      className="font-mono text-label tracking-kicker uppercase"
+                      className="font-mono text-label tracking-kicker uppercase inline-flex items-center gap-2"
                       style={{ color: element.color }}
                     >
+                      <ElementGlyph
+                        element={element.id}
+                        color={element.color}
+                        size={15}
+                        strokeWidth={1.7}
+                        className="shrink-0"
+                      />
                       {element.label} · {element.tagline}
                     </span>
                     <div
@@ -136,9 +144,16 @@ export default function AstrologyHome() {
 
                           <div className="flex items-start justify-between mb-2">
                             <span
-                              className="font-mono text-kicker tracking-kicker uppercase"
+                              className="font-mono text-kicker tracking-kicker uppercase inline-flex items-center gap-1.5"
                               style={{ color: element.color }}
                             >
+                              <ModalityGlyph
+                                modality={a.modality}
+                                color={element.color}
+                                size={12}
+                                strokeWidth={1.7}
+                                className="opacity-80 shrink-0"
+                              />
                               {cap(a.modality)}
                             </span>
                             <span className="font-mono text-kicker tracking-kicker text-muted/70 uppercase ml-auto">
@@ -174,9 +189,16 @@ export default function AstrologyHome() {
                             <p className="font-mono text-kicker tracking-label text-muted uppercase mb-1">
                               Ruling Planet
                             </p>
-                            <p className="text-xs text-text-secondary leading-snug line-clamp-2">
-                              {a.rulingPlanet}
-                            </p>
+                            <div className="flex items-center gap-2 text-xs text-text-secondary leading-snug">
+                              <SignRulerGlyphs
+                                slug={a.slug}
+                                color={light ? "var(--color-text-primary)" : a.accentColor}
+                                size={14}
+                                strokeWidth={1.6}
+                                className="opacity-80"
+                              />
+                              <span className="line-clamp-2">{a.rulingPlanet}</span>
+                            </div>
                           </div>
                         </div>
                       </Link>

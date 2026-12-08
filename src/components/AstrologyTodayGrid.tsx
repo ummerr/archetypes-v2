@@ -12,6 +12,7 @@ import { ALL_ASTROLOGY } from "@/data/astrology/archetypes";
 import { dailyReadingFor, formatDailyDate, type DailyReading } from "@/lib/astrology-daily";
 import { useTheme } from "@/components/ThemeProvider";
 import ZodiacGlyph from "@/components/ZodiacGlyph";
+import { ElementGlyph } from "@/components/AstrologySymbols";
 
 const signs = [...ALL_ASTROLOGY].sort((a, b) => a.order - b.order);
 
@@ -62,7 +63,8 @@ export default function AstrologyTodayGrid() {
                 >
                   {s.name}
                 </span>
-                <span className="font-mono text-kicker tracking-label text-muted/70 uppercase ml-auto">
+                <span className="font-mono text-kicker tracking-label text-muted/70 uppercase ml-auto inline-flex items-center gap-1.5">
+                  <ElementGlyph element={s.element} color={c} size={11} strokeWidth={1.7} className="opacity-65 shrink-0" />
                   {s.dates}
                 </span>
               </div>

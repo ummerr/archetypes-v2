@@ -6,6 +6,7 @@ import {
 import { buildPageMetadata } from "@/lib/site";
 import BlindSpotsSection from "@/components/shared/BlindSpotsSection";
 import ZodiacGlyph from "@/components/ZodiacGlyph";
+import { ElementGlyph } from "@/components/AstrologySymbols";
 
 export const metadata = buildPageMetadata({
   title: "About - Astrology",
@@ -77,11 +78,12 @@ export default function AstrologyAbout() {
                       border: `1px solid ${el.color}28`,
                     }}
                   >
-                    <div className="flex items-baseline gap-3 mb-2 flex-wrap">
+                    <div className="flex items-center gap-3 mb-2 flex-wrap">
                       <h3
-                        className="font-serif text-xl font-medium"
+                        className="font-serif text-xl font-medium inline-flex items-center gap-2"
                         style={{ color: el.color }}
                       >
+                        <ElementGlyph element={el.id} color={el.color} size={16} strokeWidth={1.7} className="shrink-0" />
                         {el.label}
                       </h3>
                       <span className="font-mono text-label tracking-label text-muted uppercase">

@@ -55,6 +55,7 @@ Locked vocabularies (do not drift):
 - **Jungian**: `src/components/JungianSilhouette.tsx` (2D, ambient) ↔ `src/components/JungianTotemCanvas.tsx` (3D, grid/hero). Each 2D silhouette is a z=0 projection of its 3D primitives — edit both files together when touching an archetype's form.
 - **Enneagram**: `src/components/EnneagramSilhouette.tsx` (2D) ↔ `src/components/EnneagramTotemCanvas.tsx` (3D). Same rule.
 - **MBTI**: `src/components/MbtiGlyph.tsx` (2D) ↔ `src/components/MbtiTotemCanvas.tsx` (3D). Original locked pair.
+- **Astrology**: `src/lib/zodiac-iconography.ts` (shared traditional sigils, alchemical elements, planetary rulers, ecliptic arcs) → `ZodiacGlyph.tsx` / `AstrologySymbols.tsx` / `AstrologyConstellation.tsx` (2D) ↔ `AstrologyTotemCanvas.tsx` (3D) ↔ `og-totems.tsx`. Change geometry in the primitive; never inline.
 - **Chakras**: `src/lib/chakra-yantras.ts` (shared yantra geometry) → `ChakraYantra.tsx` (2D) ↔ `ChakraTotemCanvas.tsx` (3D) ↔ `og-totems.tsx`. Change geometry in the primitive; never inline.
 - **Tarot**: `src/components/tarot/arcanaMotifs.tsx` (shared motif library) → `ArcanaGlyph.tsx` → `TarotCard.tsx`. Change primitives in the library; never inline.
 

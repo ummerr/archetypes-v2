@@ -1,4 +1,6 @@
 import type { ReactNode } from "react";
+import ZodiacGlyph from "@/components/ZodiacGlyph";
+import { OppositionGlyph } from "@/components/AstrologySymbols";
 
 type Variant =
   | "kwml"
@@ -439,15 +441,35 @@ function AstrologyDiagram() {
         letterSpacing={1.4}
         fill={`${tint}aa`}
       >
-        SHADOW IS THE OPPOSITE POLE
+        SHADOW IS THE 180° OPPOSITE POLE
       </text>
+      <g transform="translate(81 48)">
+        <ZodiacGlyph slug="aries" color={tint} size={22} strokeWidth={1.6} />
+      </g>
+      <g transform="translate(297 48)" opacity={0.75}>
+        <ZodiacGlyph slug="libra" color={tint} size={22} strokeWidth={1.6} />
+      </g>
       <Node x={92} y={100} label="Aries" sub="the sign" tint={tint} tone="full" />
-      <Arrow x1={140} y1={100} x2={260} y2={100} tint={tint} label="opposes / completes" dashed />
-      <Node x={308} y={100} label="Libra" sub="its shadow" tint={tint} tone="ghost" />
-      <circle cx={200} cy={100} r={2.5} fill={`${tint}cc`} />
+      <line x1={140} y1={100} x2={184} y2={100} stroke={`${tint}88`} strokeWidth={1} strokeDasharray="4 3" />
+      <line x1={216} y1={100} x2={260} y2={100} stroke={`${tint}88`} strokeWidth={1} strokeDasharray="4 3" />
+      <g transform="translate(190 90)">
+        <OppositionGlyph color={tint} size={20} strokeWidth={1.6} />
+      </g>
       <text
         x={200}
-        y={150}
+        y={124}
+        textAnchor="middle"
+        className="font-mono"
+        fontSize={7.5}
+        letterSpacing={1.2}
+        fill={`${tint}bb`}
+      >
+        OPPOSES / COMPLETES
+      </text>
+      <Node x={308} y={100} label="Libra" sub="its shadow" tint={tint} tone="ghost" />
+      <text
+        x={200}
+        y={156}
         textAnchor="middle"
         className="font-serif italic"
         fontSize={10}

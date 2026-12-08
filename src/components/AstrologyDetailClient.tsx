@@ -15,6 +15,12 @@ import { getAstrologyExemplars } from "@/data/astrology/exemplars";
 import AstrologyDailyCard from "@/components/AstrologyDailyCard";
 import CanvasSkeleton from "@/components/shared/CanvasSkeleton";
 import ZodiacGlyph from "@/components/ZodiacGlyph";
+import {
+  ElementGlyph,
+  ModalityGlyph,
+  OppositionGlyph,
+  SignRulerGlyphs,
+} from "@/components/AstrologySymbols";
 
 const AstrologyTotemCanvas = dynamic(
   () => import("@/components/AstrologyTotemCanvas"),
@@ -47,10 +53,22 @@ export default function AstrologyDetailClient({
   const activeNarrative =
     state === "thriving" ? archetype.thrivingNarrative : archetype.pressureNarrative;
 
-  const fields: { label: string; body: string }[] = [
-    { label: "Element", body: `${element.label} — ${element.temperament}, ${element.affectTint}` },
-    { label: "Modality", body: cap(archetype.modality) },
-    { label: "Ruling Planet", body: archetype.rulingPlanet },
+  const fields: { label: string; body: string; icon?: React.ReactNode }[] = [
+    {
+      label: "Element",
+      body: `${element.label} — ${element.temperament}, ${element.affectTint}`,
+      icon: <ElementGlyph element={archetype.element} color={color} size={14} strokeWidth={1.7} />,
+    },
+    {
+      label: "Modality",
+      body: cap(archetype.modality),
+      icon: <ModalityGlyph modality={archetype.modality} color={color} size={14} strokeWidth={1.7} />,
+    },
+    {
+      label: "Ruling Planet",
+      body: archetype.rulingPlanet,
+      icon: <SignRulerGlyphs slug={archetype.slug} color={color} size={14} strokeWidth={1.65} />,
+    },
     { label: "Polarity", body: cap(archetype.polarity) },
     { label: "Gift", body: archetype.gift },
     { label: "Trap (Shadow)", body: archetype.trap },
@@ -104,9 +122,10 @@ export default function AstrologyDetailClient({
             </div>
             <div className="flex-1 min-w-0 pt-1">
               <p
-                className="font-mono text-label tracking-kicker uppercase mb-2"
+                className="font-mono text-label tracking-kicker uppercase mb-2 inline-flex items-center gap-2"
                 style={{ color: color + "CC" }}
               >
+                <ElementGlyph element={archetype.element} color={color} size={13} strokeWidth={1.75} className="shrink-0" />
                 {element.label} · {cap(archetype.modality)}
               </p>
               <h1
@@ -116,14 +135,17 @@ export default function AstrologyDetailClient({
                   textShadow: !light ? `0 0 24px ${color}30` : "none",
                 }}
               >
-                <ZodiacGlyph slug={archetype.slug} color={color} size={44} strokeWidth={1.4} className="opacity-80 shrink-0" />
+                <ZodiacGlyph slug={archetype.slug} color={color} size={44} strokeWidth={1.4} className="opacity-85 shrink-0" />
                 {archetype.name}
               </h1>
               <p
-                className="font-mono text-label tracking-kicker uppercase mt-2"
+                className="font-mono text-label tracking-kicker uppercase mt-2 flex items-center gap-2 flex-wrap"
                 style={{ color: color + "AA" }}
               >
-                {archetype.dates} · {archetype.rulingPlanet}
+                <span>{archetype.dates}</span>
+                <span aria-hidden>·</span>
+                <SignRulerGlyphs slug={archetype.slug} color={color} size={14} strokeWidth={1.65} className="opacity-85" />
+                <span>{archetype.rulingPlanet}</span>
               </p>
             </div>
           </div>
@@ -156,9 +178,10 @@ export default function AstrologyDetailClient({
               }}
             >
               <p
-                className="font-mono text-kicker tracking-kicker uppercase mb-2"
+                className="font-mono text-kicker tracking-kicker uppercase mb-2 inline-flex items-center gap-2"
                 style={{ color: color + "CC" }}
               >
+                {f.icon}
                 {f.label}
               </p>
               <p className="text-text-primary text-sm md:text-base leading-relaxed font-light">
@@ -287,14 +310,14 @@ export default function AstrologyDetailClient({
                   </span>
                 </div>
                 <div className="flex flex-col items-center flex-1 min-w-[120px]">
-                  <span className="font-mono text-kicker tracking-kicker uppercase mb-1" style={{ color: stressColor }}>
-                    Shadow across the wheel
+                  <span className="font-mono text-kicker tracking-kicker uppercase mb-1.5" style={{ color: stressColor }}>
+                    180° Opposition
                   </span>
-                  <svg width="34" height="12" viewBox="0 0 34 12" fill="none" stroke={stressColor} strokeWidth={1.3} strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-                    <path d="M5 6 H29" />
-                    <path d="M5 6 L9 2.5 M5 6 L9 9.5" />
-                    <path d="M29 6 L25 2.5 M29 6 L25 9.5" />
-                  </svg>
+                  <div className="flex items-center gap-2.5 w-full max-w-[140px]">
+                    <span className="h-px flex-1" style={{ background: `${stressColor}55` }} />
+                    <OppositionGlyph color={stressColor} size={18} strokeWidth={1.6} className="shrink-0" title="Opposition aspect (180°)" />
+                    <span className="h-px flex-1" style={{ background: `${stressColor}55` }} />
+                  </div>
                 </div>
                 <Link
                   href={`/astrology/archetype/${oppositeArchetype.slug}`}

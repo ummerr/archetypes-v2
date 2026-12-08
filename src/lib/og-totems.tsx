@@ -1,6 +1,15 @@
 import type { SystemId } from "@/data/resonance";
 import ArcanaGlyph from "@/components/tarot/ArcanaGlyph";
+import { getAstrologyBySlug } from "@/data/astrology/archetypes";
 import { asterismFor } from "@/lib/zodiac-asterisms";
+import {
+  chainToSvgPath,
+  circleChain,
+  ELEMENT_SIGILS,
+  scaleChain,
+  signEclipticArcPath,
+  ZODIAC_SIGILS,
+} from "@/lib/zodiac-iconography";
 import { yantraPaths } from "@/lib/chakra-yantras";
 
 const S = 200;
@@ -195,30 +204,108 @@ function mbtiCode(code: string, color: string): TotemJsx {
   );
 }
 
-function astroConstellation(slug: string, color: string): TotemJsx | null {
+// Astrology armillary emblem — the same canonical sigil, alchemical element
+// triangle, graduated ecliptic ring, and IAU asterism as AstrologyConstellation
+// and AstrologyTotemCanvas. Emits flat cubic/line paths with zero <g> transforms
+// so Satori/resvg renders cleanly at OG scale.
+function astroEmblem(slug: string, color: string): TotemJsx | null {
+  const sigilChains = ZODIAC_SIGILS[slug];
+  const sign = getAstrologyBySlug(slug);
+  if (!sigilChains || !sign) return null;
+
+  const center = S / 2;
+  const ringR = 88;
+  const outerRing = chainToSvgPath(circleChain(center, center, ringR));
+  const innerRing = chainToSvgPath(circleChain(center, center, 74));
+  const sectorArc = signEclipticArcPath(sign.order, ringR, center, center);
+
+  const elPaths = ELEMENT_SIGILS[sign.element].map((c) =>
+    chainToSvgPath(scaleChain(c, 1.62, center)),
+  );
+  const sigPaths = sigilChains.map((c) =>
+    chainToSvgPath(scaleChain(c, 1.18, center)),
+  );
+
+  // 12 zodiacal cusp ticks around the outer ecliptic ring
+  const ticks = Array.from({ length: 12 }, (_, k) => {
+    const a = (k * Math.PI * 2) / 12;
+    const major = k % 3 === 0;
+    const r0 = ringR - (major ? 8 : 5);
+    const r1 = ringR + (major ? 4 : 2);
+    const x1 = Math.round((center + Math.cos(a) * r0) * 100) / 100;
+    const y1 = Math.round((center + Math.sin(a) * r0) * 100) / 100;
+    const x2 = Math.round((center + Math.cos(a) * r1) * 100) / 100;
+    const y2 = Math.round((center + Math.sin(a) * r1) * 100) / 100;
+    return `M ${x1} ${y1} L ${x2} ${y2}`;
+  });
+
   const asterism = asterismFor(slug);
-  if (!asterism) return null;
-  const pad = 34;
-  const span = S - 2 * pad;
-  const px = (n: number) => pad + n * span;
-  const pts = asterism.points.map((s) => ({ x: px(s.x), y: px(s.y), m: s.m }));
+  const starPad = 24;
+  const starSpan = S - 2 * starPad;
+  const stars = asterism
+    ? asterism.points.map((s) => ({
+        x: Math.round((starPad + s.x * starSpan) * 100) / 100,
+        y: Math.round((starPad + s.y * starSpan) * 100) / 100,
+        m: s.m,
+      }))
+    : [];
+
   return (
     <svg width={S} height={S} viewBox={`0 0 ${S} ${S}`} fill="none">
-      {asterism.edges.map(([a, b], i) => (
-        <line
-          key={`e${i}`}
-          x1={pts[a].x}
-          y1={pts[a].y}
-          x2={pts[b].x}
-          y2={pts[b].y}
-          stroke={color}
-          strokeWidth={2}
-          strokeLinecap="round"
-          opacity={0.4}
+      {/* Subtle constellation starfield */}
+      {asterism &&
+        asterism.edges.map(([a, b], i) => (
+          <path
+            key={`ae${i}`}
+            d={`M ${stars[a].x} ${stars[a].y} L ${stars[b].x} ${stars[b].y}`}
+            stroke={color}
+            strokeWidth={1}
+            opacity={0.18}
+          />
+        ))}
+      {stars.map((s, i) => (
+        <circle
+          key={`as${i}`}
+          cx={s.x}
+          cy={s.y}
+          r={1.6 + s.m * 1.8}
+          fill={color}
+          opacity={0.28 + s.m * 0.25}
         />
       ))}
-      {pts.map((s, i) => (
-        <circle key={`s${i}`} cx={s.x} cy={s.y} r={4 + s.m * 5} fill={color} opacity={0.55 + s.m * 0.4} />
+
+      {/* Graduated ecliptic armillary rings + 12 cusp ticks + 30° sign house arc */}
+      <path d={outerRing} stroke={color} strokeWidth={1.5} opacity={0.35} />
+      <path d={innerRing} stroke={color} strokeWidth={1} opacity={0.18} />
+      {ticks.map((d, i) => (
+        <path key={`tk${i}`} d={d} stroke={color} strokeWidth={1.2} opacity={0.4} />
+      ))}
+      <path d={sectorArc} stroke={color} strokeWidth={4} strokeLinecap="round" opacity={0.9} />
+
+      {/* Alchemical element triangle */}
+      {elPaths.map((d, i) => (
+        <path
+          key={`el${i}`}
+          d={d}
+          stroke={color}
+          strokeWidth={1.6}
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          opacity={0.28}
+        />
+      ))}
+
+      {/* Centerpiece — traditional zodiac sigil */}
+      {sigPaths.map((d, i) => (
+        <path
+          key={`sg${i}`}
+          d={d}
+          stroke={color}
+          strokeWidth={4.2}
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          opacity={0.98}
+        />
       ))}
     </svg>
   );
@@ -252,7 +339,7 @@ export function ogTotem(
 ): TotemJsx | null {
   switch (system) {
     case "astrology":
-      return astroConstellation(slug, accent);
+      return astroEmblem(slug, accent);
     case "chakras":
       return chakraLotus(slug, accent);
     case "heros-journey":
