@@ -1,7 +1,7 @@
 // Canonicalized exemplars — the cross-system registry.
 //
 // Each entry lists the names under which an exemplar might appear in any of
-// the six per-system exemplars files. The resolver (lib/exemplars.ts) uses
+// the per-system exemplars files. The resolver (lib/exemplars.ts) uses
 // `aliases` to collapse spelling variants so a single card on
 // /atlas/exemplars collects every reading (e.g. "Parzival" vs "Percival",
 // "King Arthur (Malory / White)" vs "King Arthur").
@@ -328,6 +328,30 @@ export const CANONICAL_EXEMPLARS: ExemplarEntry[] = [
     displayName: "Walt Whitman",
     kind: "historical",
     aliases: ["Walt Whitman"],
+  },
+
+  // ── Collection figures ─────────────────────────────────────────────────
+  // Identities for figures carried by an editorial collection dossier
+  // (src/data/collections). Full names only as aliases: the resolver matches
+  // by prefix, so a bare surname or first name here would swallow unrelated
+  // people ("Ellison" → Ralph, David, Megan).
+  {
+    slug: "larry-ellison",
+    displayName: "Larry Ellison",
+    kind: "historical",
+    aliases: ["Larry Ellison", "Lawrence J. Ellison"],
+  },
+  {
+    slug: "dario-amodei",
+    displayName: "Dario Amodei",
+    kind: "historical",
+    aliases: ["Dario Amodei"],
+  },
+  {
+    slug: "steve-jobs",
+    displayName: "Steve Jobs",
+    kind: "historical",
+    aliases: ["Steve Jobs", "Steven Paul Jobs"],
   },
 ];
 

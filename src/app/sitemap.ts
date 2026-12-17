@@ -12,6 +12,7 @@ import { ALL_CHAKRAS } from "@/data/chakras/archetypes";
 import { CLUSTERS } from "@/data/resonance";
 import { getContestedEntries, debateSlugFor } from "@/lib/resonance";
 import { META_DEBATES } from "@/data/debates";
+import { COLLECTIONS, PUBLISHED_DOSSIERS } from "@/data/collections";
 
 type SlugRecord = { slug: string };
 
@@ -88,6 +89,30 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: absoluteUrl("/atlas"), lastModified, changeFrequency: "weekly", priority: 0.9 },
     { url: absoluteUrl("/atlas/debates"), lastModified, changeFrequency: "monthly", priority: 0.6 },
   );
+  for (const c of COLLECTIONS) {
+    urls.push({
+      url: absoluteUrl(`/atlas/collections/${c.slug}`),
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.7,
+    });
+    for (const e of c.essays) {
+      urls.push({
+        url: absoluteUrl(`/atlas/collections/${c.slug}/essays/${e.slug}`),
+        lastModified,
+        changeFrequency: "monthly",
+        priority: 0.6,
+      });
+    }
+  }
+  for (const d of PUBLISHED_DOSSIERS) {
+    urls.push({
+      url: absoluteUrl(`/atlas/exemplars/${d.slug}`),
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.65,
+    });
+  }
   for (const c of CLUSTERS) {
     urls.push({
       url: absoluteUrl(`/atlas/cluster/${c.id}`),

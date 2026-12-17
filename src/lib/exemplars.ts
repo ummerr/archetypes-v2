@@ -3,9 +3,17 @@ import {
   type ExemplarEntry,
   type ExemplarKind,
 } from "@/data/exemplars/canonical";
-import type { SystemId } from "@/data/resonance";
+import type { ConfidenceTier, SystemId } from "@/data/resonance";
+import { PUBLISHED_DOSSIERS } from "@/data/collections";
 import { allExemplarsForSystem, type AnyExemplar } from "@/lib/cluster-exemplars";
 import { clustersForArchetype } from "@/lib/axes";
+
+/** Who made the reading.
+ *  - `tradition`: drawn from a per-system exemplars file — the tradition's own
+ *    literature or its practitioner community.
+ *  - `editorial`: an Atlas-authored case-study reading from a collection
+ *    dossier. Never attributed to a canonical author, never above `moderate`. */
+export type AppearanceProvenance = "tradition" | "editorial";
 
 export interface ExemplarAppearance {
   system: SystemId;
@@ -15,6 +23,9 @@ export interface ExemplarAppearance {
   source?: string;
   medium?: string;
   kind: ExemplarKind;
+  provenance: AppearanceProvenance;
+  /** Editorial readings only: confidence in the interpretation. */
+  confidence?: ConfidenceTier;
 }
 
 export interface ExemplarRecord {
@@ -101,6 +112,7 @@ function buildIndex(): ExemplarRecord[] {
   }
 
   const resolve = buildResolver();
+  const bySlugCanonical = new Map(CANONICAL_EXEMPLARS.map((e) => [e.slug, e]));
 
   interface Bucket {
     entry: ExemplarEntry;
@@ -135,7 +147,36 @@ function buildIndex(): ExemplarRecord[] {
       source: raw.source,
       medium: raw.kind === "cultural" ? raw.medium : undefined,
       kind: raw.kind,
+      provenance: "tradition",
     });
+  }
+
+  // Editorial readings from published collection dossiers. These resolve by
+  // canonical slug (never by name-matching) and are tagged so no surface can
+  // mistake them for a tradition's own attribution.
+  for (const dossier of PUBLISHED_DOSSIERS) {
+    const canonical = bySlugCanonical.get(dossier.slug);
+    if (!canonical) continue; // reported by collectionIntegrityErrors()
+    let bucket = buckets.get(dossier.slug);
+    if (!bucket) {
+      bucket = { entry: canonical, appearances: [], seen: new Set() };
+      buckets.set(dossier.slug, bucket);
+    }
+    for (const reading of dossier.readings) {
+      const dedupe = `editorial::${reading.system}::${reading.archetypeSlug}`;
+      if (bucket.seen.has(dedupe)) continue;
+      bucket.seen.add(dedupe);
+      bucket.appearances.push({
+        system: reading.system,
+        archetypeSlug: reading.archetypeSlug,
+        name: canonical.displayName,
+        note: reading.claim,
+        source: "Atlas editorial reading",
+        kind: canonical.kind,
+        provenance: "editorial",
+        confidence: reading.confidence,
+      });
+    }
   }
 
   return Array.from(buckets.values()).map((b) => ({
@@ -159,13 +200,28 @@ export interface ExemplarClusterResolution {
   appearances: ExemplarAppearance[];
 }
 
+export function traditionAppearances(record: ExemplarRecord): ExemplarAppearance[] {
+  return record.appearances.filter((a) => a.provenance === "tradition");
+}
+
+export function editorialAppearances(record: ExemplarRecord): ExemplarAppearance[] {
+  return record.appearances.filter((a) => a.provenance === "editorial");
+}
+
 /** Cluster-coalesce an exemplar's appearances. A cluster surfaces if at least
- *  one of the exemplar's archetype-tags maps to it. */
+ *  one of the exemplar's archetype-tags maps to it.
+ *
+ *  By default only the traditions' own readings count. A figure's own detail
+ *  page may pass `include: "all"` to place Atlas editorial readings on the
+ *  lenses too — and must then say that it has done so. */
 export function resolveExemplarClusters(
   record: ExemplarRecord,
+  opts: { include?: "tradition" | "all" } = {},
 ): ExemplarClusterResolution[] {
+  const pool =
+    opts.include === "all" ? record.appearances : traditionAppearances(record);
   const byCluster = new Map<string, ExemplarClusterResolution>();
-  for (const app of record.appearances) {
+  for (const app of pool) {
     const clusters = clustersForArchetype(app.system, app.archetypeSlug);
     for (const c of clusters) {
       const existing = byCluster.get(c.id);

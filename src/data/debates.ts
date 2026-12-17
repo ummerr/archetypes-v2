@@ -150,6 +150,29 @@ export const META_DEBATES: MetaDebate[] = [
     impact: "scoped",
     status: "resolved-with-caveats",
   },
+  {
+    slug: "living-figures-as-readings",
+    heading: "Can a framework be applied to a living person from the outside at all?",
+    caseFor:
+      "Every tradition here was built to be applied: Moore and Gillette illustrate with presidents and film characters, Pearson with public figures and brands, Campbell with whoever fit. A map that can never be laid over a real life is a museum piece. Done carefully — an episode at a time, from sourced evidence, with the reading kept apart from the facts and graded no higher than moderate — applying a framework to a public life tests the framework as much as the life. The Titans dossiers found that the distinctions the theories care most about (KWML's Warrior against its Hero, the King against his shadow) cannot be told apart from public evidence, which is something worth knowing about the theories.",
+    caseAgainst:
+      "Those same systems are instruments of self-knowledge, practised in a relationship where the person can answer back. Read from press coverage, they return whatever the coverage already assumed: a persona, a reputation, a company's conduct mistaken for a character. For the living it adds a harm — an unfalsifiable psychological label attached to a real name. The APA's Goldwater Rule forbids psychiatrists exactly this, and the Myers & Briggs Foundation discourages typing others. If the careful version admits it cannot distinguish the theory's central categories, the honest conclusion may be that the exercise yields biography with decorative vocabulary.",
+    adversarialNote:
+      "The first three dossiers' adversarial reviews each found the same two faults: company conduct had been read as one person's character, and an industry's incentives explained the evidence as well as any archetype did. One review also caught a tradition being misdescribed to fit its subject. If that keeps being true, the frameworks are adding colour, not explanation, and the collection should say so more loudly than it does.",
+    citationsFor: [
+      "Moore & Gillette, King, Warrior, Magician, Lover (1990) — exemplars throughout",
+      "Mark & Pearson, The Hero and the Outlaw (2001)",
+    ],
+    citationsAgainst: [
+      "American Psychiatric Association, Principles of Medical Ethics, §7.3 (the “Goldwater Rule”)",
+      "Myers & Briggs Foundation, ethical guidelines on typing others",
+    ],
+    stance:
+      "Permitted under constraint. Editorial readings are of documented episodes, never of a whole person; they are marked as the atlas's own, capped at moderate confidence, and kept out of the traditions' exemplar data. No Enneagram or Myers-Briggs type is assigned to anyone by this atlas. Each dossier must carry a counter-reading and a published adversarial review.",
+    confidence: "low",
+    impact: "scoped",
+    status: "working-hypothesis",
+  },
 ];
 
 export function getMetaDebate(slug: string): MetaDebate | undefined {

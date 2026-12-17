@@ -1,0 +1,154 @@
+import type { FigureRelationship } from "../types";
+
+// Documented connections only: teaching, partnership, rivalry, succession,
+// dependency. Historical analogies are not relationships — they live on each
+// dossier as mythic mirrors, where their limits are stated.
+//
+// Each claim is also carried, with its status, in the evidence ledger of the
+// dossier(s) concerned; the citations here are the same sources.
+
+const ELLISON = { slug: "larry-ellison", name: "Larry Ellison" };
+const JOBS = { slug: "steve-jobs", name: "Steve Jobs" };
+const AMODEI = { slug: "dario-amodei", name: "Dario Amodei" };
+
+export const TITANS_RELATIONSHIPS: FigureRelationship[] = [
+  {
+    from: ELLISON,
+    to: JOBS,
+    type: "friendship",
+    years: "c. 1980s–2011",
+    claim:
+      "Friends for decades, by Ellison's account. Ellison explored a takeover of Apple to reinstate Jobs and dropped it when Jobs declined; he then sat on Apple's board from 1997 to 2002. Jobs photographed Ellison's 2003 wedding; Ellison spoke at Jobs's memorial.",
+    citations: [
+      "Isaacson, Steve Jobs (2011)",
+      "Ellison, USC commencement address (May 2016), as reported",
+      "MacTech, 15 Jan 2004",
+    ],
+  },
+  {
+    from: ELLISON,
+    to: { name: "Marc Benioff" },
+    type: "mentorship",
+    years: "1986–2000",
+    claim:
+      "Benioff worked at Oracle for thirteen years. Ellison invested about $2 million in Salesforce and joined its board, and by Benioff's account left it at his request in 2000 after Oracle prepared a competing product. The relationship became a public rivalry: Oracle cancelled Benioff's conference keynote in 2011.",
+    citations: ["Business Insider (2016), relaying Benioff's account", "TechCrunch, 29 Jun 2013"],
+  },
+  {
+    from: ELLISON,
+    to: { name: "Safra Catz" },
+    type: "partnership",
+    years: "1999–",
+    claim:
+      "Catz joined Oracle in 1999, became co-chief executive when Ellison gave up the title in 2014, and moved to executive vice chair in 2025.",
+    citations: ["Fortune, 10 Sep 2009", "Oracle press release, 22 Sep 2025"],
+  },
+  {
+    from: ELLISON,
+    to: { name: "David Ellison" },
+    type: "family",
+    years: "2025–2026",
+    claim:
+      "Larry Ellison supplied most of the family financing for his son's acquisition of Paramount and personally guaranteed $40.4 billion of the subsequent bid for Warner Bros. Discovery.",
+    citations: ["Variety (Aug 2025)", "Yahoo Finance (Dec 2025)", "NBC News (Feb 2026)"],
+  },
+  {
+    from: ELLISON,
+    to: { slug: "elon-musk", name: "Elon Musk" },
+    type: "partnership",
+    years: "2018–2022",
+    claim:
+      "Ellison joined Tesla's board in December 2018 as an independent director under the company's SEC settlement and left in 2022; he committed $1 billion to Musk's purchase of Twitter.",
+    citations: ["Fortune, 28 Dec 2018", "Twitter v. Musk filings, as reported by Fortune, 30 Sep 2022"],
+  },
+  {
+    from: ELLISON,
+    to: { name: "Sam Altman" },
+    type: "infrastructure",
+    years: "2025–",
+    claim:
+      "Oracle is an infrastructure partner to OpenAI through the Stargate venture; much of the contracted backlog that lifted Oracle's shares in September 2025 was attributed to OpenAI.",
+    citations: ["TechCrunch (2025)", "NBC News, 10 Sep 2025"],
+  },
+  {
+    from: JOBS,
+    to: { name: "Steve Wozniak" },
+    type: "partnership",
+    years: "1971–1985",
+    claim:
+      "Met in 1971, sold “blue boxes” together, and co-founded Apple in 1976. The Apple I and II were Wozniak's engineering. Wozniak's account of the 1975 Atari payment is disputed by Jobs.",
+    citations: ["Wozniak with Smith, iWoz (2006)", "Isaacson, Steve Jobs (2011)"],
+  },
+  {
+    from: JOBS,
+    to: { name: "Tim Cook" },
+    type: "succession",
+    years: "1998–2011",
+    claim:
+      "Cook ran Apple's operations under Jobs and was recommended by him as successor in the resignation letter of 24 August 2011.",
+    citations: ["Jobs, letter to the Apple board, 24 Aug 2011", "Schlender & Tetzeli, Becoming Steve Jobs (2015)"],
+  },
+  {
+    from: JOBS,
+    to: { name: "Jony Ive" },
+    type: "partnership",
+    years: "1997–2011",
+    claim:
+      "Design partnership from Jobs's return until his death. Ive praised Jobs's protection of fragile ideas at the 2011 memorial and told Isaacson it hurt when Jobs took credit for his designs.",
+    citations: ["Fortune, 24 Oct 2011", "Isaacson, Steve Jobs (2011)"],
+  },
+  {
+    from: JOBS,
+    to: { name: "Ed Catmull & John Lasseter" },
+    type: "partnership",
+    years: "1986–2011",
+    claim:
+      "Jobs bought and funded Pixar; Catmull and Lasseter led it. Catmull's account is the principal source for the view that Jobs changed over those years.",
+    citations: ["Catmull with Wallace, Creativity, Inc. (2014)", "Price, The Pixar Touch (2008)"],
+  },
+  {
+    from: JOBS,
+    to: { name: "Bill Gates" },
+    type: "rivalry",
+    years: "1980s–2011",
+    claim:
+      "Rivals for three decades and, at intervals, partners: Microsoft's 1997 investment in Apple was announced by Jobs with Gates on screen, and the two gave a joint interview in 2007.",
+    citations: ["Isaacson, Steve Jobs (2011)", "D5 conference, 30 May 2007"],
+  },
+  {
+    from: AMODEI,
+    to: { name: "Daniela Amodei" },
+    type: "family",
+    years: "2021–",
+    claim:
+      "Siblings and co-founders of Anthropic. She is president and chairs the board; the company describes her as leading its execution and him its research direction and strategy.",
+    citations: [{ text: "Anthropic, Leadership", href: "https://www.anthropic.com/company/leadership" }],
+  },
+  {
+    from: AMODEI,
+    to: { name: "Chris Olah" },
+    type: "partnership",
+    years: "2016–",
+    claim:
+      "Co-authors of “Concrete Problems in AI Safety” at Google Brain; later co-founders of Anthropic, where Olah leads interpretability research.",
+    citations: ["Amodei, Olah et al., arXiv:1606.06565 (2016)", { text: "Anthropic, Leadership", href: "https://www.anthropic.com/company/leadership" }],
+  },
+  {
+    from: AMODEI,
+    to: { name: "Sam Altman" },
+    type: "institutional-divergence",
+    years: "2016–",
+    claim:
+      "Colleagues at OpenAI from 2016 to 2020; Amodei left to found a competitor. In November 2023 OpenAI's board was reported to have approached him about replacing Altman. Accounts of why he left differ and rest partly on unnamed sources.",
+    citations: ["OpenAI, organizational update, 29 Dec 2020", "Reuters / The Information (Nov 2023), anonymous sources"],
+  },
+  {
+    from: AMODEI,
+    to: { name: "Jensen Huang" },
+    type: "infrastructure",
+    years: "2025–",
+    claim:
+      "Public critics of one another in 2025 over AI risk and chip exports; Nvidia subsequently agreed to invest up to $10 billion in Anthropic, whose models run on its hardware.",
+    citations: ["Fortune, 1 Aug 2025", "Anthropic / Microsoft / Nvidia announcement, 18 Nov 2025"],
+  },
+];

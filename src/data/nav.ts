@@ -72,6 +72,7 @@ export const ATLAS_LINKS: NavLink[] = [
   { label: "Atlas", href: "/atlas", desc: "Cross-system constellation" },
   { label: "Debates", href: "/atlas/debates", desc: "Contested mappings" },
   { label: "Figures", href: "/atlas/exemplars", desc: "The figures each tradition reads" },
+  { label: "The Titans", href: "/atlas/collections/titans", desc: "Archetypes of power — an editorial collection" },
   INDEX_LINK,
 ];
 

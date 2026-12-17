@@ -36,6 +36,8 @@ The full account of how the map was built — an eleven-mission research pipelin
 - **Reading** — `/quiz` — a ~30-minute cast that places you across all eight systems from a single vector; nothing is stored, the reading lives in its URL.
 - **Mirror** — `/mirror` — a twelve-choice cross-system snapshot.
 - **Today** — `/today` — a daily archetype draw for the collective.
+- **Figures** — `/atlas/exemplars` — the people and characters each tradition reads, merged across systems.
+- **Collections** — `/atlas/collections` — editorial collections over the Figures. The first is **The Titans — Archetypes of Power**: sourced, adversarially reviewed dossiers that keep biographical evidence, the atlas's own interpretation, and the cross-system map strictly apart. A collection adds no archetypes, clusters or quiz dimensions.
 - **Index** — `/archetypes` — every figure across every system, filterable.
 - **About** — methodology, bibliography, counter-canon, and the seven theories of shadow the map refuses to flatten.
 
@@ -89,6 +91,7 @@ DESIGN.md         # the iconography constitution
 ## Research
 
 - `research/00-pipeline.md` — the grounding protocol.
+- `research/01-titans-protocol.md` — the four-stage protocol for collection dossiers; progress is tracked in `src/data/collections/titans/manifest.ts`.
 - `KWML-Research.md` — the original KWML source document.
 - `/about/bibliography` — the full cited corpus across all systems.
 
