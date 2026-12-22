@@ -42,10 +42,10 @@ export const TITANS_FAMILIES: CollectionFamily[] = [
       "Scientists, engineers, institution-builders, critics and infrastructure providers. The field is not its chief executives; the roster is weighted accordingly.",
     members: [
       m("Dario Amodei", "The Guardian", "responsibility versus paternalism", "dario-amodei"),
-      m("Sam Altman", "The Ascendant", "possibility versus concentrated authority"),
+      m("Sam Altman", "The Ascendant", "possibility versus concentrated authority", "sam-altman"),
       m("Demis Hassabis", "The Polymath", "discovery versus mastery"),
       m("Ilya Sutskever", "The Seer", "insight versus uncertainty"),
-      m("Geoffrey Hinton", "The Cassandra", "creation versus responsibility"),
+      m("Geoffrey Hinton", "The Warner", "creation versus responsibility", "geoffrey-hinton"),
       m("Yann LeCun", "The Heretic", "independence versus intellectual attachment"),
       m("Yoshua Bengio", "The Penitent Scholar", "knowledge versus responsibility for consequences"),
       m("Fei-Fei Li", "The Humanist", "human dignity versus abstraction"),
@@ -82,7 +82,7 @@ export const TITANS_FAMILIES: CollectionFamily[] = [
       "People known first for what they made — and the successors who inherited what someone else made.",
     members: [
       m("Steve Jobs", "The Alchemist", "beauty versus tenderness", "steve-jobs"),
-      m("Jensen Huang", "The Forge Master"),
+      m("Jensen Huang", "The Forge Master", "craft versus dependence", "jensen-huang"),
       m("Elon Musk", "The Promethean", undefined, "elon-musk"),
       m("Lisa Su", "The Restorer"),
       m("Larry Page", "The Inventor"),

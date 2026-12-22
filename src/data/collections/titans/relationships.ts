@@ -63,7 +63,7 @@ export const TITANS_RELATIONSHIPS: FigureRelationship[] = [
   },
   {
     from: ELLISON,
-    to: { name: "Sam Altman" },
+    to: { slug: "sam-altman", name: "Sam Altman" },
     type: "infrastructure",
     years: "2025–",
     claim:
@@ -135,7 +135,7 @@ export const TITANS_RELATIONSHIPS: FigureRelationship[] = [
   },
   {
     from: AMODEI,
-    to: { name: "Sam Altman" },
+    to: { slug: "sam-altman", name: "Sam Altman" },
     type: "institutional-divergence",
     years: "2016–",
     claim:
@@ -144,11 +144,47 @@ export const TITANS_RELATIONSHIPS: FigureRelationship[] = [
   },
   {
     from: AMODEI,
-    to: { name: "Jensen Huang" },
+    to: { slug: "jensen-huang", name: "Jensen Huang" },
     type: "infrastructure",
     years: "2025–",
     claim:
       "Public critics of one another in 2025 over AI risk and chip exports; Nvidia subsequently agreed to invest up to $10 billion in Anthropic, whose models run on its hardware.",
     citations: ["Fortune, 1 Aug 2025", "Anthropic / Microsoft / Nvidia announcement, 18 Nov 2025"],
+  },
+  {
+    from: { slug: "jensen-huang", name: "Jensen Huang" },
+    to: { slug: "sam-altman", name: "Sam Altman" },
+    type: "infrastructure",
+    years: "2016–",
+    claim:
+      "Huang delivered Nvidia's first DGX-1 system to OpenAI in person in August 2016; accounts differ on whether it was a gift or a sale. OpenAI has since been among the largest users of Nvidia hardware.",
+    citations: ["Evidence and sources in the Jensen Huang dossier"],
+  },
+  {
+    from: { slug: "geoffrey-hinton", name: "Geoffrey Hinton" },
+    to: { name: "Ilya Sutskever" },
+    type: "mentorship",
+    years: "2000s–2013",
+    claim:
+      "Sutskever was Hinton's doctoral student at Toronto; with Alex Krizhevsky they produced the 2012 image-recognition network known as AlexNet, and the three joined Google when it bought their company in 2013.",
+    citations: ["Krizhevsky, Sutskever & Hinton, ImageNet Classification with Deep Convolutional Neural Networks (2012)"],
+  },
+  {
+    from: { slug: "geoffrey-hinton", name: "Geoffrey Hinton" },
+    to: { name: "Yann LeCun" },
+    type: "institutional-divergence",
+    years: "1987–",
+    claim:
+      "LeCun was a postdoctoral researcher with Hinton in Toronto; the two shared the 2018 Turing Award with Yoshua Bengio. They now disagree publicly about whether advanced AI poses a risk of the kind Hinton describes.",
+    citations: ["ACM, A.M. Turing Award 2018", "Evidence and sources in the Geoffrey Hinton dossier"],
+  },
+  {
+    from: { slug: "sam-altman", name: "Sam Altman" },
+    to: { slug: "elon-musk", name: "Elon Musk" },
+    type: "rivalry",
+    years: "2015–",
+    claim:
+      "Co-chairs of OpenAI at its founding in 2015. Musk left the board in 2018, later founded a rival laboratory, and sued OpenAI and Altman; a 2026 verdict went against Musk on limitations grounds without a ruling on the merits.",
+    citations: ["OpenAI, Introducing OpenAI (11 Dec 2015)", "Evidence and sources in the Sam Altman dossier"],
   },
 ];

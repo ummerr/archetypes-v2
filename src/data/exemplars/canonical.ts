@@ -353,6 +353,24 @@ export const CANONICAL_EXEMPLARS: ExemplarEntry[] = [
     kind: "historical",
     aliases: ["Steve Jobs", "Steven Paul Jobs"],
   },
+  {
+    slug: "jensen-huang",
+    displayName: "Jensen Huang",
+    kind: "historical",
+    aliases: ["Jensen Huang", "Jen-Hsun Huang"],
+  },
+  {
+    slug: "geoffrey-hinton",
+    displayName: "Geoffrey Hinton",
+    kind: "historical",
+    aliases: ["Geoffrey Hinton", "Geoffrey Everest Hinton"],
+  },
+  {
+    slug: "sam-altman",
+    displayName: "Sam Altman",
+    kind: "historical",
+    aliases: ["Sam Altman", "Samuel Harris Altman"],
+  },
 ];
 
 export function getCanonicalExemplarBySlug(slug: string): ExemplarEntry | undefined {

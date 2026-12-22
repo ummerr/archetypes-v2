@@ -41,6 +41,36 @@ export const TITANS_MANIFEST: ManifestEntry[] = [
     publication: "provisional",
     note: "Partly confirmed 2026-12-22 (see research/titans/<slug>/05-confirmation.md): reporting opened, court and filing sources not. Stays provisional until those are read.",
   },
+  {
+    slug: "jensen-huang",
+    research: true,
+    interpretive: true,
+    adversarial: true,
+    editorial: true,
+    verifiedOn: "2026-12-22",
+    publication: "provisional",
+    note: "Most reporting opened; biographies, filings and court material not. The November–December 2026 events are unresolved — revisit when inquiries close.",
+  },
+  {
+    slug: "geoffrey-hinton",
+    research: true,
+    interpretive: true,
+    adversarial: true,
+    editorial: true,
+    verifiedOn: "2026-12-22",
+    publication: "provisional",
+    note: "About two-thirds of records rest on opened pages, most of the reporting from one outlet; key interviews (NYT, FT) known only by relay. Starting epithet 'The Cassandra' was tested and dropped.",
+  },
+  {
+    slug: "sam-altman",
+    research: true,
+    interpretive: true,
+    adversarial: true,
+    editorial: true,
+    verifiedOn: "2026-12-22",
+    publication: "provisional",
+    note: "Written and reviewed with a direct competitor's models; needs a reader without that stake. Hearing transcripts, the unpublished review and both 2025 books not opened.",
+  },
 ];
 
 // Next in the queue (Section 6 priority briefs), in intended order:
