@@ -171,7 +171,7 @@ export const TITANS_RELATIONSHIPS: FigureRelationship[] = [
   },
   {
     from: { slug: "geoffrey-hinton", name: "Geoffrey Hinton" },
-    to: { name: "Yann LeCun" },
+    to: { slug: "yann-lecun", name: "Yann LeCun" },
     type: "institutional-divergence",
     years: "1987–",
     claim:
@@ -231,5 +231,23 @@ export const TITANS_RELATIONSHIPS: FigureRelationship[] = [
     claim:
       "Founders of rival payments companies that merged in 2000 to form what became PayPal. The board removed Musk as chief executive that year and Thiel succeeded him; eBay bought the company in 2002.",
     citations: ["Evidence and sources in the Peter Thiel and Elon Musk dossiers"],
+  },
+  {
+    from: { slug: "fei-fei-li", name: "Fei-Fei Li" },
+    to: { slug: "timnit-gebru", name: "Timnit Gebru" },
+    type: "lineage",
+    years: "2010s",
+    claim:
+      "Gebru took her doctorate at Stanford under Li; the 2017 study estimating neighbourhood demographics from street-level images of cars has Gebru as first author and Li as senior author.",
+    citations: ["Gebru et al., Using deep learning and Google Street View to estimate the demographic makeup of neighborhoods across the United States, PNAS (2017)"],
+  },
+  {
+    from: { slug: "yoshua-bengio", name: "Yoshua Bengio" },
+    to: { slug: "yann-lecun", name: "Yann LeCun" },
+    type: "institutional-divergence",
+    years: "1990s–",
+    claim:
+      "Colleagues at Bell Labs in the 1990s and co-recipients, with Hinton, of the 2018 Turing Award. Since 2023 they have taken opposed public positions on whether advanced AI poses catastrophic risk.",
+    citations: ["ACM, A.M. Turing Award 2018", "Evidence and sources in the Yoshua Bengio and Yann LeCun dossiers"],
   },
 ];

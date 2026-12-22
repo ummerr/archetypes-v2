@@ -11,7 +11,10 @@ import { ILYA_SUTSKEVER } from "./ilya-sutskever";
 import { PETER_THIEL } from "./peter-thiel";
 import { ELON_MUSK } from "./elon-musk";
 import { SATYA_NADELLA } from "./satya-nadella";
+import { YOSHUA_BENGIO } from "./yoshua-bengio";
+import { YANN_LECUN } from "./yann-lecun";
+import { TIMNIT_GEBRU } from "./timnit-gebru";
 
 // Dossiers are registered here as they clear the pipeline. Whether one is
 // *rendered* is decided by manifest.ts, not by its presence in this list.
-export const TITANS_DOSSIERS: Dossier[] = [LARRY_ELLISON, DARIO_AMODEI, STEVE_JOBS, JENSEN_HUANG, GEOFFREY_HINTON, SAM_ALTMAN, DEMIS_HASSABIS, FEI_FEI_LI, ILYA_SUTSKEVER, PETER_THIEL, ELON_MUSK, SATYA_NADELLA];
+export const TITANS_DOSSIERS: Dossier[] = [LARRY_ELLISON, DARIO_AMODEI, STEVE_JOBS, JENSEN_HUANG, GEOFFREY_HINTON, SAM_ALTMAN, DEMIS_HASSABIS, FEI_FEI_LI, ILYA_SUTSKEVER, PETER_THIEL, ELON_MUSK, SATYA_NADELLA, YOSHUA_BENGIO, YANN_LECUN, TIMNIT_GEBRU];
