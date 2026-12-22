@@ -1,0 +1,669 @@
+{
+ "include": [
+  {
+   "id": "e1",
+   "claim": "Nadella was born in Hyderabad, India.",
+   "note": "Rests on Wikipedia alone, used as a finding aid; the sources it cites were not opened. Nothing in this portrait relies on his childhood."
+  },
+  {
+   "id": "e2",
+   "note": "Rests on Wikipedia alone, used as a finding aid; the sources it cites were not opened. A profile seen only in a search excerpt names the awarding university of the first degree as Mangalore University, to which the Manipal college was then affiliated."
+  },
+  {
+   "id": "e3",
+   "claim": "After working at Sun Microsystems he joined Microsoft in 1992; at his appointment as chief executive in 2014 TechCrunch gave his service as 22 years.",
+   "note": "Sun Microsystems rests on Wikipedia and on a company biography that was not opened."
+  },
+  {
+   "id": "e4",
+   "note": "Rests on Wikipedia alone, used as a finding aid; the sources it cites were not opened. No opened source describes what he did in this post."
+  },
+  {
+   "id": "e5",
+   "note": "The date and the first title rest on Wikipedia; TechCrunch confirms the Cloud and Enterprise title at the time of his appointment as chief executive and describes Server and Tools as a $19 billion business. The cloud business therefore predates his appointment as chief executive, and he ran it under Steve Ballmer."
+  },
+  {
+   "id": "e6",
+   "claim": "Steve Ballmer announced that he would retire as Microsoft's chief executive within twelve months, and in September 2013 Microsoft under Ballmer agreed to buy Nokia's devices business. A reviewer of Nadella's 2017 book reports that Nadella says in it that he voted against the purchase.",
+   "note": "Dates rest on Wikipedia. The purchase was the act of Ballmer and the then board, not of Nadella. The book was not opened; the review does not explain what kind of vote it was, and no contemporary record of it was found."
+  },
+  {
+   "id": "e7",
+   "claim": "Microsoft's board named Nadella the company's third chief executive and a director; Bill Gates left the chair to become Founder and Technology Advisor, and John Thompson became chairman.",
+   "note": "The appointment was the board's act."
+  },
+  {
+   "id": "e8",
+   "sources": [
+    "s3",
+    "s94"
+   ],
+   "note": "As summarised by TechCrunch from the SEC filing, which was not opened. The terms were set by the board. Fortune later put the 2014 package at $84.3 million in total; Wikipedia attaches a figure of $84.5 million to a different year."
+  },
+  {
+   "id": "e9",
+   "sources": [
+    "s5",
+    "s142"
+   ],
+   "note": "Announced in his own note to employees, as relayed by TechCrunch; the note itself was not reachable. As TechCrunch quotes it, the note attributed the 12,500 to bringing the Nokia business into line with the rest of the company; it did not announce that the phone business would close. Headcount at 30 June 2014 was about 128,000, including about 25,000 who had arrived with the Nokia business. That this was the largest layoff in the company's history is the common description in later coverage; no opened source tabulates it."
+  },
+  {
+   "id": "e10",
+   "claim": "On stage at the Grace Hopper Celebration of Women in Computing, asked by Maria Klawe what advice he had for women who were not comfortable asking for a raise, he answered that it was less a matter of asking than of trusting the system to give the right raises over time, and that not asking could bring a kind of good karma. The same day he posted that he had been inarticulate and that the industry must close its gender pay gap, and sent all employees a memo saying that he had answered the question entirely wrongly, that he supported equal pay for equal work, that Klawe's advice had been the right advice, and that people who think they deserve a raise should ask.",
+   "note": "The transcript, the post and the full memo are as printed by TechCrunch; the video and the memo's original posting were not opened, so no words are quoted here. The answer, the post and the memo are all his own acts. TechCrunch reports that the answer drew immediate criticism and that the memo followed it. Klawe was president of Harvey Mudd College."
+  },
+  {
+   "id": "e11",
+   "claim": "At Microsoft's annual shareholder meeting, questioned by Jesse Jackson, he was reported to have committed the company to publishing more data on the diversity of its workforce by the end of that month, and to have said that by the company's own figures pay for equal work was within a narrow band.",
+   "note": "Single source. The article is dated 4 December 2014 and describes the meeting as having just taken place; the exact day is inferred. The pay figure is the company's own, as he gave it. No page opened for this atlas records whether the further data was published when promised, or what the company's pay data showed in later years."
+  },
+  {
+   "id": "e12",
+   "note": "The annual report records $7.5 billion of goodwill and asset impairment charges for Phone Hardware, plus restructuring charges. A further 1,850 phone-business jobs were cut in May 2016, with a charge of about $950 million. His email, as quoted by TechCrunch, described a move away from building a standalone phone business and towards the company's own devices within Windows; it did not announce an exit from phones. No opened page records the phone business being closed."
+  },
+  {
+   "id": "e13",
+   "note": "Wording verified in the 2015 annual report, which was opened. The month is Wikipedia's."
+  },
+  {
+   "id": "e14",
+   "note": "A corporate act, announced by Nadella with LinkedIn's chief executive, who was to report to him. European Commission clearance with conditions, December 2016."
+  },
+  {
+   "id": "e15",
+   "note": "Single source; the number of jobs was not confirmed by the company in the report. The same report treats the layoffs and the departure of long-serving executives as parts of a cultural and technological transformation of the company led by Nadella, and says the company had bought more than forty companies since 2014: an early instance of the press's account of his tenure."
+  },
+  {
+   "id": "e16",
+   "claim": "Nadella published Hit Refresh, written with Greg Shaw and Jill Tracie Nichols and with a foreword by Bill Gates: his account of his life and of changing Microsoft's culture around what he calls a growth mindset and around empathy. A TechCrunch reviewer who read it wrote that too much of it felt written by committee and that Microsoft's executives appear in it as little more than names, wrote that its author is known as a private person, and in the same review described what he had achieved at Microsoft as miraculous.",
+   "note": "The book was NOT opened, and nothing is quoted from it; its content is his account at one remove, through this one review. Wikipedia says that its proceeds go to Microsoft Philanthropies, that employees were given a copy, and that another reviewer found it sanitised. The common account that he ended the company's internal rivalries and turned it towards open-source software is commentary; no page opened for this atlas documents it."
+  },
+  {
+   "id": "e17",
+   "claim": "In an essay published under his name in 2017 he wrote that becoming the father of a son with special needs was the turning point of his life.",
+   "note": "His own published account, opened in full; he has repeated it on stage, and it is the origin he himself gives for his emphasis on empathy and on accessibility products. The page also carries a passage marked as an excerpt from his book. No family member is named here, and no reading in this portrait is built on it."
+  },
+  {
+   "id": "e18",
+   "note": "A corporate act. European Commission clearance, October 2018."
+  },
+  {
+   "id": "e19",
+   "claim": "After Microsoft employees circulated a letter addressed to him and to Brad Smith, the company's president, demanding that the company drop a U.S. Army contract of about $479 million to adapt its HoloLens headset for combat use, Nadella told CNN, as relayed and speaking in the first person plural, that a decision of principle had been made not to withhold technology from the institutions that democracies elect to protect their freedoms.",
+   "note": "His words are known only as relayed by TechCrunch from CNN, which was not opened, and are paraphrased. The employees' letter, as TechCrunch quotes it, said they had not signed up to develop weapons and demanded a say in how their work was used. The number of signatories is given as more than 50 by one source and over 200 by another, and the contract as $479 million or $480 million. The company signed the contract in 2018."
+  },
+  {
+   "id": "e20",
+   "note": "A corporate act. The opened report does not name Nadella or describe his part in the negotiation; later reports and trial testimony that do were not opened."
+  },
+  {
+   "id": "e21",
+   "note": "Contract cancelled by the Department of Defense, 6 July 2021; Amazon's allegation of political interference was never adjudicated. The December 2022 award rests on Wikipedia."
+  },
+  {
+   "id": "e22",
+   "note": "The delays and the soldiers' criticism rest largely on Wikipedia's summary of trade press; the handover to Anduril is confirmed by TechCrunch."
+  },
+  {
+   "id": "e24",
+   "claim": "By Wikipedia's account, Microsoft's board elected Nadella chairman in addition to chief executive.",
+   "note": "Rests on Wikipedia alone, used as a finding aid; the sources it cites were not opened. His later official statements are signed as chairman and chief executive."
+  },
+  {
+   "id": "e25",
+   "note": "The harassment matters concerned Activision under its own management, before the purchase."
+  },
+  {
+   "id": "e27",
+   "claim": "Nadella announced in a memo that Microsoft would cut 10,000 jobs, a little under 5% of its workforce, and take a $1.2 billion charge. The memo gave as its first reason the alignment of the company's costs with its revenue and with customer demand, and set out terms for those leaving.",
+   "note": "His own memo, opened on the company's blog. It calls the decisions difficult but necessary. For employees in the United States it lists severance pay it describes as above the market level, six months of continued healthcare and of stock vesting, and sixty days' notice. TechCrunch noted that headcount had risen from 163,000 to 221,000 between 2020 and 2022."
+  },
+  {
+   "id": "e28",
+   "claim": "Five days after the layoff memo, Microsoft announced an extension of its investment in OpenAI lasting several years and described as worth billions of dollars; it was widely reported as $10 billion.",
+   "note": "Neither company stated the amount; $10 billion is from press reports. A statement by Nadella is included in Microsoft's announcement."
+  },
+  {
+   "id": "e29",
+   "sources": [
+    "s43",
+    "s44"
+   ],
+   "claim": "Nadella presented a version of the Bing search engine built on OpenAI's models, which he described as a new beginning for search.",
+   "note": "His words are relayed by TechCrunch and paraphrased. In October 2023 he testified that Bing's share of search had not materially changed."
+  },
+  {
+   "id": "e30",
+   "note": "FTC v. Microsoft (N.D. Cal.): preliminary injunction denied, 11 July 2023. The European Commission approved the deal in May 2023 with remedies, per Wikipedia. No opened source gives Nadella's own testimony at the June 2023 hearing."
+  },
+  {
+   "id": "e31",
+   "sources": [
+    "s36",
+    "s122",
+    "s37",
+    "s139"
+   ],
+   "note": "CMA cleared the restructured deal, 13 October 2023. Microsoft's annual report gives the total purchase price as $75.4 billion. The Ninth Circuit's rejection of the FTC's appeal and the FTC's dismissal of its administrative case in May 2025 rest on Wikipedia alone. Microsoft cut 1,900 gaming jobs in January 2024 and 650 more that September."
+  },
+  {
+   "id": "e32",
+   "note": "Testimony as reported by the Associated Press on Fortune's site. The court ruled against Google in August 2024; that ruling was not opened here. Microsoft's Bing competes with Google in search, so he testified about a competitor."
+  },
+  {
+   "id": "e33",
+   "sources": [
+    "s49",
+    "s45",
+    "s47",
+    "s51",
+    "s147"
+   ],
+   "claim": "OpenAI's board removed Sam Altman as chief executive. Microsoft, including Nadella, was reported to have been told about a minute before the public announcement, and Nadella issued a statement the same day that Microsoft remained committed to its partnership with OpenAI and to Mira Murati, the interim chief executive the board had named, and her team.",
+   "note": "The statement was opened on Microsoft's blog. That he had a minute's notice is Axios as relayed by Fortune; TechCrunch says minutes; a courtroom report of May 2026 that was not opened has him saying he was not told in advance. That he was angry is relayed at second hand from Bloomberg, and is reported, not established."
+  },
+  {
+   "id": "e34",
+   "claim": "Shortly before midnight Pacific time on 19 November, Nadella announced in one statement that Microsoft looked forward to working with Emmett Shear, the second interim chief executive the board had named, and that Altman and Greg Brockman, together with colleagues, would join Microsoft to lead a new advanced AI research team, with the resources they needed. The next day he told CNBC and Bloomberg TV, as relayed, that OpenAI's governance had to change, and left open Altman's return to OpenAI.",
+   "note": "The announcement was his own and was opened on Microsoft's blog. The hiring never took effect. The television remarks are known only as relayed by TechCrunch and are paraphrased. What he did in private during these days is not documented in any page opened for this atlas."
+  },
+  {
+   "id": "e35",
+   "sources": [
+    "s47",
+    "s50",
+    "s53",
+    "s52",
+    "s74",
+    "s49"
+   ],
+   "claim": "Late on 21 November, Pacific time, an agreement in principle for Altman's return to OpenAI under a new initial board was announced, and Nadella said in a statement that Microsoft was encouraged by the changes to the board, which he called a first step towards more stable and better-informed governance, and that he, Altman and Brockman had talked and agreed on their role. Altman formally returned on 29 November 2023, when Microsoft took a non-voting observer's seat on the board; it gave the seat up in July 2024.",
+   "note": "His statement was opened on Microsoft's blog; the formal return and the observer's seat are from TechCrunch's report of 29 November 2023. The dates follow this collection's portrait of Sam Altman. How far he personally brokered the outcome is described differently by different sources: Wikipedia, citing reports that were not opened, says the negotiations were mediated by him; Fortune says Microsoft joined other investors in pressing for Altman's return; his own public line was that governance had to change and that he would work with Altman either way. The UK Competition and Markets Authority later cited Microsoft's role in securing Altman's re-appointment as evidence of influence over OpenAI."
+  },
+  {
+   "id": "e36",
+   "claim": "Nadella announced that Mustafa Suleyman, co-founder of DeepMind and of Inflection AI, would join as executive vice-president and chief executive of a new Microsoft AI organisation reporting to him, with Karén Simonyan and most of Inflection's staff; Microsoft was reported to have paid Inflection about $650 million, mostly as a licence fee. In September 2024 the UK Competition and Markets Authority ruled that the arrangement was a merger within its jurisdiction and cleared it.",
+   "sources": [
+    "s54",
+    "s55",
+    "s57",
+    "s56"
+   ],
+   "note": "The hiring memo is his own. The $650 million is The Information's figure as relayed by TechCrunch; the company did not state it. Reid Hoffman was at once a Microsoft director and an Inflection co-founder, and Bill Gates an Inflection investor. No opened source gives the outcome of any U.S. review."
+  },
+  {
+   "id": "e38",
+   "claim": "The U.S. Cyber Safety Review Board reported on the 2023 intrusion into Microsoft Exchange Online by a group linked to China, which reached the mailboxes of senior U.S. officials. As the Associated Press reported it, the board found that the intrusion could have been prevented, that Microsoft's security culture was inadequate and needed an overhaul, and that the chief executive and the board should direct the change.",
+   "note": "An advisory report with no penalty. The findings are those of an official body as quoted by the Associated Press on Fortune's site and are paraphrased here; the report itself could not be opened. The board found a succession of avoidable errors by the company; it made no findings about Nadella personally. A separate intrusion into Microsoft's own corporate email, attributed to a group linked to Russia, was disclosed in January 2024; Fortune's report of his bonus request ties it to both intrusions.",
+   "sources": [
+    "s59",
+    "s145",
+    "s63"
+   ]
+  },
+  {
+   "id": "e39",
+   "claim": "Nadella told all employees in a memo that security was the company's first priority — “If you’re faced with the tradeoff between security and another priority, your answer is clear: Do security.” — even where that meant delaying new features, and that part of senior executives' pay would depend on progress in security.",
+   "note": "His own memo, opened on the company's blog; the quotation is from that page. It names the review board's findings as its occasion. Microsoft had launched its Secure Future Initiative in November 2023, before the board reported."
+  },
+  {
+   "id": "e40",
+   "claim": "Brad Smith, Microsoft's vice-chair and president, told a U.S. House committee that Microsoft accepted responsibility for each of the issues cited in the board's report, that Nadella had taken on personally the overall accountability for the company's security, and that from 1 July 2024 one-third of the individual-performance part of each senior executive's bonus would rest on cybersecurity.",
+   "note": "Smith's written testimony, opened; Nadella did not testify. The bonus rule was a decision of the board's compensation committee."
+  },
+  {
+   "id": "e41",
+   "claim": "As Fortune reported the 2024 proxy statement, Nadella asked the board to depart from its performance formula and reduce his cash incentive for fiscal 2024 on account of his own accountability for security; the board approved $5.2 million in cash where the formula would have given $10.66 million. His total pay for the year rose to more than $79 million from $48.5 million.",
+   "note": "Fortune's summary and quotation of the proxy statement, which was not opened. The request was his; the award was the board's. By Fortune's account the cash incentive was about an eighth of his total pay, the rise came from stock awards of more than $71 million, and the committee recorded that he agreed the company's performance had been extremely strong."
+  },
+  {
+   "id": "e42",
+   "note": "The June 2024 sequence rests on Wikipedia's summary of trade press; the April 2025 launch after more than a year is confirmed by TechCrunch. Nadella presented the PCs on which the feature was to run; no opened source attributes the decisions about the feature to him personally. In March 2026 Microsoft said it would remove some Copilot entry points from Windows after users complained."
+  },
+  {
+   "id": "e43",
+   "note": "Reports of friction over a clause in the contract concerning artificial general intelligence are relayed from the New York Times and are reported, not established. That the relationship was damaged by the hiring of Suleyman is the characterisation of a competitor, Marc Benioff."
+  },
+  {
+   "id": "e44",
+   "note": "All from anonymous-source reporting by Bloomberg; the FTC has not confirmed it publicly, and no complaint had been filed as far as any source seen here shows. The February 2026 step is from a Bloomberg report that was not opened. No enforcement action was known as of 22 December 2026."
+  },
+  {
+   "id": "e45",
+   "claim": "The UK Competition and Markets Authority closed its review of the Microsoft–OpenAI partnership, finding that Microsoft had a high degree of material influence over OpenAI's commercial policy but did not control it, so that no merger inquiry was required; an FTC staff report of 17 January 2025 had said such partnerships could lock customers in and give investors access to sensitive information.",
+   "note": "CMA: no relevant merger situation, 5 March 2025, as quoted by TechCrunch and paraphrased here. FTC: a staff report only."
+  },
+  {
+   "id": "e46",
+   "note": "European Commission: commitments made binding, no fine, 12 September 2025. Microsoft had settled a separate complaint by the cloud trade body CISPE in July 2024. The UK class claim was pending when last reported; its later status is not known from any opened source."
+  },
+  {
+   "id": "e47",
+   "claim": "At Microsoft's 50th-anniversary event two employees separately interrupted proceedings to protest the company's contracts with the Israeli military, one of them during a panel with Nadella, Bill Gates and Steve Ballmer; Microsoft was reported to have dismissed both within days.",
+   "note": "The dismissals are reported by CNBC as relayed by TechCrunch. Earlier dismissals after a vigil in October 2024, and the removal of five employees from a meeting with Nadella in February 2025, rest on Wikipedia alone. The dismissals were company actions; no source attributes them to Nadella personally, and who inside Microsoft decided them is not stated in any source seen."
+  },
+  {
+   "id": "e48",
+   "claim": "Microsoft published an unsigned statement that internal and external reviews had so far found no evidence that its Azure and AI technologies had been used to target or harm people in Gaza, while saying that it could not see how customers used software on their own servers.",
+   "note": "A company statement, opened and paraphrased. Days later an employee interrupted Nadella's keynote at the Build conference, per Wikipedia alone."
+  },
+  {
+   "id": "e49",
+   "note": "Microsoft's commissioning of the review is in its own statement. The sit-in in Smith's office and seven arrests are from TechCrunch; the earlier encampment, twenty arrests and the number dismissed rest on Wikipedia. The Guardian's reporting was not opened."
+  },
+  {
+   "id": "e50",
+   "claim": "Brad Smith told employees that the review had found evidence supporting parts of The Guardian's reporting, and that Microsoft had stopped and disabled a set of services to a unit within Israel's Ministry of Defense.",
+   "note": "A decision of the company, announced by Smith, who wrote of it in the first person plural; opened on Microsoft's blog and paraphrased. He wrote that the review was still under way. It followed the May 2025 statement of no evidence. Microsoft's position is that the two statements concern different questions and different information. The outcome of the completed review, and later changes reported at Microsoft's Israeli subsidiary, were not verified from any opened source and are not used in this portrait."
+  },
+  {
+   "id": "e52",
+   "claim": "Microsoft cut about 6,000 jobs in May 2025 and about 9,000 more on 2 July 2025 — more than 15,000 in the year. Its net income for the quarter to March 2025 was $25.8 billion, 18% more than a year before.",
+   "note": "Company-confirmed figures as relayed from CNBC. A TechCrunch report of July 2025 described the cuts as coming in a period of record profitability; the phrase is the reporter's, no opened page tabulates a record, and the cut of 2 July fell in a quarter whose results had not yet been reported. Bloomberg, as relayed, reported that Judson Althoff told staff that AI had saved more than $500 million in call-centre costs; that was Althoff's statement, and nothing here establishes how many jobs were cut because of AI."
+  },
+  {
+   "id": "e53",
+   "claim": "Nadella wrote to all employees that the job cuts had been weighing heavily on him and that such decisions were among the most difficult “we”, in the memo's word, have to make. He wrote that he wanted to acknowledge an apparent incongruence: that by every objective measure Microsoft was thriving, was investing more in capital equipment than ever, and had a headcount that was relatively unchanged, and that at the same time, again in the first person plural, it had undergone layoffs. Of that he wrote: “This is the enigma of success in an industry that has no franchise value.” The memo's last section, on culture, begins: “Growth mindset has served us well over the last decade—the everyday practice of being a learn-it-all, not a know-it-all.”",
+   "note": "His own memo, opened in full on the company's blog; both quotations are from that page. The memo speaks of the cuts in the first person plural throughout, which includes its signer. It sets the company's success beside the layoffs as something hard to reconcile, not as a mitigation. It thanks those who left, says that some talent in the industry and at Microsoft was being rewarded at levels never seen before, and gives a general account of the cause: a process of unlearning and learning, new business models and a new way of producing software. It does not say which roles were cut, why those, or what part AI played. Annual reports give about 228,000 employees at 30 June 2024 and 2025, and about 223,000 at 30 June 2026."
+  },
+  {
+   "id": "e54",
+   "claim": "Nadella appointed Judson Althoff chief executive of Microsoft's commercial business, writing that this would let him and the engineering leaders concentrate on the company's most ambitious technical work; in January 2025 he had created an engineering group called CoreAI under Jay Parikh.",
+   "note": "Both are his own memos, opened and paraphrased."
+  },
+  {
+   "id": "e55",
+   "sources": [
+    "s90",
+    "s91",
+    "s92",
+    "s122"
+   ],
+   "note": "A corporate agreement announced jointly and unsigned; the opened texts do not describe Nadella's part. Any declaration by OpenAI that it had reached artificial general intelligence was to be verified by an independent panel. Microsoft's 2026 annual report gives its holding as about 25% as converted at 30 June 2026, and records $13.0 billion of total funding commitments to OpenAI and $24.1 billion of fiscal 2026 revenue from it."
+  },
+  {
+   "id": "e56",
+   "sources": [
+    "s94",
+    "s155",
+    "s156",
+    "s162"
+   ],
+   "claim": "As Fortune reported the 2025 proxy statement, Nadella's pay for fiscal 2025 was $96.5 million, of which more than $84 million was stock awards; the award was the board's.",
+   "note": "The proxy statement was not opened. Fortune reports the compensation committee as attributing the award to his positioning of the company in AI, and says about 90% of his pay is in shares. A figure of about $90.6 million for fiscal 2026 is known only from a search-result summary of an unopened filing and is not used."
+  },
+  {
+   "id": "e57",
+   "note": "As summarised by TechCrunch in January and July 2026; neither company's announcement was opened for this portrait. Anthropic makes the models with which this atlas is written."
+  },
+  {
+   "id": "e58",
+   "claim": "Nadella wrote on his personal blog, as relayed, that the industry needed to move past the argument over whether AI output was slop or sophistication; the post was mocked online.",
+   "note": "Known only through TechCrunch's quotation and paraphrased; the blog was not opened. A mocking nickname for the company that circulated afterwards rests on Wikipedia."
+  },
+  {
+   "id": "e59",
+   "sources": [
+    "s103",
+    "s104",
+    "s107",
+    "s111"
+   ],
+   "note": "On the call Nadella said that Microsoft 365 Copilot had 15 million paid seats. That he was under pressure from investors is TechCrunch's characterisation. By April 2026 the company claimed more than 20 million paid Copilot seats."
+  },
+  {
+   "id": "e61",
+   "claim": "After OpenAI's deal with Amazon, worth up to $50 billion, Microsoft and OpenAI amended their agreement: Microsoft's licence became non-exclusive through 2032, Microsoft stopped paying OpenAI a share of revenue, OpenAI's payments of a share of revenue to Microsoft continued through 2030 under a cap, and OpenAI could sell through any cloud.",
+   "note": "An unsigned corporate announcement, opened. TechCrunch relays the Financial Times that Microsoft had contemplated legal action; that is reported, not established. Two days later Nadella told analysts, as relayed, that Microsoft fully intended to make use of the rights to OpenAI's technology that it retained."
+  },
+  {
+   "id": "e63",
+   "claim": "Nadella testified in Musk v. Altman in Oakland, where Microsoft was a defendant on a claim of aiding and abetting a breach of charitable trust; in a two-word phrase that TechCrunch quotes, he described the November 2023 removal of Altman as the work of amateurs.",
+   "sources": [
+    "s113",
+    "s114",
+    "s147"
+   ],
+   "note": "That he testified, and the two-word phrase, are in an opened TechCrunch report; this collection's portrait of Sam Altman records the same testimony. The date and the rest of his testimony come from reports that were not opened and were seen only in search results."
+  },
+  {
+   "id": "e64",
+   "note": "Musk v. Altman (N.D. Cal.): all claims, including the claim against Microsoft, dismissed as untimely on 18 May 2026; the merits were not decided. Appeal status unknown. Microsoft's spokesperson welcomed the verdict."
+  },
+  {
+   "id": "e65",
+   "sources": [
+    "s117",
+    "s100",
+    "s122"
+   ],
+   "claim": "Microsoft cut about 4,800 jobs, 2.1% of staff, including 1,600 in Xbox; the memo was that of the chief people officer, Amy Coleman, and said, as relayed, that the roles were not being replaced by AI, but that AI was changing how work was done and that some everyday tasks could now be automated.",
+   "note": "Coleman's memo, as quoted by TechCrunch and paraphrased. The annual report puts headcount at about 223,000 at 30 June 2026, before these cuts. Nadella himself said in April 2025 that 20 to 30% of the code in some of the company's repositories was written by software. Whether, and how far, the cuts of 2025 and 2026 were caused by AI is not established by any source seen."
+  },
+  {
+   "id": "e66",
+   "sources": [
+    "s122",
+    "s120",
+    "s95",
+    "s96",
+    "s129"
+   ],
+   "note": "Annual-report figures (additions to property and equipment, on a cash basis). TechCrunch's capital-expenditure figures include finance leases and are higher. Azure revenue passed $75 billion in fiscal 2025. In October 2026 TechCrunch reported Microsoft as the one large cloud company with positive free cash flow that quarter."
+  },
+  {
+   "id": "e67",
+   "claim": "An unredacted brief by the New York Times in its copyright suit against OpenAI and Microsoft quoted Nadella's deposition, as TechCrunch reports it, as saying that paywalled material should be licensed by anyone who wants to use it to ground or train AI systems.",
+   "note": "New York Times v. Microsoft and OpenAI (S.D.N.Y.), pending. The words are the plaintiff's selection from sealed exhibits, reported by TechCrunch and paraphrased here; the deposition itself is not public."
+  },
+  {
+   "id": "e68",
+   "sources": [
+    "s124",
+    "s125",
+    "s101",
+    "s102"
+   ],
+   "note": "Nothing in any opened page connects the two events. The suspension is an administrative allegation with no finding by a court, and its outcome is unknown; Microsoft said it would give the administration more information. A second TechCrunch item the same day describes the sanction differently, as suspension from the H-1B programme. Microsoft was listed among donors to the President's inaugural fund and to a White House ballroom. In September 2025 the President had publicly demanded that Microsoft dismiss its head of global affairs; no opened source records Nadella's response.",
+   "claim": "The U.S. Labor Department suspended Microsoft and several other companies from the permanent labor certification programme used to sponsor foreign workers for green cards, alleging abuse. On the same day President Trump awarded Nadella the National Medal of Technology and Innovation."
+  },
+  {
+   "id": "e69",
+   "claim": "Microsoft confirmed a voluntary exit offer to about 60,000 U.S. employees, after a first offer of voluntary retirement in April 2026 to about 7% of U.S. staff. At a conference in November Nadella said, as relayed, that the offer was meant to let people feel they had a choice, that the company was being reorganised so that staff direct AI systems in their work, that this was hard for some, and that it had to be done. On a podcast the week before he said, as relayed, that the way the industry had talked about AI, for which he used the first person plural, had created great anxiety in people about control over their own futures.",
+   "sources": [
+    "s127",
+    "s130",
+    "s112"
+   ],
+   "note": "Both offers were announced in notes from Amy Coleman; the explanation is Nadella's, known only as relayed by TechCrunch from the DealBook Summit and a podcast, neither opened, and paraphrased. By TechCrunch's account he did not say that staff were being replaced by AI. The April offer went to employees whose age and years of service totalled 70 or more, and later reporting says more than 30% of about 8,750 eligible accepted."
+  },
+  {
+   "id": "e70",
+   "sources": [
+    "s126",
+    "s132",
+    "s134",
+    "s161",
+    "s121",
+    "s122",
+    "s133"
+   ],
+   "claim": "In posts and a personal-blog essay between October and December 2026 Nadella, as relayed, called for AI models to be contained from the start and endorsed legal limits on the most dangerous AI capabilities. In the essay, of 20 December, he quoted a banker's comparison of paying frontier AI laboratories for cyber defence to buying a fire extinguisher from the arsonists, wrote that he had been reflecting on it, and wrote that he wished the laboratories put more of their effort into defensive advances.",
+   "note": "Known only through TechCrunch's quotations, paraphrased here; his posts were not opened. TechCrunch described the essay as an attack on the laboratories; the stronger words are the reporter's and not his. In the essay he included the providers of the infrastructure such models run on, Microsoft among them, in the responsibility to detect attacks. Microsoft is itself an investor in two such laboratories, OpenAI and Anthropic, and resells their models. He was also reported that month among the personal investors in a company that sells security for AI agents."
+  }
+ ],
+ "custom": [
+  {
+   "id": "e101",
+   "date": "2014-06-30",
+   "status": "established",
+   "sources": [
+    "s142",
+    "s122"
+   ],
+   "claim": "Microsoft's annual report for fiscal 2014, the year in which Nadella was appointed, gives revenue of $86.8 billion, net income of $22.1 billion and about 128,000 employees; the report for fiscal 2026 gives revenue of $331.8 billion, net income of $133.7 billion and about 223,000 employees.",
+   "note": "Read on the opened annual reports. The 2014 headcount includes about 25,000 employees who had arrived with the Nokia business that April; later headcounts include companies acquired since. The figures are the company's, not a measure of any one person's contribution."
+  },
+  {
+   "id": "e102",
+   "date": "2024-04-02",
+   "status": "established",
+   "sources": [
+    "s59",
+    "s145"
+   ],
+   "claim": "As the Associated Press reported the Cyber Safety Review Board's report, the board also said that Microsoft had published an inaccurate statement about the cause of the 2023 intrusion in September 2023 and did not correct it until March 2024, after the board had repeatedly asked; that the company's culture had given too low a priority to security investment and risk management; and that Microsoft should hold back new features in its cloud until security had substantially improved.",
+   "note": "From the opened Associated Press report on Fortune's site, paraphrased; the board's report itself was not opened. These are findings about the company. Microsoft said in reply that it appreciated the investigation and would continue to harden its systems."
+  },
+  {
+   "id": "e103",
+   "date": "2024-06-13",
+   "status": "established",
+   "sources": [
+    "s61"
+   ],
+   "claim": "In his written testimony to the House committee Brad Smith described Nadella as having led Microsoft from 2014 through a cultural transformation built on a growth mindset, and said the company would draw on that experience to change its security culture.",
+   "note": "Smith's testimony, opened on Microsoft's blog and paraphrased. It shows the company presenting the account of cultural change under Nadella as its own history, to a committee examining its security failures; it is not independent evidence that the account is accurate."
+  },
+  {
+   "id": "e104",
+   "date": "2026-07",
+   "status": "reported",
+   "sources": [
+    "s122",
+    "s121",
+    "s120",
+    "s136"
+   ],
+   "claim": "Microsoft's shareholder letter for fiscal 2026, signed by Nadella, lists Anthropic with OpenAI, Mistral and others among the suppliers of AI models that Microsoft offers its customers; TechCrunch reported that Microsoft recorded a gain of $3.2 billion on its Anthropic investment in the quarter to June 2026; and Bloomberg, as relayed by TechCrunch, reported that at an internal meeting in July 2026 Microsoft executives set out a plan for sales staff to compare the AI products of rivals, OpenAI, Google and Anthropic among them, unfavourably with Microsoft's own.",
+   "note": "The shareholder letter and the two TechCrunch reports were opened; Bloomberg's report was not, and no company filing was opened for the gain. By the relayed account one named executive compared Microsoft's assistant directly with Anthropic's. The meeting was led by other executives; nothing attributes it to Nadella. On an earnings call that month he said, as relayed, that customers should be able to choose among models from several suppliers, including both laboratories and Microsoft itself. Anthropic makes the models with which this atlas is written."
+  },
+  {
+   "id": "e105",
+   "date": "2026-12-21",
+   "status": "reported",
+   "sources": [
+    "s134"
+   ],
+   "claim": "TechCrunch reported that OpenAI accounted for about 45% of Microsoft's commercial backlog of contracted future revenue at the end of 2025, and that the backlog had since grown to $677 billion.",
+   "note": "TechCrunch's figures, in its report on Nadella's December 2026 essay; no company filing was opened for them."
+  }
+ ],
+ "sourceOverrides": {
+  "s1": {
+   "citation": "Wikipedia, 'Satya Nadella' (wikitext as of 22 December 2026). Used as a finding aid; the sources it cites were not opened"
+  },
+  "s4": {
+   "citation": "Ingrid Lunden, TechCrunch, report on Bill Gates's move from chairman to technology adviser and John Thompson's appointment as chairman (4 February 2014)",
+   "href": null
+  },
+  "s6": {
+   "citation": "Alex Wilhelm, TechCrunch, report on Nadella's answer about pay rises at the Grace Hopper Celebration, printing the transcript, his post and his memo to employees (9 October 2014)",
+   "href": null
+  },
+  "s13": {
+   "citation": "Ron Miller, TechCrunch, report on Microsoft's sales reorganisation, layoffs and executive departures (10 July 2017)",
+   "href": null
+  },
+  "s17": {
+   "citation": "Michal Lev-Ram, Fortune, report of Nadella's remarks on empathy at a Fortune event (3 October 2017)",
+   "href": null
+  },
+  "s45": {
+   "citation": "Kyle Wiggers, TechCrunch, report on investors' reaction to the removal of Sam Altman, relaying Bloomberg and others (19 November 2023)",
+   "href": null
+  },
+  "s49": {
+   "citation": "Paolo Confino, Fortune, summary of the removal of Sam Altman and what followed (20 November 2023)",
+   "href": null
+  },
+  "s58": {
+   "citation": "Julie Bort, TechCrunch, report of Marc Benioff's remarks on Microsoft and OpenAI, with background on the end of cloud exclusivity (22 January 2025)",
+   "href": null
+  },
+  "s66": {
+   "citation": "Sarah Perez, TechCrunch, report on Microsoft's removal of some Copilot entry points from Windows (20 March 2026)",
+   "href": null
+  },
+  "s75": {
+   "citation": "Ram Iyer, TechCrunch, report on the European Commission's acceptance of Microsoft's commitments on Teams (12 September 2025)",
+   "href": null
+  },
+  "s85": {
+   "citation": "Rebecca Bellan, TechCrunch, report relaying Bloomberg on Judson Althoff's remarks to staff about savings from AI (9 July 2025)",
+   "href": null
+  },
+  "s87": {
+   "citation": "Julie Bort, TechCrunch, report on Nadella's personal-blog post of 4 January 2026 about AI output (5 January 2026)",
+   "href": null
+  },
+  "s101": {
+   "citation": "Amanda Silberling, TechCrunch, report on the White House's list of donors to its ballroom (23 October 2025)",
+   "href": null
+  },
+  "s102": {
+   "citation": "Anthony Ha, TechCrunch, report on the President's public demand concerning Microsoft's head of global affairs (27 September 2025)",
+   "href": null
+  },
+  "s104": {
+   "citation": "Julie Bort, TechCrunch, report on Microsoft's earnings call of 28 January 2026 and Copilot usage figures (29 January 2026)",
+   "href": null
+  },
+  "s107": {
+   "citation": "Russell Brandom, TechCrunch, report comparing large technology companies' capital spending on AI (5 February 2026)",
+   "href": null
+  },
+  "s108": {
+   "citation": "Julie Bort, TechCrunch, report on the April 2026 amendment of the Microsoft–OpenAI agreement, relaying the Financial Times (27 April 2026)",
+   "href": null
+  },
+  "s110": {
+   "citation": "Julie Bort, TechCrunch, report on Nadella's remarks on Microsoft's earnings call of 29 April 2026 (29 April 2026)",
+   "href": null
+  },
+  "s113": {
+   "citation": "Tim Fernholz, TechCrunch, report on testimony at the trial of Musk v. Altman (13 May 2026)",
+   "href": null
+  },
+  "s120": {
+   "citation": "Julie Bort, TechCrunch, report on Microsoft's earnings call of 29 July 2026 and fiscal 2026 results (29 July 2026)",
+   "href": null
+  },
+  "s123": {
+   "citation": "Rebecca Bellan, TechCrunch, report on unredacted filings by the New York Times in its copyright suit against OpenAI and Microsoft (17 September 2026)",
+   "href": null
+  },
+  "s125": {
+   "citation": "Dominic-Madori Davis, TechCrunch, report on the award of National Medals of Technology and Innovation (8 October 2026)",
+   "href": null
+  },
+  "s126": {
+   "citation": "Anthony Ha, TechCrunch, report on Nadella's post about containing AI models (10 October 2026)",
+   "href": null
+  },
+  "s129": {
+   "citation": "Rebecca Bellan, TechCrunch, report on large technology companies' AI spending and cash flow (30 October 2026)",
+   "href": null
+  },
+  "s130": {
+   "citation": "Julie Bort, TechCrunch, report of Nadella's remarks on Microsoft's voluntary exit offer at the DealBook Summit and on a podcast (18 November 2026)",
+   "href": null
+  },
+  "s132": {
+   "citation": "Julie Bort, TechCrunch, report on posts by Nadella and Brad Smith calling for legislation on AI (8 December 2026)",
+   "href": null
+  },
+  "s134": {
+   "citation": "Julie Bort, TechCrunch, report on Nadella's personal-blog essay of 20 December 2026 about AI and cybersecurity (21 December 2026)",
+   "href": null
+  },
+  "s136": {
+   "citation": "Lucas Ropek, TechCrunch, report relaying Bloomberg on a Microsoft sales meeting about competing AI products (15 July 2026)",
+   "href": null
+  },
+  "s141": {
+   "citation": "Wikipedia, 'Steve Ballmer'. Used as a finding aid for the dates of his retirement announcement and of the Nokia agreement"
+  },
+  "s27": {
+   "citation": "Ron Miller, TechCrunch, report on the litigation over the Pentagon's JEDI cloud contract (8 September 2020)",
+   "href": null
+  },
+  "s28": {
+   "citation": "Ron Miller, TechCrunch, report on the Department of Defense's cancellation of the JEDI cloud contract (6 July 2021)",
+   "href": null
+  },
+  "s40": {
+   "citation": "Ron Miller, TechCrunch, analysis of Microsoft's January 2023 job cuts against its earlier hiring (20 January 2023)",
+   "href": null
+  },
+  "s55": {
+   "citation": "Julie Bort, TechCrunch, report on the terms of Microsoft's arrangement with Inflection AI, relaying The Information (21 March 2024)",
+   "href": null
+  },
+  "s68": {
+   "citation": "Connie Loizos, TechCrunch, report relaying the New York Times on a clause in the Microsoft–OpenAI contract (17 October 2024)",
+   "href": null
+  },
+  "s70": {
+   "citation": "Bloomberg, on Fortune's site, report from unnamed sources that the Federal Trade Commission had opened an investigation of Microsoft (27 November 2024)",
+   "href": null
+  },
+  "s71": {
+   "citation": "Leah Nylen, Bloomberg, on Fortune's site, report from unnamed sources on the continuation of the Federal Trade Commission's Microsoft investigation (12 March 2025)",
+   "href": null
+  },
+  "s100": {
+   "citation": "Maxwell Zeff, TechCrunch, report of Nadella's remarks on the share of Microsoft's code written by software (29 April 2025)",
+   "href": null
+  },
+  "s111": {
+   "citation": "Julie Bort, TechCrunch, report on Microsoft's figures for paid Copilot seats (29 April 2026)",
+   "href": null
+  },
+  "s124": {
+   "citation": "Aisha Malik, TechCrunch, report on the Labor Department's suspension of Microsoft and other companies from a labour-certification programme, relaying Reuters and the Associated Press (8 October 2026)",
+   "href": null
+  },
+  "s81": {
+   "citation": "Rebecca Szkutak, TechCrunch, report on Microsoft's disabling of services to a unit of Israel's Ministry of Defense (25 September 2025)",
+   "href": null
+  },
+  "s121": {
+   "citation": "Julie Bort, TechCrunch, report on the gains Microsoft recorded on its Anthropic and OpenAI investments in the quarter to June 2026 (29 July 2026)",
+   "href": null
+  },
+  "s143": {
+   "citation": "Satya Nadella with Greg Shaw and Jill Tracie Nichols, Hit Refresh (Harper Business, 2017). Not opened; known through one review and Wikipedia",
+   "href": null
+  },
+  "s144": {
+   "citation": "Microsoft Corporation, Definitive Proxy Statement for fiscal 2026 (SEC). Not opened; search summary only",
+   "href": null
+  },
+  "s145": {
+   "citation": "Cyber Safety Review Board, Review of the Summer 2023 Microsoft Exchange Online Intrusion (2024). Not opened; wording as reported by the Associated Press",
+   "href": null
+  },
+  "s146": {
+   "citation": "The Guardian, with +972 Magazine and Local Call, reporting of August 2025 on an Israeli military unit's use of Azure. Not opened; known through Microsoft's statements and TechCrunch",
+   "href": null
+  },
+  "s147": {
+   "citation": "Courthouse News Service, report of Nadella's testimony in Musk v. Altman (May 2026). Not opened; search results only",
+   "href": null
+  },
+  "s151": {
+   "citation": "Bloomberg, report on the Federal Trade Commission's Microsoft investigation (13 February 2026). Not opened; search results only",
+   "href": null
+  },
+  "s152": {
+   "citation": "CNBC, report of Nadella's testimony in United States v. Google (2 October 2023). Not opened; search results only",
+   "href": null
+  },
+  "s153": {
+   "citation": "Microsoft, executive biography of Satya Nadella. Not opened; search excerpt only",
+   "href": null
+  },
+  "s155": {
+   "citation": "The Register, report on Nadella's fiscal 2025 pay (22 October 2025). Not opened; search results only",
+   "href": null
+  },
+  "s156": {
+   "citation": "GeekWire, report on Nadella's fiscal 2025 pay (2025). Not opened; search summary only",
+   "href": null
+  },
+  "s160": {
+   "citation": "CNN Business, interview with Satya Nadella on the Army HoloLens contract (25 February 2019). Not opened; known as relayed by TechCrunch",
+   "href": null
+  },
+  "s161": {
+   "citation": "Satya Nadella, personal blog posts of January, July and December 2026. Not opened; known as quoted by TechCrunch",
+   "href": null
+  },
+  "s162": {
+   "citation": "Microsoft Corporation, Definitive Proxy Statements for fiscal 2024 and fiscal 2025 (SEC). Not opened; known as reported by Fortune",
+   "href": null
+  }
+ }
+}

@@ -1,0 +1,725 @@
+{
+ "include": [
+  {
+   "id": "e1",
+   "note": "Month, year and city are in Fortune's 2014 profile; the day rests on Wikipedia, whose own sources were not opened."
+  },
+  {
+   "id": "e2",
+   "note": "Cleveland and the age of one rest on Wikipedia alone; a 2016 Fortune report says his parents immigrated when he was a toddler. No primary record was opened.",
+   "sources": [
+    "s1",
+    "s56"
+   ]
+  },
+  {
+   "id": "e3",
+   "note": "Fortune's 2014 profile, built on interviews with him, says only that his father's engineering work moved the family to America, then to Africa, then back, and that he changed elementary schools seven times. The dates and places in southern Africa rest on Wikipedia, citing reporting and a biography that were not opened.",
+   "sources": [
+    "s13",
+    "s1"
+   ]
+  },
+  {
+   "id": "e4",
+   "note": "Fortune 2014. Fortune's 2007 feature puts it differently: once ranked among the country's leading players under 21."
+  },
+  {
+   "id": "e6",
+   "note": "Fortune's 2023 article, for which he was interviewed, describes the paper as having become one of the surer routes to success in Silicon Valley and reports that he continued to host dinners for its staff."
+  },
+  {
+   "id": "e7",
+   "claim": "He graduated from Stanford in 1989 with a bachelor's degree in philosophy, having studied under René Girard, whose theory of mimetic desire he has repeatedly cited; he later took a law degree at Stanford Law School.",
+   "note": "The year of the law degree (1992) rests on Wikipedia.",
+   "sources": [
+    "s15",
+    "s13",
+    "s20",
+    "s1"
+   ]
+  },
+  {
+   "id": "e9",
+   "claim": "He clerked for a federal appeals judge, by Wikipedia's account, then joined the New York law firm Sullivan & Cromwell, which he left after about seven months, and then worked as a derivatives trader at a unit of Credit Suisse.",
+   "note": "The clerkship rests on Wikipedia alone. The firm and the count of seven months and three days are his own words to Fortune in 2014, where he called it the unhappiest period of his life; the trading job is in the same profile."
+  },
+  {
+   "id": "e11",
+   "note": "The book was not opened. Fortune (2014) describes a passage defending a law-student friend who in 1992 shouted an anti-gay slur outside a resident fellow's cottage as a protest against speech codes, and says he told The New Yorker in 2011 that he regretted writing about the incident. A 2016 Fortune report gives the book's year as 1996.",
+   "sources": [
+    "s13",
+    "s1",
+    "s112"
+   ]
+  },
+  {
+   "id": "e13",
+   "note": "December 1998 is Wikipedia's date. Fortune (2014) says the first company he funded in Silicon Valley, a web calendar started by Nosek, failed and lost the $100,000 he had put in."
+  },
+  {
+   "id": "e14",
+   "note": "Wikipedia, citing a company filing not opened: announced as a merger of equals."
+  },
+  {
+   "id": "e15",
+   "note": "Fortune (2023): executives delivered letters of no confidence to the board, which removed him; September per Fortune, October per Wikipedia. Thiel's personal part is characterised, not documented, on the pages opened: Fortune's review of the 2021 biography says he helped lead the removal, and another Fortune piece describes it in similar terms. No account by Thiel himself was found. Musk wrote in 2010 that Thiel had replaced him as chief executive and had since become one of the biggest investors in SpaceX."
+  },
+  {
+   "id": "e16",
+   "note": "The figure for his share is Fortune's (2014)."
+  },
+  {
+   "id": "e17",
+   "note": "Fortune 2014. He had started an earlier fund in 1996 with about $1 million raised from friends and family."
+  },
+  {
+   "id": "e19",
+   "note": "The year is 2003 in some accounts (incorporation) and 2004 in others (launch). Wikipedia, citing a newspaper report not opened, puts In-Q-Tel's share at about $2 million of an initial $30 million. Fortune (2025) says two leading venture firms declined to invest. His stated premise, to Fortune in 2014: PayPal's anti-fraud methods applied to terrorism, with “more security with fewer privacy violations”. The chief executive is Alex Karp. Founders Fund led a later financing round in 2010."
+  },
+  {
+   "id": "e20",
+   "note": "Fortune 2014 and 2025. The start of his directorship is given as 2004 by Wikipedia and 2005 by a Bloomberg report.",
+   "sources": [
+    "s13",
+    "s37",
+    "s35",
+    "s1"
+   ]
+  },
+  {
+   "id": "e21",
+   "note": "Partners said in 2022 that he is involved in the firm's decisions above a certain size. Fortune (2014) quotes a limited partner placing its funds in the top quartile or decile. The firm closed a $4.6 billion fund in 2025."
+  },
+  {
+   "id": "e22",
+   "note": "Founding year from Fortune 2014; the gifts from Fortune's 2007 feature and MIT Technology Review (2025)."
+  },
+  {
+   "id": "e23",
+   "claim": "Valleywag, a blog owned by Gawker Media, published a post about his sexuality, which he described in 2016 as a violation of his privacy.",
+   "note": "Recorded only as background to the litigation. His description is from his 2016 op-ed, as another outlet quotes it. Gawker and many commentators attributed his funding of litigation against the company to this post; he gave his aim differently (see e38), and the motive is not established. Date from Wikipedia's citation of the post."
+  },
+  {
+   "id": "e24",
+   "note": "The fund's act. TechCrunch reports that Luke Nosek led the investment and took the board seat, and that the amount first planned was about $5 million. The fund's later gain is not his personal gain; the division was not established.",
+   "sources": [
+    "s87",
+    "s88",
+    "s5"
+   ]
+  },
+  {
+   "id": "e25",
+   "note": "Wikipedia, citing a magazine report not opened. Fortune (2014) says he spoke of the project almost in the past tense, as hard to do technologically and culturally. Fortune's profile describes him as a co-founder of the institute, which is more than the seed money recorded by Wikipedia."
+  },
+  {
+   "id": "e26",
+   "note": "Peak assets are given as more than $6 billion (Fortune), more than $7 billion and $8 billion (Wikipedia articles). He told Fortune in 2014 that the firm had not fully believed its own theories about how bad things were; the fund held about $200 million by then."
+  },
+  {
+   "id": "e27",
+   "claim": "Cato Unbound published his essay 'The Education of a Libertarian'. As other publications reproduce it, the essay says he no longer believes freedom and democracy to be compatible; that since 1920 the growth in the number of welfare beneficiaries and the extension of the vote to women, two constituencies it calls difficult for libertarians, have made capitalist democracy a contradiction in terms; and that the task is to find an escape from politics, for which it proposes cyberspace, outer space and seasteading.",
+   "note": "The essay was NOT opened. Its wording is known here only from Wikipedia's quotation and from two paragraphs reproduced by TechCrunch in 2017; this record paraphrases them. On the relayed text the passage describes voting constituencies and does not propose removing anyone's vote. No withdrawal of the essay's premise was found on any page opened. The reference work that reproduces the sentence about 1920 names a different essay of his, 'The Straussian Moment', in its text while citing this one; this record follows the citation. The TechCrunch page reproduces a different passage and does not contain that sentence."
+  },
+  {
+   "id": "e28",
+   "claim": "After the essay drew criticism he added a note which, as Wikipedia summarises it, called the passage a commonplace observation about voting patterns, said that women's right to vote was not under threat and that removing it would solve nothing, and urged attention to projects outside voting and politics.",
+   "note": "The note itself was not opened and its date within 2009 is not established here; this record says no more than the reference work's summary. A 2016 TechCrunch opinion piece says he later walked the comments back, and that piece corrected its own first description of his view."
+  },
+  {
+   "id": "e29",
+   "note": "Announced at a technology conference; the first class of 24 was chosen from more than 400 applicants in May 2011. Larry Summers in 2013 called it the most misdirected philanthropy of the decade. Wikipedia gives the present terms as $250,000 over two years for people aged 22 or under."
+  },
+  {
+   "id": "e30",
+   "claim": "He was granted New Zealand citizenship by the Minister of Internal Affairs under a provision for exceptional circumstances, although he had not lived in the country and had spent about 12 days there; the grant was not made public.",
+   "note": "Released documents, as relayed: granted for his entrepreneurship and philanthropy although he did not fully meet the eligibility requirements. The usual requirement is 1,350 days' presence over five years. The file itself was not opened.",
+   "sources": [
+    "s46",
+    "s48",
+    "s47",
+    "s1",
+    "s106"
+   ]
+  },
+  {
+   "id": "e31",
+   "note": "Fortune (2014) says the investment had netted him more than $1 billion in cash. A 2025 Fortune article reckoned that the shares sold in August 2012 would by then have been worth nearly $15 billion more."
+  },
+  {
+   "id": "e32",
+   "note": "A 2019 report relayed by Wikipedia says he lent the firm his name and was not operationally involved."
+  },
+  {
+   "id": "e33",
+   "note": "The book was not opened. Fortune (2014) reports its argument that competition and capitalism are opposed and that founders should seek monopolies. The student first posted the notes without asking and then with Thiel's agreement."
+  },
+  {
+   "id": "e34",
+   "note": "Overseas Investment Office statement, as relayed. Price given as about US$10 million or NZ$13.5 million."
+  },
+  {
+   "id": "e35",
+   "note": "Dates rest on Wikipedia. Why the arrangement ended was not established on any page opened.",
+   "sources": [
+    "s1",
+    "s60"
+   ]
+  },
+  {
+   "id": "e36",
+   "claim": "He was named among the founding funders of the non-profit OpenAI at its launch. A 2023 review of its tax filings found no record of funds from him; a 2025 magazine article says he put millions into it; a 2024 magazine entry lists OpenAI among Founders Fund's holdings.",
+   "note": "The accounts conflict on whether he personally gave money. A holding by Founders Fund would be the fund's investment in the later for-profit company, not a gift by him.",
+   "sources": [
+    "s85",
+    "s84",
+    "s86",
+    "s93"
+   ],
+   "status": "disputed"
+  },
+  {
+   "id": "e37",
+   "note": "Bollea's suit and a jury's verdict; Thiel's funding was not public at the time. Before trial, two higher-court rulings on an injunction had treated the publication as protected speech. Afterwards: post-trial motions denied in May 2016; Gawker Media filed for Chapter 11 protection on 10 June 2016; its assets were sold to Univision for $135 million in August; and on 2 November 2016 it settled with Bollea for $31 million and abandoned its appeal. Sequence from Wikipedia's article on the case.",
+   "sources": [
+    "s4",
+    "s52"
+   ]
+  },
+  {
+   "id": "e38",
+   "claim": "After a magazine had named him as the funder, he confirmed to the New York Times that he had spent about $10 million funding Bollea's suit and other cases against Gawker, having hired lawyers some years earlier to look for cases, and said, as relayed, that it was less a matter of revenge than of deterrence.",
+   "note": "The interview was not opened; it is known as relayed by TechCrunch and Fortune. Fortune (26 May 2016): Gawker's founder had suggested that a benefactor was funding the suit, Forbes named Thiel, and he then came forward. The statement about hiring lawyers is TechCrunch's paraphrase of the interview, not a quotation; the same outlet describes the plan, in its own words and not his, as one to put the company out of business, and relays his saying that he feared no one else would act for those the site had written about. Fortune's relay says he denied that his motive was just revenge. He indicated that Bollea's was not the only case and gave no details of the others. Critics, press-freedom advocates among them, objected to undisclosed third-party funding of suits against a publisher. Funding of this kind was not unlawful."
+  },
+  {
+   "id": "e39",
+   "claim": "He addressed the Republican National Convention in support of Donald Trump.",
+   "note": "Date from Wikipedia's citation of a report not opened. In the speech he said, as an outlet relays it, that he was proud to be gay, to be a Republican and, most of all, to be an American.",
+   "sources": [
+    "s44",
+    "s1",
+    "s64"
+   ]
+  },
+  {
+   "id": "e40",
+   "claim": "He published a New York Times op-ed defending the funding, saying, as other outlets quote it, that he was proud of it and would support someone else in the same position.",
+   "note": "The op-ed was not opened. A TechCrunch opinion piece, whose authors disclosed past work for Gawker editors, disputed two statements in it: its name for a privacy bill, which a co-sponsor's office called incorrect, and its description of Bollea's first demand."
+  },
+  {
+   "id": "e41",
+   "note": "Reported by the New York Times from a source close to him (not opened) and discussed by him in public on 31 October; it followed the release of a 2005 recording of Trump. In the following days Mark Zuckerberg told Facebook employees, in an internal post later leaked, that Thiel would stay on the board and that the company could not exclude almost half the country for backing a candidate; and Sam Altman and Paul Graham publicly declined to cut Y Combinator's ties with him, Altman while calling Trump unfit.",
+   "sources": [
+    "s56",
+    "s58",
+    "s59",
+    "s35",
+    "s60"
+   ]
+  },
+  {
+   "id": "e42",
+   "note": "Fortune, 30 October 2016: he had recently apologised for parts of the book which seemed to lay blame for some date rapes on the victim, and had not explicitly disowned its central argument. The wording of the apology was not seen on any page opened. Wikipedia cites a 2023 edition of the book."
+  },
+  {
+   "id": "e43",
+   "claim": "At the National Press Club he defended his support for Trump, saying in substance that the election, however strange, was less so than the condition of the country.",
+   "note": "Fortune and TechCrunch reports of the event. He called Trump's recorded remarks inappropriate."
+  },
+  {
+   "id": "e44",
+   "note": "Later reports say he put forward associates for posts and organised a meeting of technology chief executives; a review of his biography says some suggested appointments were rejected. No formal government appointment was found. Fortune noted at the time of the appointment that Palantir, which he co-founded, was a government contractor.",
+   "sources": [
+    "s61",
+    "s35",
+    "s30"
+   ]
+  },
+  {
+   "id": "e45",
+   "note": "The company's suit, filed in February 2016, before Trump's nomination; the court ruled for Palantir days before the November 2016 election, and a 2025 report describes the suit as successful. Thiel declined to be interviewed for Fortune's 2017 article on it."
+  },
+  {
+   "id": "e46",
+   "note": "As relayed from the released file. Critics said the grant showed that citizenship could be bought; Wikipedia records the government's denial. In 2018 New Zealand restricted most foreign purchases of existing homes."
+  },
+  {
+   "id": "e47",
+   "note": "The candidacy is one outlet relaying another; that he did not take the post rests on Wikipedia, citing a profile not opened.",
+   "sources": [
+    "s63",
+    "s1"
+   ]
+  },
+  {
+   "id": "e48",
+   "note": "The agreement ended the estate's inquiry into his role; no claim was brought against him."
+  },
+  {
+   "id": "e49",
+   "note": "The company's and the agency's conduct, not shown to be Thiel's personally. The documents were obtained by an advocacy group. In December 2019 a Palantir manager repeated that the contract was with a different directorate. More than 200 employees had written to the chief executive in 2018 about the work. About 50 people gathered outside Thiel's home in 2017 to protest the contract, by a later Fortune report.",
+   "sources": [
+    "s24",
+    "s25",
+    "s23",
+    "s30"
+   ]
+  },
+  {
+   "id": "e50",
+   "claim": "In a speech and a television interview he described Google's conduct as seemingly treasonous and urged a government investigation of its ties with China.",
+   "note": "He was a Facebook director at the time."
+  },
+  {
+   "id": "e51",
+   "note": "Date from Wikipedia. The share structure by which the founders retain voting control was not examined on any page opened."
+  },
+  {
+   "id": "e52",
+   "note": "ProPublica's article was NOT opened; its opening paragraph is quoted in a Fortune newsletter. On the pages seen the report did not allege that the arrangement was unlawful, and no response from Thiel was found. Senator Ron Wyden said in 2021 that the report motivated his proposals; a related provision followed in an Act of 2022."
+  },
+  {
+   "id": "e53",
+   "note": "Total federal contributions in 2022: $35.4 million, per OpenSecrets as relayed by Fortune. Vance had worked at Mithril in 2016–17 and Thiel invested in his later firm; Masters had been his student, co-author and employee. Fortune says Thiel introduced Vance to Trump in 2021. The choice of running mate was Trump's. Accounts differ on the route of the money: one report describes a donation fuelling the Senate run, and an interview with his biographer in September 2021 describes $10 million to super PACs supporting each candidate, an earlier running total.",
+   "sources": [
+    "s65",
+    "s12",
+    "s64",
+    "s19",
+    "s67",
+    "s68"
+   ]
+  },
+  {
+   "id": "e54",
+   "note": "The stated reason came from an unnamed person close to him. He left after the May 2022 shareholder meeting."
+  },
+  {
+   "id": "e55",
+   "note": "Known from Fortune's 2026 summary; the council's and the court's decisions were not opened."
+  },
+  {
+   "id": "e56",
+   "claim": "Speaking at the Oxford Union he disparaged Britain's attachment to the National Health Service; Palantir said his views were not the company's.",
+   "note": "Fortune relaying Bloomberg."
+  },
+  {
+   "id": "e57",
+   "claim": "He told Fortune he would not fund any presidential candidate in 2024.",
+   "note": "Fortune interview and statement; he said an extra million or ten million dollars made no difference at that level. A 2024 Fortune report says he refused a request from Trump for $10 million in late 2023."
+  },
+  {
+   "id": "e59",
+   "note": "NHS England's award to the company. Criticised by a doctors' association, a campaign group and others on grounds of privacy and scrutiny; the NHS said the supplier would not hold or access the data."
+  },
+  {
+   "id": "e61",
+   "note": "The President-elect's appointments. Wikipedia relays his statement that month that he would take no full-time government role."
+  },
+  {
+   "id": "e62",
+   "claim": "In a published interview with Ross Douthat of the New York Times he set out a thesis, which he is reported to have called speculative, that an Antichrist would gain power by speaking constantly of Armageddon and existential risk.",
+   "note": "The interview was not opened; one sentence is relayed by Fortune."
+  },
+  {
+   "id": "e63",
+   "note": "The Army's and the company's act. On the pages seen, the executive quoted defending Palantir's government work is its chief executive, Alex Karp, not Thiel.",
+   "sources": [
+    "s31"
+   ]
+  },
+  {
+   "id": "e64",
+   "note": "The leak was first reported by a newspaper not opened. Phrases from the recordings circulate in reports; the recordings were not heard, and none is reproduced here."
+  },
+  {
+   "id": "e65",
+   "note": "A public disclosure, first reported by the New York Times and relayed by Fortune. Unnamed sources told that newspaper he had explored spending more time outside California. Fortune reports that voters rejected the measure in November 2026."
+  },
+  {
+   "id": "e66",
+   "note": "Two separate matters. The lectures: Fortune relaying two European outlets. The tool: an outlet's report, not opened, relayed by Fortune; neither Palantir nor the Department of Homeland Security commented to Fortune. It is the company's and the agency's reported conduct."
+  },
+  {
+   "id": "e67",
+   "note": "Fortune relaying a wire report."
+  },
+  {
+   "id": "e68",
+   "claim": "He bought a house in Buenos Aires and moved there for a time, meeting President Javier Milei; reporting linked the move to concerns about war, AI and taxes.",
+   "note": "Fortune relaying two outlets not opened. The motives are those outlets' reporting, not a statement by him seen here. Wikipedia gives his main residence as Miami and describes a stay intended to last two months. In 2024 he had said on a podcast that he was undecided whether to leave California or the country, and a 2022 application for Maltese citizenship is reported, its outcome not found."
+  },
+  {
+   "id": "e69",
+   "note": "TechCrunch. The outlet says the founder had helped lead the litigation against Gawker. Media lawyers warned of a chilling effect on reporting that relies on confidential sources."
+  },
+  {
+   "id": "e70"
+  },
+  {
+   "id": "e71",
+   "note": "Neither essay was opened. Fortune's account is largely commentary; it notes that his description fits those who would regulate his businesses, and grants that the theology draws on serious sources and need not be insincere."
+  },
+  {
+   "id": "e72",
+   "note": "Fortune relaying another outlet, to which his representatives did not respond; the recordings were not heard. The same report relays his saying that the effective-altruism movement had brainwashed many of the people working on AI. Fortune sets his position against an essay published in September 2026 by Anthropic's chief executive calling on the industry to slow the development of AI models, which the chief executive of OpenAI and Elon Musk publicly backed, and describes his view of that push, in the outlet's words and not his, as nearer to evil than to caution."
+  },
+  {
+   "id": "e73",
+   "note": "Revenue from Fortune. The estimate is Forbes's, via Wikipedia; Bloomberg's figure in December 2025 was $27.2 billion."
+  }
+ ],
+ "custom": [
+  {
+   "id": "e101",
+   "date": "2006/2023",
+   "status": "reported",
+   "sources": [
+    "s86"
+   ],
+   "claim": "MIT Technology Review described him in 2025 as an early benefactor of the Singularity Institute and an early investor in DeepMind, and relayed a journalist's report that at a dinner in late 2023 he warned Sam Altman about the influence of AI-safety advocates inside OpenAI.",
+   "note": "The dinner remark is one journalist's reporting as relayed by a magazine; her book was not opened."
+  },
+  {
+   "id": "e102",
+   "date": "2024-08",
+   "status": "reported",
+   "sources": [
+    "s30"
+   ],
+   "claim": "Alex Karp, Palantir's chief executive, said that Thiel's support for Trump had made the company's work harder to do.",
+   "note": "Said to the New York Times, as relayed by Fortune. Karp had donated to Biden and in 2024 supported Harris."
+  },
+  {
+   "id": "e103",
+   "date": "2017/2021",
+   "status": "reported",
+   "sources": [
+    "s18",
+    "s19",
+    "s21"
+   ],
+   "claim": "He declined to respond to the fact-checking questions of the author of a 2021 biography, with whom, an interviewer reports, he had spoken off the record; he declined to be interviewed for Fortune's 2017 article on Palantir and the Army.",
+   "note": "From a review of the biography, an interview with its author, and the 2017 article. The biography was not opened."
+  }
+ ],
+ "sourceOverrides": {
+  "s13": {
+   "citation": "Roger Parloff, 'Peter Thiel's Contrarian Strategy', profile built on interviews with Thiel (Fortune, 4 September 2014)"
+  },
+  "s16": {
+   "citation": "Paige Hagy, report on X.com and the removal of its chief executive in 2000 (Fortune, 26 July 2023)",
+   "href": null
+  },
+  "s18": {
+   "citation": "Robert Hackett, review of Max Chafkin's biography of Thiel (Fortune, 27 September 2021)",
+   "href": null
+  },
+  "s19": {
+   "citation": "Connie Loizos, interview with Thiel's biographer Max Chafkin (TechCrunch, 27 September 2021)",
+   "href": null
+  },
+  "s21": {
+   "citation": "Steven Brill, long article on Palantir's procurement dispute with the US Army (Fortune, 2017)"
+  },
+  "s35": {
+   "citation": "Bloomberg, as carried by Fortune: report of Thiel's departure from Meta's board (7 February 2022)",
+   "href": null
+  },
+  "s44": {
+   "citation": "Taylor Hatmaker, report on Thiel's New Zealand citizenship, reproducing passages of his 2009 essay (TechCrunch, 26 January 2017)",
+   "href": null
+  },
+  "s46": {
+   "citation": "Fortune, report on the released New Zealand citizenship file (1 February 2017)",
+   "href": null
+  },
+  "s48": {
+   "citation": "Molly A. Wallace, report on wealthy buyers of property in Argentina, including Thiel (Fortune, 4 December 2026)",
+   "href": null
+  },
+  "s52": {
+   "citation": "Mathew Ingram, commentary on Thiel's op-ed about the Gawker litigation (Fortune, 15 August 2016)",
+   "href": null
+  },
+  "s53": {
+   "citation": "Kate Conger and Anthony Ha, opinion piece disputing Thiel's op-ed about the Gawker litigation; the authors disclose past work for Gawker editors (TechCrunch, 15 August 2016)",
+   "href": null
+  },
+  "s50": {
+   "citation": "Mathew Ingram, commentary on Thiel's funding of the Gawker litigation (Fortune, 26 May 2016)",
+   "href": null
+  },
+  "s51": {
+   "citation": "Connie Loizos, report relaying Thiel's New York Times interview on funding litigation against Gawker (TechCrunch, 25 May 2016)",
+   "href": null
+  },
+  "s68": {
+   "citation": "Jessica Mathews, report on former associates of Thiel named to posts in the incoming administration (Fortune, 7 December 2024)",
+   "href": null
+  },
+  "s71": {
+   "citation": "Fortune, report on a retirement-account rule and the 2021 reporting on Thiel's account (25 September 2025)",
+   "href": null
+  },
+  "s76": {
+   "citation": "Nick Lichtenberg, report on Thiel's Paris lectures and leaked recordings; the article says generative AI was used as a research tool (Fortune, 4 February 2026)",
+   "href": null
+  },
+  "s77": {
+   "citation": "Tristan Bove, report on Thiel's Rome lectures and Italian responses (Fortune, 16 March 2026)",
+   "href": null
+  },
+  "s78": {
+   "citation": "Nick Lichtenberg, commentary on Thiel's lectures and First Things essays; the article says generative AI was used as a research tool (Fortune, 18 July 2026)",
+   "href": null
+  },
+  "s79": {
+   "citation": "Sasha Tuddenham, report relaying recordings of Thiel's Nashville lectures (Fortune, 15 October 2026)",
+   "href": null
+  },
+  "s75": {
+   "citation": "Dave Smith, report on Thiel's San Francisco lecture series; the article says generative AI was used for an initial draft (Fortune, 2 September 2025)"
+  },
+  "s81": {
+   "citation": "Fortune, report relaying unnamed sources on Thiel and a proposed California wealth tax (27 December 2025)",
+   "href": null
+  },
+  "s86": {
+   "citation": "Will Douglas Heaven, article on the history of the idea of artificial general intelligence (MIT Technology Review, 30 October 2025)",
+   "href": null
+  },
+  "s101": {
+   "citation": "Andrew Ross Sorkin, interview in which Thiel confirmed funding litigation against Gawker (The New York Times, 25 May 2016) (not opened; known only as relayed)",
+   "href": null
+  },
+  "s102": {
+   "citation": "Peter Thiel, op-ed on privacy and the Gawker litigation (The New York Times, 15 August 2016) (not opened; known only as relayed)",
+   "href": null
+  },
+  "s103": {
+   "citation": "ProPublica, report on Thiel's Roth retirement account (June 2021) (not opened; known only as relayed)",
+   "href": null
+  },
+  "s104": {
+   "citation": "Business Insider, report of an apology by Thiel and David Sacks for passages in their 1995 book (October 2016) (not opened; known only as relayed)",
+   "href": null
+  },
+  "s106": {
+   "citation": "New Zealand Department of Internal Affairs, Thiel citizenship file, released 1 February 2017 (not opened; known only as relayed)",
+   "href": null
+  },
+  "s107": {
+   "citation": "New Zealand Herald, report on Thiel's citizenship (2017) (not opened; known only as relayed)",
+   "href": null
+  },
+  "s110": {
+   "citation": "Max Chafkin, The Contrarian: Peter Thiel and Silicon Valley's Pursuit of Power (Penguin Press, 2021) (not opened; known through a review, an interview with the author and Wikipedia's citations)",
+   "href": null
+  },
+  "s117": {
+   "citation": "Barton Gellman, profile of Thiel based on interviews (The Atlantic, November 2023) (not opened; known only as relayed)",
+   "href": null
+  },
+  "s118": {
+   "citation": "CNBC, report on a planner's recommendation concerning Thiel's proposed lodge (May 2022) (not opened; known only as relayed)",
+   "href": null
+  },
+  "s119": {
+   "citation": "George Packer, profile of Thiel (The New Yorker, 28 November 2011) (not opened; known only as relayed)",
+   "href": null
+  },
+  "s99": {
+   "citation": "Peter Thiel, 'The Education of a Libertarian', with his appended note (Cato Unbound, 13 April 2009) (NOT opened; known only as quoted by Wikipedia and TechCrunch)",
+   "href": null
+  },
+  "s112": {
+   "citation": "David O. Sacks and Peter A. Thiel, The Diversity Myth (The Independent Institute, 1995) (not opened)",
+   "href": null
+  },
+  "s116": {
+   "citation": "Ross Douthat, interview with Peter Thiel (The New York Times, 26 June 2025) (not opened; known only as relayed)",
+   "href": null
+  },
+  "s121": {
+   "citation": "Politico, report on recordings of Thiel's Nashville lectures (2026) (not opened; known only as relayed)",
+   "href": null
+  },
+  "s122": {
+   "citation": "Peter Thiel and Sam Wolfe, two essays on the Antichrist (First Things, 2025–2026) (not opened; known only as relayed)",
+   "href": null
+  },
+  "s128": {
+   "citation": "The Wall Street Journal, 2009 report on Palantir's early funding (not opened; cited by Wikipedia)",
+   "href": null
+  },
+  "s129": {
+   "citation": "The Washington Post, report on leaked audio of Thiel's San Francisco lectures (October 2025) (not opened; known only as relayed)",
+   "href": null
+  },
+  "s124": {
+   "citation": "The New York Times, report on Thiel in Argentina (2026) (not opened; known only as relayed)",
+   "href": null
+  },
+  "s125": {
+   "citation": "404 Media, reporting on an immigration-enforcement tool (2026) (not opened; known only as relayed)",
+   "href": null
+  },
+  "s28": {
+   "citation": "Tristan Bove, report relaying allegations about a Palantir-built tool used by immigration authorities (Fortune, 26 January 2026)",
+   "href": null
+  },
+  "s36": {
+   "citation": "Alex Wilhelm, report of Meta's announcement that Thiel would not seek re-election to its board (TechCrunch, 7 February 2022)",
+   "href": null
+  },
+  "s49": {
+   "citation": "Fortune, report on wealthy foreigners and Argentina, including Thiel's stay in Buenos Aires (16 July 2026)",
+   "href": null
+  },
+  "s69": {
+   "citation": "Fortune, report of Thiel's remarks on a podcast about leaving California (19 August 2024)"
+  },
+  "s30": {
+   "citation": "Marco Quiroz-Gutierrez, report relaying Alex Karp's interview with the New York Times (Fortune, 19 August 2024)"
+  },
+  "s37": {
+   "citation": "Fortune, report on Thiel's 2004 investment in Facebook and his 2012 share sales (1 July 2025)"
+  },
+  "s14": {
+   "citation": "Jeffrey M. O'Brien, feature on PayPal's former executives (Fortune, 13 November 2007)",
+   "href": null
+  },
+  "s27": {
+   "citation": "Prarthana Prakash, report on NHS England's contract with a Palantir-led consortium (Fortune, 22 November 2023)"
+  },
+  "s58": {
+   "citation": "Tory Newmyer, report of Thiel's National Press Club appearance (Fortune, 31 October 2016)"
+  },
+  "s67": {
+   "citation": "TechCrunch, report on J. D. Vance's venture-capital career (15 July 2024)"
+  },
+  "s65": {
+   "citation": "NPR, report on J. D. Vance's connections to technology investors (17 July 2024)"
+  },
+  "s84": {
+   "citation": "Mark Harris, review of OpenAI's tax filings and its donors (TechCrunch, 17 May 2023)"
+  },
+  "s41": {
+   "citation": "TechCrunch, report of Larry Summers's and others' criticism of the Thiel Fellowship (10 October 2013)"
+  },
+  "s55": {
+   "citation": "Rebecca Bellan, report on the launch of the start-up Objection (TechCrunch, 15 April 2026)"
+  },
+  "s57": {
+   "citation": "Fortune, report relaying Thiel's defence of his support for Trump (30 October 2016)"
+  },
+  "s59": {
+   "citation": "Connie Loizos, report of the question-and-answer session at Thiel's National Press Club appearance (TechCrunch, 31 October 2016)"
+  },
+  "s60": {
+   "citation": "Kia Kokalitcheva, report on Y Combinator's leaders declining to cut ties with Thiel (Fortune, 17 October 2016)"
+  },
+  "s24": {
+   "citation": "Manish Singh, report on released documents concerning the use of Palantir software by immigration authorities (TechCrunch, 3 May 2019)"
+  },
+  "s25": {
+   "citation": "Fortune, report of a Palantir manager's statement about its contract with immigration authorities (11 December 2019)"
+  },
+  "s92": {
+   "citation": "TechCrunch, report of Thiel's July 2019 remarks about Google and of a senator's reply (16 July 2019)"
+  },
+  "s15": {
+   "citation": "Jessica Mathews, article on The Stanford Review and its alumni, with an interview with Thiel (Fortune, 24 August 2023)"
+  },
+  "s45": {
+   "citation": "Fortune, report on the disclosure of Thiel's New Zealand citizenship (25 January 2017)"
+  },
+  "s80": {
+   "citation": "Fortune, report of Thiel's donation against a proposed California wealth tax (14 January 2026)"
+  },
+  "s83": {
+   "citation": "Fortune, report of a funding round for Panthalassa led by Thiel (14 May 2026)"
+  },
+  "s87": {
+   "citation": "Fortune, report on venture investors in SpaceX at its public offering (12 June 2026)"
+  },
+  "s88": {
+   "citation": "TechCrunch, report on internal SpaceX documents and its early investors (1 January 2025)"
+  },
+  "s39": {
+   "citation": "MG Siegler, report of the announcement of the '20 Under 20' programme (TechCrunch, 27 September 2010)"
+  },
+  "s40": {
+   "citation": "TechCrunch, report on the first class of Thiel Fellows (25 May 2011)"
+  },
+  "s43": {
+   "citation": "TechCrunch, report on Blake Masters and the writing of Zero to One (16 September 2014)"
+  },
+  "s47": {
+   "citation": "Connie Loizos, report on New Zealand's 2018 restrictions on foreign buyers (TechCrunch, 16 August 2018)"
+  },
+  "s54": {
+   "citation": "Fortune, report of Thiel's April 2018 agreement with the Gawker bankruptcy estate (26 April 2018)"
+  },
+  "s56": {
+   "citation": "Fortune, report relaying the New York Times on Thiel's donation in support of Donald Trump (16 October 2016)"
+  },
+  "s61": {
+   "citation": "Fortune, report of Thiel's appointment to the presidential transition's executive committee (11 November 2016)"
+  },
+  "s63": {
+   "citation": "TechCrunch, report relaying another outlet on a possible appointment for Thiel (20 September 2017)"
+  },
+  "s64": {
+   "citation": "Jessica Mathews, interview with Thiel on not funding presidential candidates in 2024 (Fortune, 28 August 2023)"
+  },
+  "s70": {
+   "citation": "Fortune, Data Sheet newsletter, item quoting the opening of ProPublica's report (25 June 2021)"
+  },
+  "s93": {
+   "citation": "Fortune, entry on Thiel in a 2024 ranking, listing Founders Fund holdings"
+  },
+  "s31": {
+   "citation": "Fortune, report on Palantir's market value and its Army agreement (6 August 2025)"
+  },
+  "s34": {
+   "citation": "Fortune, report of Palantir's third-quarter 2026 results (2 November 2026)"
+  },
+  "s29": {
+   "citation": "Lorenzo Franceschi-Bicchierai and Zack Whittaker, report on technology contracts of the immigration agency (TechCrunch, 26 January 2026)"
+  },
+  "s23": {
+   "citation": "Taylor Hatmaker, report on risk factors in Palantir's draft registration statement (TechCrunch, 24 August 2020)"
+  },
+  "s22": {
+   "citation": "Alex Wilhelm, timeline of Palantir's funding rounds (TechCrunch, 7 July 2020)"
+  },
+  "s20": {
+   "citation": "Peter Thiel, commencement address at Hamilton College, transcript as published by Fortune (22 May 2016)"
+  },
+  "s17": {
+   "citation": "Jessica Mathews, report on a planned film about PayPal's early years (Fortune, 10 May 2024)"
+  },
+  "s89": {
+   "citation": "Elon Musk, guest post giving his account of relations with PayPal's management after 2000 (TechCrunch, 11 July 2010)",
+   "href": null
+  },
+  "s42": {
+   "citation": "Kim-Mai Cutler, report of the launch of Mithril Capital (TechCrunch, 19 June 2012)"
+  },
+  "s94": {
+   "citation": "TechCrunch, report of Founders Fund's 2025 growth fund (15 April 2025)"
+  },
+  "s95": {
+   "citation": "Connie Loizos, report on Founders Fund and its partners (TechCrunch, 4 March 2022)"
+  },
+  "s96": {
+   "citation": "Tom Simonite, question-and-answer with Peter Thiel (MIT Technology Review, 18 September 2014)"
+  },
+  "s85": {
+   "citation": "TechCrunch, report of the launch of OpenAI and its named funders (11 December 2015)"
+  }
+ }
+}

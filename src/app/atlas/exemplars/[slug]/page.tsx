@@ -6,12 +6,27 @@ import {
   getExemplarIndex,
   getExemplarRecord,
   resolveExemplarClusters,
+  traditionAppearances,
   type ExemplarClusterResolution,
   type ExemplarRecord,
 } from "@/lib/exemplars";
 import { archetypeDisplayName, archetypeHref, systemAccent } from "@/lib/resonance";
 import { buildPageMetadata } from "@/lib/site";
 import SectionHeading from "@/components/shared/SectionHeading";
+import { SYSTEMS } from "@/data/systems";
+import {
+  assertCollectionIntegrity,
+  collectionsForFigure,
+  essaysForFigure,
+  getDossier,
+  relationshipsForFigure,
+} from "@/lib/collections";
+import {
+  DossierAfter,
+  DossierNarrative,
+  DossierReadings,
+  DossierTitle,
+} from "@/components/collections/DossierView";
 import ClusterTotem from "@/components/viz/ClusterTotem";
 import {
   CLUSTER_AXES,
@@ -38,10 +53,14 @@ export async function generateMetadata({
   const { slug } = await params;
   const record = getExemplarRecord(slug);
   if (!record) return {};
-  const uniqueSystems = new Set(record.appearances.map((a) => a.system));
+  const uniqueSystems = new Set(traditionAppearances(record).map((a) => a.system));
+  const dossier = getDossier(slug);
   return buildPageMetadata({
-    title: record.exemplar.displayName,
+    title: dossier
+      ? `${record.exemplar.displayName} — ${dossier.epithet}`
+      : record.exemplar.displayName,
     description:
+      dossier?.summary ??
       record.exemplar.editorialNote ??
       `How ${uniqueSystems.size} tradition${
         uniqueSystems.size === 1 ? "" : "s"
@@ -79,14 +98,23 @@ export default async function ExemplarDetailPage({
     );
   }
 
-  const clusters = resolveExemplarClusters(record);
+  assertCollectionIntegrity();
+  const dossier = getDossier(slug);
+  const memberships = collectionsForFigure(slug);
+  const essays = essaysForFigure(slug);
+  const traditional = traditionAppearances(record);
+  // A dossier's editorial readings are placed on the lenses only on the
+  // figure's own page, and the page says so. Everywhere else, only the
+  // traditions' own readings count.
+  const clusters = resolveExemplarClusters(record, { include: dossier ? "all" : "tradition" });
   const dominantCluster = pickDominantCluster(clusters);
   const stages = collectAxis(clusters, "stage");
   const affects = collectAxis(clusters, "affect");
   const stancesSet = collectAxis(clusters, "stance");
   const holdsTension = stancesSet.size > 1 || affects.size > 1;
   const neighbors = computeNeighbors(record, clusters);
-  const uniqueSystems = new Set(record.appearances.map((a) => a.system));
+  const uniqueSystems = new Set(traditional.map((a) => a.system));
+  const systemCount = SYSTEMS.filter((s) => s.status === "live").length;
 
   return (
     <div className="max-w-4xl mx-auto px-6 md:px-10 py-20">
@@ -112,23 +140,51 @@ export default async function ExemplarDetailPage({
             {record.exemplar.displayName}
           </SectionHeading>
           <p className="font-mono text-label tracking-kicker uppercase text-text-secondary/60 mt-2">
-            {record.exemplar.kind} · read by {uniqueSystems.size} of 6 traditions
+            {record.exemplar.kind} · read by {uniqueSystems.size} of {systemCount} traditions
+            {dossier && " · Atlas dossier"}
           </p>
+          {memberships.length > 0 && (
+            <ul className="flex flex-wrap gap-2 mt-3">
+              {memberships.map((m) => (
+                <li key={m.collection.slug}>
+                  <Link
+                    href={`/atlas/collections/${m.collection.slug}`}
+                    className="inline-block rounded-sm border border-gold/30 px-2.5 py-1 font-mono text-kicker tracking-label uppercase text-gold/85 hover:border-gold"
+                  >
+                    {m.collection.title} · {m.familyTitle}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
       </div>
 
-      {record.exemplar.editorialNote && (
+      {record.exemplar.editorialNote && !dossier && (
         <p className="font-serif italic text-base text-text-secondary/85 max-w-2xl mt-6 mb-10">
           {record.exemplar.editorialNote}
         </p>
       )}
 
-      <section className="mt-10 mb-12">
+      {dossier && (
+        <>
+          <DossierTitle dossier={dossier} />
+          <DossierNarrative dossier={dossier} />
+        </>
+      )}
+
+      <section id="readings" className="mt-10 mb-12 scroll-mt-24">
         <p className="font-mono text-label tracking-kicker uppercase text-gold/80 mb-4">
           How each tradition reads them
         </p>
+        {traditional.length === 0 && (
+          <p className="font-serif italic text-body-sm text-text-secondary/75 max-w-prose">
+            No tradition’s own literature or practitioner community in this atlas reads{" "}
+            {record.exemplar.displayName}. Every reading below is the atlas’s own.
+          </p>
+        )}
         <ul className="space-y-3">
-          {record.appearances.map((app) => {
+          {traditional.map((app) => {
             const { accent, name: systemName } = systemAccent(app.system);
             const archetypeName =
               archetypeDisplayName(app.system, app.archetypeSlug) ?? app.archetypeSlug;
@@ -167,11 +223,20 @@ export default async function ExemplarDetailPage({
         </ul>
       </section>
 
+      {dossier && <DossierReadings dossier={dossier} />}
+
       {clusters.length > 0 && (
         <section className="mb-12">
           <p className="font-mono text-label tracking-kicker uppercase text-gold/80 mb-4">
             Where they sit on the lenses
           </p>
+          {dossier && (
+            <p className="font-serif italic text-body-sm text-text-secondary/75 mb-4 max-w-prose">
+              Derived mechanically from the readings above, the atlas’s editorial ones included.
+              The lenses place readings, not a person: they show which registers the
+              interpretations draw on, and inherit all of their uncertainty.
+            </p>
+          )}
           <div className="rounded-sm border border-surface-light/40 p-5 space-y-4">
             <AxisRow
               label="Stage"
@@ -245,6 +310,35 @@ export default async function ExemplarDetailPage({
               . The exemplar holds a tension their readers cannot — which is often why they endure.
             </p>
           )}
+        </section>
+      )}
+
+      {dossier && (
+        <DossierAfter dossier={dossier} relationships={relationshipsForFigure(slug)} />
+      )}
+
+      {essays.length > 0 && (
+        <section className="mb-12">
+          <p className="font-mono text-label tracking-kicker uppercase text-gold/80 mb-4">
+            Read alongside others
+          </p>
+          <ul className="space-y-3">
+            {essays.map(({ collection, essay }) => (
+              <li key={essay.slug}>
+                <Link
+                  href={`/atlas/collections/${collection.slug}/essays/${essay.slug}`}
+                  className="group block rounded-sm border border-surface-light/40 p-4 hover:border-gold/60 transition-colors"
+                >
+                  <span className="font-serif text-body-lg group-hover:text-gold transition-colors">
+                    {essay.title}
+                  </span>
+                  <span className="block font-serif italic text-body-sm text-text-secondary/75">
+                    {essay.dek}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </section>
       )}
 
@@ -322,7 +416,7 @@ function computeNeighbors(
       });
       others.sort(
         (a, b) =>
-          b.appearances.length - a.appearances.length ||
+          traditionAppearances(b).length - traditionAppearances(a).length ||
           a.exemplar.displayName.localeCompare(b.exemplar.displayName),
       );
       return {

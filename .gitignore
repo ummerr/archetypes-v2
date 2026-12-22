@@ -44,3 +44,10 @@ next-env.d.ts
 research/*
 !research/README.md
 !research/00-pipeline.md
+!research/01-titans-protocol.md
+# Titans pipeline: briefs, scripts, published selections and confirmation logs are
+# tracked. Raw stage-1 records and review reports stay untracked: they hold material
+# deliberately kept off the published pages.
+!research/titans/
+research/titans/*/01-documentary.json
+research/titans/*/03-adversarial.md

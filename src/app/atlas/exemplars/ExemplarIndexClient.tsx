@@ -10,7 +10,12 @@ interface Card {
   displayName: string;
   kind: "cultural" | "historical";
   editorialNote?: string;
+  /** Traditions whose own literature or community reads this figure. */
   systems: SystemId[];
+  /** Systems reached only through an Atlas editorial dossier. */
+  editorialSystems: SystemId[];
+  hasDossier: boolean;
+  collections: Array<{ slug: string; title: string }>;
   mediums: string[];
 }
 
@@ -20,7 +25,7 @@ type SortMode = "cross" | "alpha";
 const HERO_THRESHOLD = 4;
 
 const TIERS: Array<{
-  key: "crossings" | "two" | "single";
+  key: "crossings" | "two" | "single" | "editorial";
   label: string;
   blurb: string;
   match: (n: number) => boolean;
@@ -42,6 +47,12 @@ const TIERS: Array<{
     label: "Single tradition",
     blurb: "Read by one tradition. The lens-revealing cases.",
     match: (n) => n === 1,
+  },
+  {
+    key: "editorial",
+    label: "Atlas case studies",
+    blurb: "Read by no tradition's canon. Editorial dossiers, marked as such.",
+    match: (n) => n === 0,
   },
 ];
 
@@ -79,6 +90,7 @@ export default function ExemplarIndexClient({ records }: { records: Card[] }) {
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Search exemplars…"
+          aria-label="Search exemplars by name"
           className="flex-1 min-w-[200px] bg-transparent border border-surface-light/40 rounded-sm px-3 py-2 font-serif text-body focus:outline-none focus:border-gold/50"
         />
         <div className="flex gap-1 font-mono text-label tracking-kicker uppercase">
@@ -195,9 +207,11 @@ function HeroCard({ card }: { card: Card }) {
               />
             );
           })}
+          <EditorialDots card={card} size="w-2.5 h-2.5" />
           <span className="font-mono text-kicker tracking-label uppercase text-gold/75 ml-2">
             read by {card.systems.length} traditions
           </span>
+          <DossierTag card={card} />
         </div>
       </Link>
     </li>
@@ -239,11 +253,45 @@ function ExemplarCard({ card }: { card: Card }) {
               />
             );
           })}
-          <span className="font-mono text-kicker tracking-label uppercase text-text-secondary/55 ml-2">
-            {card.systems.length} system{card.systems.length === 1 ? "" : "s"}
-          </span>
+          <EditorialDots card={card} size="w-2 h-2" />
+          {card.systems.length > 0 && (
+            <span className="font-mono text-kicker tracking-label uppercase text-text-secondary/55 ml-2">
+              {card.systems.length} system{card.systems.length === 1 ? "" : "s"}
+            </span>
+          )}
+          <DossierTag card={card} />
         </div>
       </Link>
     </li>
+  );
+}
+
+/** Hollow dots: systems reached only by an Atlas editorial reading. Filled
+ *  dots are reserved for the traditions' own attributions. */
+function EditorialDots({ card, size }: { card: Card; size: string }) {
+  const only = card.editorialSystems.filter((s) => !card.systems.includes(s));
+  return (
+    <>
+      {only.map((s) => {
+        const { accent, name } = systemAccent(s);
+        return (
+          <span
+            key={`ed-${s}`}
+            title={`${name} — Atlas editorial reading`}
+            className={`${size} rounded-full border`}
+            style={{ borderColor: accent }}
+          />
+        );
+      })}
+    </>
+  );
+}
+
+function DossierTag({ card }: { card: Card }) {
+  if (!card.hasDossier) return null;
+  return (
+    <span className="font-mono text-kicker tracking-label uppercase text-gold/75 ml-2">
+      {card.collections[0]?.title ?? "Atlas"} dossier
+    </span>
   );
 }

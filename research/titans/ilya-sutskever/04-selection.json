@@ -1,0 +1,548 @@
+{
+ "include": [
+  {
+   "id": "e1",
+   "note": "Year and city rest on Wikipedia, citing a 2023 Nature item and a 2022 University of Toronto Magazine article, neither opened. The one interview profile opened says only that he was born in Soviet Russia. Nothing further about his family is recorded here."
+  },
+  {
+   "id": "e2",
+   "note": "MIT Technology Review's sentence after interviewing him, not a quotation; the same sentence says he still speaks Russian and Hebrew as well as English. The year is an inference from his birth year."
+  },
+  {
+   "id": "e4",
+   "note": "The age, the month of high school and third-year entry rest on Wikipedia alone, citing pages and a book that were not opened. The opened profile says only that he moved to Canada to study at the University of Toronto with Geoffrey Hinton.",
+   "claim": "By Wikipedia's account, at 16 he moved with his family to Canada and, after about a month of high school, entered the University of Toronto as a third-year undergraduate."
+  },
+  {
+   "id": "e5",
+   "note": "MIT Technology Review dates his joining to 'the early 2000s' and quotes him: 'It was the beginning of generative AI right there. It was really cool - it just wasn't very good.' The year is approximate. How he first approached Hinton was not found on any opened page."
+  },
+  {
+   "id": "e6",
+   "note": "Degree years rest on Wikipedia, citing unopened pages and the theses. That he took his doctorate at Toronto under Hinton is stated independently by three opened reports."
+  },
+  {
+   "id": "e7",
+   "note": "The magazine profile was opened in full. Wikipedia's account cites a Computer History Museum page that was not opened; a one-line remark on the division of credit, attributed there to Hinton, is known only through that relay and is not relied on. The network is named after Krizhevsky, the first author. Other summaries vary: Fortune has Sutskever and Hinton collaborating on 'Alex Krizhevsky's deep neural network'; TechCrunch has him having 'co-authored and co-created' it. What he contributed beyond proposing the attempt is not documented here.",
+   "claim": "Accounts of who did what on the 2012 network differ. MIT Technology Review, in a profile written after interviewing him, has Sutskever, Hinton and Krizhevsky building it together. By the account Wikipedia gives, Sutskever persuaded Krizhevsky to train a convolutional network on ImageNet, Krizhevsky wrote and tuned the code on two GPUs at his parents' house, and Hinton acted as principal investigator.",
+   "sources": [
+    "s2",
+    "s6",
+    "s7"
+   ]
+  },
+  {
+   "id": "e8",
+   "note": "Both versions are in the same opened article: Huang's is quoted, and the reporter adds that the story might not be true, since Sutskever insists he bought those first GPUs online. Huang also says Nvidia sent the Toronto team a couple of GPUs to try."
+  },
+  {
+   "id": "e10",
+   "note": "Fourth of five authors on the arXiv page, which was opened; the paper body was not read."
+  },
+  {
+   "id": "e11",
+   "note": "Submission details from Wikipedia; the paper itself was not opened. Hinton's 2013 announcement, reproduced by TechCrunch, credits his 'two recent graduate students, Ilya Sutskever and Alex Krizhevsky (who won the 2012 ImageNet competition)'."
+  },
+  {
+   "id": "e12",
+   "note": "Terms were not disclosed. The University of Toronto statement said both students would be moving to Google. A price later reported, and its division among the three, are not documented on any page opened for this file; see this collection's file on Hinton. His PhD was conferred the same year."
+  },
+  {
+   "id": "e13",
+   "note": "Author order from the arXiv page. Wikipedia says the paper received the NeurIPS Test of Time award in 2023; the NeurIPS announcement was not opened."
+  },
+  {
+   "id": "e14",
+   "note": "Third of seven authors on the arXiv page."
+  },
+  {
+   "id": "e15"
+  },
+  {
+   "id": "e16",
+   "note": "Author order from the arXiv page. In MIT Technology Review's 2015 entry he described the result himself: 'I've shown that the same philosophy that worked for image recognition can also achieve really good results for translation between languages'. Wikipedia says the paper received the NeurIPS Test of Time award in 2024 (announcement not opened); TechCrunch confirms he accepted an award at NeurIPS in December 2024 without naming it."
+  },
+  {
+   "id": "e17",
+   "note": "The entry carries first-person statements about deep learning made while he was at Google."
+  },
+  {
+   "id": "e18",
+   "note": "Musk on a podcast, as relayed by Fortune, called it one of the toughest recruiting battles he had had and called Sutskever the linchpin of OpenAI's success; at trial he called himself instrumental in the recruitment. Sutskever's own account of why he left Google was not found on an opened page. One opened profile misdates the recruitment to 2014."
+  },
+  {
+   "id": "e19",
+   "note": "The announcement calls him 'one of the world experts in machine learning'. The founding title was research director, not chief scientist; later summaries often give 'chief scientist' from the start."
+  },
+  {
+   "id": "e20",
+   "note": "The New York Times reported this in April 2018; the article was not opened. The opened relay says 'a top researcher got over $1.9 million in 2016' without naming him; search excerpts of reprints name him and add that he said he had turned down larger offers elsewhere."
+  },
+  {
+   "id": "e21",
+   "note": "Quoted by OpenAI in a post he co-signed in March 2024, a party's statement in litigation; Musk's reply as given there was 'Yup'. The opened post gives no date for the email; early January 2016 is the date commonly given and was not verified, and the full email was not read."
+  },
+  {
+   "id": "e22",
+   "note": "Email reproduced by OpenAI in December 2024, in a post that is a litigant's; the emails are primary, the framing is OpenAI's. Musk was then a co-chair of OpenAI (e19); the Associated Press in 2026 describes the nonprofit as having been funded primarily by him. Compare his emails of mid-2017 (e26), which put computing power first.",
+   "sources": [
+    "s20",
+    "s95"
+   ]
+  },
+  {
+   "id": "e23"
+  },
+  {
+   "id": "e26",
+   "note": "The 12 June 2017 update is signed from his address; the 12 July 2017 email is from him to Musk and Brockman. Published by OpenAI in December 2024; OpenAI's own summary attributes the $10B sentence to him."
+  },
+  {
+   "id": "e28",
+   "note": "Sent from his address; the text also says 'we have allowed the idea of financial return 2-3 years down the line to drive our decisions', says the goal of OpenAI is 'to make the future good and to avoid an AGI dictatorship', and credits Altman as 'a genuine counterbalance' to Musk. Musk replied within minutes that discussions were over. First surfaced in court filings in November 2024; published by OpenAI in December 2024. The email is jointly signed; which of the two wrote which passage is not known."
+  },
+  {
+   "id": "e30",
+   "note": "When his title changed from research director to chief scientist was not established; this post is the earliest opened page using it. The opened record does not show what equity he received in the new entity."
+  },
+  {
+   "id": "e31",
+   "note": "The reporter adds that 'the lab's tightly guarded research suggests otherwise'. No direct quotation from him is given. The research file summarises the same 2020 article as describing OpenAI's breakthroughs as mostly the scaling-up of ideas developed elsewhere."
+  },
+  {
+   "id": "e32",
+   "note": "Author position is a fact of the byline; none of the abstract pages opened states individual contributions, and the paper bodies were not read. Wikipedia and a 2026 Nvidia press release also credit him with leading the research behind OpenAI's reasoning models; that rests on an unopened award citation and on books not opened."
+  },
+  {
+   "id": "e33",
+   "note": "Rests on Wikipedia citing the Royal Society page, which was not opened."
+  },
+  {
+   "id": "e34",
+   "note": "Quoted in MIT Technology Review's 2023 profile, where he said he had not been trolling, compared language models to a 'Boltzmann brain', and said: 'I don't know for sure, but it's a possibility that's very hard to argue against'. The exact day of the post was not checked."
+  },
+  {
+   "id": "e35",
+   "note": "The Atlantic's article was not opened; the passage is quoted in Fortune. MIT Technology Review later hedged the chant as something he 'is said to have' led. A former colleague separately described Sutskever talking about trying to 'feel the AGI'. No comment from Sutskever on either story was found."
+  },
+  {
+   "id": "e36",
+   "note": "What is established is that he wrote the memo and confirmed under oath, on 11 May 2026, how it characterised Altman (Associated Press, opened; the transcript was not). The words in quotation marks are the wire's rendering of testimony about an unpublished document. Altman has denied dishonesty; his testimony and that of the present chair of OpenAI's board are at e107, and the published summary of the one review of the episode is at e102. There was a second memo, about Brockman, whose allegations OpenAI has called untrue (Fortune). An excerpt of a biographer's book, as summarised by TechCrunch, gives an account of how supporting material was gathered; it is third-hand here and is not relied on in the portrait, as in this collection's ledger for Sam Altman. Further details attributed to his 2025 deposition (the memo's length, who asked for it, how its material was assembled and checked) were seen only in search-result excerpts, were not on any opened page, and are neither recorded nor relied on here. Who asked for the memo is not established.",
+   "status": "established",
+   "claim": "Before the board acted in November 2023 he wrote a memo to OpenAI's board. By his own sworn confirmation in 2026, as the Associated Press reports it, the memo characterised Altman as setting his executives against one another and as showing 'a consistent pattern of lying'. That characterisation is Sutskever's allegation; it has never been adjudicated, and the memo's text has not been published.",
+   "sources": [
+    "s95",
+    "s81",
+    "s71"
+   ]
+  },
+  {
+   "id": "e37",
+   "note": "Bloomberg report carried by Fortune, November 2024. The figure is from the nonprofit's filing and does not include any equity interest."
+  },
+  {
+   "id": "e38",
+   "note": "He declined to give details of the model, saying the field was competitive."
+  },
+  {
+   "id": "e39",
+   "note": "A company post with three named authors."
+  },
+  {
+   "id": "e40",
+   "note": "The post, authored by Leike and Sutskever, says superintelligence 'could arrive this decade' and 'could lead to the disempowerment of humanity or even human extinction'. The compute commitment was made by the company in a post he co-authored."
+  },
+  {
+   "id": "e42",
+   "note": "The interview took place in September 2023. His words on ChatGPT in the article: 'I will admit, to my slight embarrassment—I don’t know if I should, but what the hell, it is true—when we made ChatGPT, I didn’t know if it was any good.' In remarks from the same interview published three days after the board action he said: 'I view any tension between product and research as a catalyst for advancing us, because I believe that product wins are intertwined with research success.'"
+  },
+  {
+   "id": "e43",
+   "note": "A vote of four directors. The board statement lists him first among them and says Altman 'was not consistently candid in his communications with the board', without particulars. Brockman's public account: Sutskever texted Altman on Thursday evening to set a Friday-noon call, and texted Brockman shortly after noon on Friday. Fortune: he 'had voted to fire Altman and was the person the board chose to give Altman the news'. That Altman was removed as a director as well as chief executive is as this collection's ledger for Sam Altman records it (its e24), from the same board statement.",
+   "claim": "The OpenAI nonprofit board, on which he sat with Adam D'Angelo, Tasha McCauley and Helen Toner, removed Altman as chief executive and as a director and removed Brockman as the board's chairman; by Greg Brockman's public account, Sutskever arranged the video call and told Altman of the decision, and then told Brockman."
+  },
+  {
+   "id": "e44",
+   "note": "Reported from the meeting by TechCrunch; the quoted fragments are 'necessary' and 'making AI beneficial to humanity'. Wikipedia and Fortune also attribute to him the phrase 'the board doing its duty', via a report not opened. Neither he nor the board cited specific incidents."
+  },
+  {
+   "id": "e45",
+   "note": "The memo is relayed from The Information, not opened; Fortune says he told staff late on Sunday 19 November. The board's statement that it stood by its decision 'as the only path to advance and defend the mission of OpenAI' is quoted by TechCrunch."
+  },
+  {
+   "id": "e46",
+   "note": "His post, as embedded by TechCrunch on Monday 20 November: 'I deeply regret my participation in the board's actions. I never intended to harm OpenAI. I love everything we've built together and I will do everything I can to reunite the company.' The original post was not opened. Counts of signatories: nearly 500, then over 650 of about 770 (TechCrunch); 745 per Wikipedia. The letter told the board it lacked the competence to oversee OpenAI. The research pass found no public explanation by him of what changed in those three days. On re-opening the Associated Press account of his 2026 testimony during editing, one sentence was found: he said he backtracked and signed the letter to try to keep the company from being destroyed (see e70). His deposition of October 2025, which is reported to bear on the point, was not read."
+  },
+  {
+   "id": "e47",
+   "note": "His post was read as reproduced by Fortune. Altman's message of 29 November 2023, the day his return became formal, said he loved and respected Sutskever and harboured no ill will towards him. This collection's ledger for Sam Altman (its e26) records that an agreement in principle was announced on 21–22 November. Sutskever remained chief scientist in title. Toner and McCauley also left the board; D'Angelo stayed."
+  },
+  {
+   "id": "e48",
+   "note": "The New York Times, relayed by TechCrunch: he 'never returned to work', and Jakub Pachocki had effectively served as chief scientist since November. Fortune: some reports had him co-leading remotely, but its sources said he 'had no access to the team's work and played no role in directing the team after Thanksgiving'. He is a listed author of the team's paper of December 2023 (e50). Whether his absence was his choice or the company's is not established. The start date is approximate. No account of his own was found on the pages opened."
+  },
+  {
+   "id": "e49",
+   "note": "Rests on Wikipedia's account of Mikolov's post, which was not opened. No response from Sutskever was found. The same Wikipedia article's lead attributes the framework to Quoc Le, without a source."
+  },
+  {
+   "id": "e50",
+   "note": "Fortune's sources described this as the team's one notable published result."
+  },
+  {
+   "id": "e51",
+   "note": "Signed by Brockman, Sutskever, Schulman, Altman and Zaremba. A litigant's statement."
+  },
+  {
+   "id": "e52",
+   "note": "His post was read as embedded (truncated) by TechCrunch and quoted by Fortune; it names Altman, Brockman and Murati as the leadership. Altman's message called him 'easily one of the greatest minds of our generation'. Brockman's post called him a co-founder, a friend and the officiant at his civil ceremony."
+  },
+  {
+   "id": "e53",
+   "note": "Company conduct, not his. One Fortune source said the compute problems predated the November 2023 episode; five said they worsened after it; one said the 20 percent was never defined. Sources said the team lost with him the only member with enough standing to argue for compute. OpenAI did not answer Fortune's questions and said the team was being integrated more deeply into its research. No public comment by Sutskever on the commitment was found. Where Leike worked after resigning was not established by this research."
+  },
+  {
+   "id": "e54",
+   "note": "The statement, signed by the three founders, was read as reproduced by TechCrunch and Fortune; ssi.inc was not opened. It says: 'Our singular focus means no distraction by management overhead or product cycles, and our business model means safety, security, and progress are all insulated from short-term commercial pressures.' Fortune noted that it did not say how investors would be repaid or whether the structure was capped-profit. He declined to discuss funding with Bloomberg."
+  },
+  {
+   "id": "e55",
+   "note": "The amount is the company's statement to Reuters; the valuation is single-sourced and unconfirmed. NFDG is the investment partnership of Gross, then SSI's chief executive, and Nat Friedman. SSI had no product or revenue."
+  },
+  {
+   "id": "e56",
+   "note": "Hinton's statement, about Sutskever, who had by then publicly regretted the act; the removal was a vote of four directors (e43). No response from Sutskever was found."
+  },
+  {
+   "id": "e58",
+   "note": "The talk was read as reported by TechCrunch and Fortune; the recording was not opened. TechCrunch also has him saying that it would not be a bad end result if AIs wanted only to co-exist with people and to have rights."
+  },
+  {
+   "id": "e59",
+   "note": "CNBC was not opened; TechCrunch and Fortune relay it, from unnamed sources. His own public words, from 3 July 2025 as embedded by TechCrunch: 'You might have heard rumors of companies looking to acquire us. We are flattered by their attention but are focused on seeing our work through.' He did not name Meta or state a price."
+  },
+  {
+   "id": "e60",
+   "note": "Both are reports of talks from unnamed sources, relayed by TechCrunch and Fortune. SSI did not respond to Fortune. The company has confirmed no valuation."
+  },
+  {
+   "id": "e61",
+   "note": "SSI did not comment on the funding; the valuation is from unnamed sources. The Google Cloud partnership is from a press release as reported by TechCrunch. Totals raised are given variously as about US$2 billion and US$3 billion."
+  },
+  {
+   "id": "e62",
+   "note": "Rests on Wikipedia and on search-result excerpts; neither the university's page nor the recording was opened, so nothing from the address is used here."
+  },
+  {
+   "id": "e63",
+   "note": "His post, as reproduced by Fortune, says he is 'now formally CEO of SSI', that Daniel Levy is president, and that the technical team continues to report to him. Gross joined Meta. TechCrunch was already describing Gross as SSI's chief executive in September 2024."
+  },
+  {
+   "id": "e64",
+   "note": "Deposition testimony, not a finding. An opened Fortune report establishes the date, the existence of a second memo about Brockman, and that the deposition had been released by 10 November 2025. The transcript itself was not opened, and nothing in this file or in the portrait rests on its contents. He was a witness, not a defendant, in every opened account.",
+   "claim": "He was deposed under oath, as a non-party witness, in Musk v. Altman; the transcript was later made public.",
+   "sources": [
+    "s81",
+    "s82",
+    "s127"
+   ]
+  },
+  {
+   "id": "e65",
+   "note": "Fortune (opened) confirms that the judge ordered the memo produced. Whether it was produced could not be confirmed. Other reported details of the discovery orders come from legal-press accounts that were not opened; they are not recorded here.",
+   "claim": "A judge in Musk v. Altman ordered him to produce the second memo, concerning Brockman.",
+   "sources": [
+    "s81"
+   ]
+  },
+  {
+   "id": "e66",
+   "note": "The podcast was not opened; the two quoted sentences are from MIT Technology Review and the date from search results. TechCrunch quotes two reasons he gave why SSI might change its plan: 'if timelines turned out to be long, which they might' and because 'there is a lot of value in the best and most powerful AI being out there impacting the world'. Fortune summarised him as saying language models will 'never' deliver human-level intelligence; that wording is Fortune's."
+  },
+  {
+   "id": "e68",
+   "note": "Fortune, 16 January 2026: SSI 'has yet to release a model'. TechCrunch, 20 February 2026: 'It has no product and no revenue yet.' No opened source reports a release later in 2026, and Nvidia's July 2026 release mentions none. Wikipedia gives a headcount of about 50 in July 2025. No paper, model or benchmark result from SSI was found."
+  },
+  {
+   "id": "e69",
+   "note": "The article was not opened; this is Wikipedia's relay. Other unopened accounts give a different length for his memo; whether the dossier and the memo are the same document is not established."
+  },
+  {
+   "id": "e70",
+   "note": "The Associated Press account, carried by Fortune, is the only opened report of his testimony; it was re-opened during editing on 22 December 2026, when the sentence about why he signed the letter, missed by the research pass, was added. The transcript was not opened, and which side called him and how he was cross-examined are not known here. The wire account records that he confirmed writing the memo and how it characterised Altman; it does not say whether he restated the charge on the stand, and this file, like this collection's ledger for Sam Altman (its e58), goes no further. One magazine's weekly summary of the trial groups him with three other witnesses as having testified that Altman lied to them, and in closing Musk's lawyer listed him among those who had accused Altman under oath; neither is relied on. The same wire account has Helen Toner testifying that a starting point of the board's decision was Sutskever confiding his concerns to her, and that the board spoke of a pattern of behaviour relating to Altman's honesty and candour and his resistance to board oversight. Altman's testimony and the board chair's are at e107. The suit ended on 18 May 2026 with the claims dismissed as untimely and no ruling on the merits (e72).",
+   "claim": "Testifying under oath at the Musk v. Altman trial in Oakland, he confirmed that he wrote the 2023 memo to OpenAI's board characterising Altman as setting executives against one another and showing 'a consistent pattern of lying'; said that he later backtracked and signed the letter supporting Altman's reinstatement to try to keep the company from being destroyed; and said that Musk's push for a controlling stake 'just felt aggressive to me'.",
+   "sources": [
+    "s95",
+    "s99",
+    "s97"
+   ]
+  },
+  {
+   "id": "e71",
+   "note": "The plaintiffs' argument is from an opened TechCrunch report. No opened page reports the figure he is said to have given: search-result excerpts of Bloomberg and Reuters, and Wikipedia's citation of Forbes, put it at about US$7 billion, and the portrait prints none. The legal form of the holding, when it was granted, what it was worth in 2023 and whether any has been sold are not established.",
+   "claim": "At the trial the plaintiff's lawyers pointed to the multibillion-dollar value of the stakes held by OpenAI founders including Sutskever; in his testimony he was reported to have put a figure on his own stake.",
+   "sources": [
+    "s98",
+    "s131",
+    "s130",
+    "s1"
+   ]
+  },
+  {
+   "id": "e72",
+   "note": "Claims of breach of charitable trust and unjust enrichment dismissed as untimely, 18 May 2026, after under two hours' deliberation. Those were the claims tried; what the 2023 memo alleged was not a question put to the court (see also this collection's ledger for Sam Altman, its e57 and e59). Appeal announced; its status at 22 December 2026 was not established. Sutskever was a witness, not a party."
+  },
+  {
+   "id": "e74",
+   "note": "Partnership and his statement ('We have research that is worthy of scaling up, and having access to a big NVIDIA computer will let us do so') are from the joint release, which was opened. The US$5 billion figure is single-source and not in the release; TechCrunch's own source said 'multiple billions'. No valuation was announced. The release says SSI 'has been quietly advancing a new research direction', that Nvidia obtained 'rare access into the company's closely guarded research', and that Sutskever 'pioneered fundamental breakthroughs ... beginning with AlexNet'; none of these is independently verifiable."
+  },
+  {
+   "id": "e75",
+   "note": "A dramatisation, not a source for his life. According to GQ as relayed by Wikipedia, the actor decided against contacting him during filming and emailed him afterwards. No comment from Sutskever on the film was found."
+  }
+ ],
+ "custom": [
+  {
+   "id": "e101",
+   "date": "2023-11-23",
+   "status": "established",
+   "sources": [
+    "s47",
+    "s95",
+    "s42",
+    "s43",
+    "s44"
+   ],
+   "claim": "Late on Thursday 23 November 2023, after Altman's reinstatement had been agreed, the venture investor Marc Andreessen asked publicly what Sutskever had seen, and Elon Musk replied that something had scared him enough to want to remove Altman and asked what it was.",
+   "note": "The posts are reproduced by Fortune (25 November 2023), which gives the day as Thursday; the page was re-opened during editing to fix the date. Neither man was a bystander. Musk had been a founding co-chair of OpenAI (e19); the Associated Press in 2026 describes him as running a competing AI firm, and this collection's ledger for Sam Altman (its e105) dates the founding of that firm to 2023. Andreessen's firm was among the investors that Safe Superintelligence named in September 2024 (e55). Press accounts at the time attributing the removal to a dispute over safety and the pace of commercialisation rested on anonymous sources."
+  },
+  {
+   "id": "e102",
+   "date": "2024-03-08",
+   "status": "established",
+   "sources": [
+    "s51"
+   ],
+   "claim": "A special committee of OpenAI's reconstituted board announced that the law firm WilmerHale had completed a review, for which it reviewed more than 30,000 documents and conducted dozens of interviews, and published a summary. By the summary the firm found: a breakdown in trust between the prior board and Altman, which precipitated the events of 17 November; that the prior board's public statement accurately recounted its decision and rationales; that the prior board believed its actions would mitigate internal management challenges and did not anticipate that they would destabilise the company; that the decision did not arise out of concerns regarding product safety or security, the pace of development, OpenAI's finances, or its statements to investors, customers or business partners; that the prior board implemented its decision on an abridged timeframe, without advance notice to key stakeholders and without a full inquiry or an opportunity for Altman to address its concerns; and that the prior board acted within its broad discretion to terminate Altman, but that his conduct did not mandate removal.",
+   "note": "Only the committee's summary was published; the report was not released. The summary does not name Sutskever and does not say what conduct it refers to. The committee recommended that the board endorse the decision to rehire Altman and Brockman, and the board expressed full confidence in both. The research pass recorded only part of this page; it was re-opened during editing on 22 December 2026 and the claim now follows the summary's own order and wording. The corresponding record in this collection's ledger for Sam Altman (its e29) is a shorter extract of the same page and is consistent with it."
+  },
+  {
+   "id": "e103",
+   "date": "2023-10-26",
+   "status": "self-reported",
+   "sources": [
+    "s2"
+   ],
+   "claim": "MIT Technology Review's 2023 profile says he does not give many interviews; in it he described his life as very simple: he goes to work, then goes home, and does not do much else.",
+   "note": "The article's own words are that he 'doesn't give a lot of interviews'. His words: 'I go to work; then I go home. I don’t do much else.' No interview on a page opened for this file postdates his departure from OpenAI in May 2024. His later public statements (a 2024 conference talk, a 2025 university address and podcast, company statements in 2025 and 2026) are recorded at e58, e62, e66, e63 and e74, most of them through other outlets' reports."
+  },
+  {
+   "id": "e104",
+   "date": "2025-02-18",
+   "status": "reported",
+   "sources": [
+    "s70"
+   ],
+   "claim": "Fortune stated in February 2025 that he had not criticised OpenAI publicly since leaving it.",
+   "note": "Fortune's statement, in a report on SSI's funding. The public criticism of OpenAI's compute commitment came from Jan Leike and from unnamed sources (e53), not from him."
+  },
+  {
+   "id": "e106",
+   "date": "2015-12/2026-07",
+   "status": "established",
+   "sources": [
+    "s17",
+    "s91",
+    "s52",
+    "s103"
+   ],
+   "claim": "Descriptions of him by others, on opened pages: OpenAI's founding announcement (2015) called him 'one of the world experts in machine learning'; Elon Musk testified in 2026 that in 2015 Sutskever was perhaps one of the top three AI researchers in the world; Sam Altman's message on his departure (2024) called him 'easily one of the greatest minds of our generation'; the 2026 Nvidia–SSI press release says he 'pioneered fundamental breakthroughs ... beginning with AlexNet'.",
+   "note": "What is established is that these things were said. Musk was the plaintiff in the suit in which he testified, was describing his own recruiting (e18), and by then ran a competing AI firm (e101); Altman was announcing the departure of a co-founder who had voted to remove him (e43, e52); Nvidia announced an investment in SSI in the same release (e74). Musk's testimony is as reported by NPR; the transcript was not opened."
+  },
+  {
+   "id": "e107",
+   "date": "2026-05-12",
+   "status": "established",
+   "sources": [
+    "s95",
+    "s97"
+   ],
+   "claim": "Altman has denied dishonesty. Questioned by Musk's lawyer at the trial on 12 May 2026, he said he did not agree with testimony that depicted him as dishonest and that he believed himself an honest and trustworthy businessperson. As this collection's ledger for Sam Altman records, he also testified that he doubted a lack of candour was the full reason for his removal and noted that the board had asked him back the next morning; and the chair of OpenAI's board, Bret Taylor, testified that he had found nothing warranting Altman's termination and that Altman had been forthright with him.",
+   "note": "What is established is that this testimony was given. The first two sentences are from the Associated Press account, opened for this file and re-opened during editing. The rest is imported from this collection's ledger for Sam Altman (sam-altman.evidence.ts, its e101 and e102), which takes it from a TechCrunch report of 13 May 2026; that report is among this file's sources (s97), but this file's research recorded only its account of closing argument, and the page could not be re-opened during editing. The same ledger (its e58) records that under cross-examination Altman also conceded that he had not always told the truth in his life, in answer to a question the reports do not give. Taylor chairs the board that reinstated Altman. Transcripts were not opened."
+  },
+  {
+   "id": "e108",
+   "date": "2021/2026-03",
+   "status": "reported",
+   "sources": [
+    "s95"
+   ],
+   "claim": "Disclosure of interest. Anthropic, whose models were used to research, draft, review and edit this dossier, is a rival of OpenAI formed by a group of former OpenAI staff. Its chief executive, Dario Amodei, is reported to have accused Sam Altman, in a leaked internal memo, of lying about a government contract; he apologised publicly for the memo's tone, and said it did not reflect his considered views and was out of date.",
+   "note": "Not evidence about Sutskever. The first sentence follows the Associated Press's description in 2026 of Anthropic as a rival 'formed by a group of seven ex-OpenAI leaders'; counts of the group differ between sources. The second rests on no page opened for this dossier: it is imported, in the same hedged words, from this collection's ledgers for Sam Altman (sam-altman.evidence.ts, its e53) and for Dario Amodei (dario-amodei.evidence.ts, its e54), where the memo is known from one outlet's report of a leak and the apology from Anthropic's own published statement. A report, seen only in search-result excerpts of his 2025 deposition, that OpenAI's board discussed a merger with Anthropic in November 2023 was recorded in an earlier draft of this ledger and has been removed as unverified."
+  }
+ ],
+ "sourceOverrides": {
+  "s117": {
+   "citation": "Ilya Sutskever, Training Recurrent Neural Networks (PhD thesis) (University of Toronto, 2013; not opened)"
+  },
+  "s116": {
+   "citation": "Alex Krizhevsky, Ilya Sutskever, Geoffrey E. Hinton, ImageNet Classification with Deep Convolutional Neural Networks (Advances in Neural Information Processing Systems 25, 2012; not opened)"
+  },
+  "s47": {
+   "citation": "Steve Mollman, report reproducing Sutskever's post on Altman's return and posts by Marc Andreessen and Elon Musk (Fortune, 25 November 2023)",
+   "href": null
+  },
+  "s120": {
+   "citation": "Cade Metz, A.I. Researchers Are Making More Than $1 Million, Even at a Nonprofit (The New York Times, 2018; not opened)"
+  },
+  "s135": {
+   "citation": "The Royal Society, Royal Society fellow page: Ilya Sutskever (The Royal Society, 2022; not opened)"
+  },
+  "s46": {
+   "citation": "Jeff John Roberts, Fortune commentary of November 2023 quoting The Atlantic's account of an OpenAI holiday party",
+   "href": null
+  },
+  "s121": {
+   "citation": "Karen Hao and Charlie Warzel, article on OpenAI (The Atlantic, November 2023; not opened, known only as quoted by Fortune)",
+   "href": null
+  },
+  "s80": {
+   "citation": "Will Douglas Heaven, MIT Technology Review essay of 2025 on the idea of AGI, re-using Sutskever's 2023 remarks",
+   "href": null
+  },
+  "s127": {
+   "citation": "Deposition of Ilya Sutskever, 1 October 2025, Musk v. Altman, N.D. Cal. No. 4:24-cv-04722-YGR (transcript not opened; known only from search-result excerpts of it and of press accounts)",
+   "href": null
+  },
+  "s128": {
+   "citation": "The Information, 2025 report on the material behind Sutskever's 2023 memo (not opened; known through Wikipedia's citation)",
+   "href": null
+  },
+  "s130": {
+   "citation": "Reuters wire report of Sutskever's trial testimony of 11 May 2026 (as republished; not opened, known only from search-result excerpts)",
+   "href": null
+  },
+  "s57": {
+   "citation": "Jeremy Kahn, report from about six unnamed sources on OpenAI's 20 percent compute commitment (Fortune, 21 May 2024)",
+   "href": null
+  },
+  "s63": {
+   "citation": "Maxwell Zeff, report on Geoffrey Hinton's Nobel press briefing of 8 October 2024 (TechCrunch, 9 October 2024)",
+   "href": null
+  },
+  "s43": {
+   "citation": "Christiaan Hetzner and Irina Ivanova, report on Sutskever's post of 20 November 2023 and the employees' letter (Fortune, 20 November 2023)",
+   "href": null
+  },
+  "s44": {
+   "citation": "Paolo Confino, explainer on the events of 17–20 November 2023 at OpenAI (Fortune, November 2023)",
+   "href": null
+  },
+  "s55": {
+   "citation": "Sharon Goldman and Jeremy Kahn, report on Jan Leike's resignation and the dissolution of the Superalignment team (Fortune, May 2024)",
+   "href": null
+  },
+  "s56": {
+   "citation": "Kyle Wiggers, report on the Superalignment team's computing resources, from one unnamed source (TechCrunch, May 2024)",
+   "href": null
+  },
+  "s59": {
+   "citation": "Christiaan Hetzner, report on the founding of Safe Superintelligence (Fortune, 20 June 2024)",
+   "href": null
+  },
+  "s123": {
+   "citation": "Ilya Sutskever, Daniel Gross, Daniel Levy, Safe Superintelligence Inc. (company website and founding statement) (Safe Superintelligence Inc., 2024; not opened)"
+  },
+  "s122": {
+   "citation": "Ashlee Vance, Ilya Sutskever Has a New Plan for Safe Superintelligence (Bloomberg, 2024; not opened)"
+  },
+  "s124": {
+   "citation": "Kenrick Cai; Krystal Hu; Anna Tong, OpenAI co-founder Sutskever's new safety-focused AI startup SSI raises $1 billion (Reuters, 2024; not opened)"
+  },
+  "s62": {
+   "citation": "Christiaan Hetzner, report on Geoffrey Hinton's Nobel press briefing of 8 October 2024 (Fortune, 9 October 2024)",
+   "href": null
+  },
+  "s67": {
+   "citation": "Jeremy Kahn, Fortune feature of 2025 quoting Sutskever's NeurIPS talk of December 2024",
+   "href": null
+  },
+  "s75": {
+   "citation": "Maxwell Zeff, relay of a CNBC report that Meta approached SSI (TechCrunch, June 2025)",
+   "href": null
+  },
+  "s126": {
+   "citation": "CNBC, report of 19 June 2025 that Meta approached SSI (not opened; known only as relayed by TechCrunch and Fortune)",
+   "href": null
+  },
+  "s70": {
+   "citation": "Beatrice Nolan, report relaying a Bloomberg report of SSI fundraising talks (Fortune, 18 February 2025)",
+   "href": null
+  },
+  "s73": {
+   "citation": "Anthony Ha, relay of a Financial Times report on SSI's funding; valuation from unnamed sources (TechCrunch, April 2025)",
+   "href": null
+  },
+  "s125": {
+   "citation": "The Wall Street Journal, 2025 report on SSI's valuation, from unnamed sources (not opened)",
+   "href": null
+  },
+  "s134": {
+   "citation": "University of Toronto, Ilya Sutskever, a leader in AI and its responsible development, receives U of T honorary degree (University of Toronto News, 2025; not opened)"
+  },
+  "s147": {
+   "citation": "Business Insider (as carried by AOL), OpenAI co-founder's convocation address coverage ('the day will come when AI will do all the things that we can') (Business Insider, 2025; not opened)"
+  },
+  "s82": {
+   "citation": "Nick Lichtenberg, Fortune report of November 2025 referring to the released deposition",
+   "href": null
+  },
+  "s129": {
+   "citation": "MLex and other legal-press reports of discovery orders in Musk v. Altman, October–November 2025 (not opened; known only from search-result excerpts)",
+   "href": null
+  },
+  "s133": {
+   "citation": "Dwarkesh Patel; Ilya Sutskever, Ilya Sutskever - second interview (Dwarkesh Podcast) (Dwarkesh Podcast, 2025; not opened)"
+  },
+  "s90": {
+   "citation": "Charles Rollet and Dominic-Madori Davis, survey of companies founded by former OpenAI staff (TechCrunch, 20 February 2026)",
+   "href": null
+  },
+  "s132": {
+   "citation": "Ronan Farrow and Andrew Marantz, investigation of Sam Altman and OpenAI (The New Yorker, April 2026; not opened, known only through Wikipedia's relay)",
+   "href": null
+  },
+  "s97": {
+   "citation": "Tim Fernholz, report on closing arguments in Musk v. Altman (TechCrunch, 13 May 2026)",
+   "href": null
+  },
+  "s131": {
+   "citation": "Bloomberg, report of Sutskever's trial testimony of 11 May 2026 (not opened; known only from search-result excerpts)",
+   "href": null
+  },
+  "s102": {
+   "citation": "Tim Fernholz, report on testimony in Musk v. Altman, including Greg Brockman's (TechCrunch, May 2026)",
+   "href": null
+  },
+  "s139": {
+   "citation": "Reuters, single-source report of the size of Nvidia's investment in SSI (July 2026; not opened)",
+   "href": null
+  },
+  "s115": {
+   "citation": "Fortune report of November 2023 on Mira Murati's role during the events of 17–20 November at OpenAI",
+   "href": null
+  },
+  "s54": {
+   "citation": "Fortune report of May 2024 on Sutskever's departure from OpenAI, quoting his post",
+   "href": null
+  },
+  "s4": {
+   "citation": "Fortune summary profile of Sutskever, November 2023, relaying MIT Technology Review's interview and Musk's podcast remarks",
+   "href": null
+  },
+  "s61": {
+   "citation": "Fortune summary of September 2024 on what had become of four OpenAI executives",
+   "href": null
+  }
+ }
+}

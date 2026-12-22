@@ -21,7 +21,7 @@ import ClusterVignettes from "@/components/atlas/ClusterVignettes";
 import ClusterExemplarGrid from "@/components/atlas/ClusterExemplarGrid";
 import ClusterDevelopmentalArc from "@/components/atlas/ClusterDevelopmentalArc";
 import ClusterShadowFaces from "@/components/atlas/ClusterShadowFaces";
-import { getExemplarIndex, resolveExemplarClusters } from "@/lib/exemplars";
+import { getExemplarIndex, resolveExemplarClusters, traditionAppearances } from "@/lib/exemplars";
 
 export function generateStaticParams() {
   return CLUSTERS.map((c) => ({ id: c.id }));
@@ -129,7 +129,7 @@ export default async function ClusterPage({
                       >
                         {r.exemplar.displayName}
                         <span className="ml-2 font-mono text-kicker tracking-label uppercase text-text-secondary/55">
-                          {r.appearances.length}×
+                          {traditionAppearances(r).length}×
                         </span>
                       </Link>
                     </li>

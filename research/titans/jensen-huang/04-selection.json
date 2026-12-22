@@ -1,0 +1,443 @@
+{
+ "include": [
+  {
+   "id": "e1",
+   "note": "Parents' occupations and the family's Tainan origin reach this ledger only through an encyclopedia's citations of two biographies that were not opened. Many profiles say only that he was born in Taiwan, and the encyclopedia carries an editorial note on the birthplace.",
+   "status": "reported",
+   "claim": "Jen-Hsun (Jensen) Huang was reported to have been born in Taipei, Taiwan, the second of three sons of a chemical engineer and a primary-school teacher whose families came from Tainan."
+  },
+  {
+   "id": "e2",
+   "note": "His mother's method of teaching English from dictionary words is his own and his biographers' account."
+  },
+  {
+   "id": "e3",
+   "note": "Dating and sequence rest on his own interviews and the unopened biographies. Accounts differ on whether he reached Oneida in 1973 or the following year."
+  },
+  {
+   "id": "e4",
+   "note": "His own account throughout. What the school was is disputed: an encyclopedia and a magazine profile call it a reform academy; its then-president told NPR in 2012 that locals in the 1970s thought of it as a religious reform school that took expelled students; an encyclopedia's article on the school describes a Baptist mission boarding school founded in 1899–1900.",
+   "sources": [
+    "s9",
+    "s11",
+    "s15",
+    "s1",
+    "s24"
+   ]
+  },
+  {
+   "id": "e5",
+   "note": "One profile says competitive tennis; a biography, as relayed, says nationally ranked table tennis. The Denny's dates (1978–83) are from an unopened biography."
+  },
+  {
+   "id": "e6",
+   "note": "Degree confirmed by Nvidia's official biography; marriage year from an encyclopedia infobox."
+  },
+  {
+   "id": "e7",
+   "note": "Employers confirmed by Nvidia's official biography; roles and the GX work are from the unopened biographies as relayed."
+  },
+  {
+   "id": "e8"
+  },
+  {
+   "id": "e9",
+   "note": "A biography, as relayed, reports that Sequoia's Don Valentine was unimpressed by the pitch and invested on Corrigan's recommendation."
+  },
+  {
+   "id": "e10",
+   "note": "Incorporation date from articles of incorporation as cited by an encyclopedia (not opened). The same source has Priem and Malachowsky approaching Huang with the idea in late 1992. The Denny's details usually quoted come from Huang's and Nvidia's own telling."
+  },
+  {
+   "id": "e11"
+  },
+  {
+   "id": "e12",
+   "note": "Sources conflict: one dates the layoff to 1995 and says half the staff; another to 1996, from about 100 employees to 40. The Sega episode rests on an unopened Wall Street Journal article and Huang's retellings.",
+   "claim": "After Sega dropped Nvidia from the Dreamcast graphics contract, the Sega executive Shoichiro Irimajiri arranged a $5 million Sega investment in Nvidia; Huang laid off more than half the staff and redirected the company to a triangle-based chip."
+  },
+  {
+   "id": "e13",
+   "note": "The one-month-of-payroll detail, and the motto about being thirty days from going out of business that he is said to have repeated to staff for years, are his and the company's telling."
+  },
+  {
+   "id": "e14"
+  },
+  {
+   "id": "e15",
+   "note": "Corporate action. In 2014 the Ninth Circuit affirmed rulings that Nvidia had not paid less than fair value, ending the 3dfx bankruptcy trustee's challenge."
+  },
+  {
+   "id": "e16",
+   "note": "Dated 2006 (announcement) or 2007 (release) depending on source. An encyclopedia says the company spent over a billion dollars developing it."
+  },
+  {
+   "id": "e17",
+   "note": "Settled: memoranda of understanding September 2008, definitive agreements November 2008, court approval 2009; no admission of wrongdoing; governance changes. Rests on search excerpts of a filing and a docket entry, neither opened. No SEC enforcement action against Huang personally over option grants was found."
+  },
+  {
+   "id": "e18",
+   "note": "Company disclosure. The securities class action was dismissed for failure to plead scienter, and the Ninth Circuit affirmed on 2 October 2014 (case summary not opened). Whether Huang was personally named was not verified."
+  },
+  {
+   "id": "e19",
+   "note": "The researchers used retail gaming cards; Nvidia did not commission the work. Huang has said the result prompted Nvidia to commit to deep learning. The widely repeated story that Nvidia gave the group free GPUs could not be traced to an opened source."
+  },
+  {
+   "id": "e20",
+   "note": "Chang's account, from an unopened Reuters report; search excerpts indicate Huang has confirmed the offer in public remarks."
+  },
+  {
+   "id": "e21",
+   "note": "One report calls the machine a donation; in a 2025 interview Huang described it as a sale he feared a non-profit could not afford."
+  },
+  {
+   "id": "e22",
+   "note": "Settlement agreement filed 24 November 2026 for a reported $290 million (Nvidia expense $107 million net of insurance), no admission of liability, pending court approval. Settlement figures rest partly on unopened reporting. The Supreme Court's disposition of the 2024 appeal was not verified.",
+   "claim": "A 2018 investor class action over Nvidia's crypto-mining disclosures, naming Huang among the defendants, survived dismissal on appeal; the Supreme Court heard Nvidia's appeal in November 2024; in 2026 Nvidia agreed to settle."
+  },
+  {
+   "id": "e23"
+  },
+  {
+   "id": "e24"
+  },
+  {
+   "id": "e25",
+   "note": "Directed at the companies' transaction, not at Huang personally. The deal was terminated on 7 February 2022 before trial and the FTC case ended with it."
+  },
+  {
+   "id": "e26"
+  },
+  {
+   "id": "e27",
+   "note": "Settled by the company in May 2022 for $5.5 million without admitting or denying the findings. The order was against the company."
+  },
+  {
+   "id": "e28",
+   "note": "University release not opened; relayed by an encyclopedia."
+  },
+  {
+   "id": "e30",
+   "note": "No decision located as of December 2026."
+  },
+  {
+   "id": "e31"
+  },
+  {
+   "id": "e32",
+   "note": "He described the phrase as tongue-in-cheek. The same report relays former employees' accounts of very long hours and shouting in meetings."
+  },
+  {
+   "id": "e33",
+   "note": "Checked against a magazine's verbatim excerpts of the recorded interview."
+  },
+  {
+   "id": "e34"
+  },
+  {
+   "id": "e35",
+   "note": "Sales were disclosed in SEC filings; the plan mechanics are as Nvidia described them to Fortune."
+  },
+  {
+   "id": "e36",
+   "note": "Disputed: Nvidia said it had inquired and had not been subpoenaed. No complaint had been filed as far as could be determined by December 2026."
+  },
+  {
+   "id": "e37",
+   "note": "His stated rationale: information should not be siloed and senior people need little career coaching. In a May 2026 interview he said he criticises all work shown to him; the report of that interview says he attributed the habit to how his parents raised him.",
+   "sources": [
+    "s13",
+    "s46",
+    "s1",
+    "s20"
+   ]
+  },
+  {
+   "id": "e38",
+   "note": "Article not opened; relayed by an encyclopedia. The structures described are lawful planning devices and no violation was alleged. The foundation was reportedly established in 2007 and held over $12 billion by late 2025, with about two-thirds of its grants going to donor-advised funds."
+  },
+  {
+   "id": "e39",
+   "note": "Preliminary finding of violation announced 15 September 2025; no penalty located. Nvidia said it complies with the law in all respects.",
+   "sources": [
+    "s28",
+    "s29"
+   ]
+  },
+  {
+   "id": "e40",
+   "note": "Rests on one magazine profile; not independently confirmed here. No record in this ledger connects the donation to any later government decision."
+  },
+  {
+   "id": "e41",
+   "note": "Reports that the dinner carried a $1 million attendance price were denied by Huang under oath on 3 December 2026."
+  },
+  {
+   "id": "e42"
+  },
+  {
+   "id": "e43"
+  },
+  {
+   "id": "e44",
+   "note": "The market-share figures are his own. Fortune later reported that in the same month the Commerce Department requested Nvidia's sales records for a Singapore-based customer. The record does not show whether he knew of the request when he spoke.",
+   "claim": "At Computex in Taipei Huang called US chip export controls on China a failure, saying Nvidia's share of China's AI-chip market had fallen from 95% to 50%; the same month he said there was no evidence of AI-chip diversion."
+  },
+  {
+   "id": "e45",
+   "note": "Anthropic replied that Amodei had never claimed that only Anthropic can build safe AI. In April 2025 an Nvidia spokesperson had accused Anthropic of telling tall tales about chip smuggling.",
+   "sources": [
+    "s38",
+    "s32"
+   ]
+  },
+  {
+   "id": "e47",
+   "note": "Amodei's words, about a claim attributed to Huang.",
+   "claim": "Dario Amodei, on a podcast, called the characterisation Huang had given of his views — that he wants to control the industry because only he can build AI safely — an outrageous lie."
+  },
+  {
+   "id": "e48",
+   "note": "The account of the negotiation is Trump's. Nvidia's statement said only that it follows the rules the government sets, and its chief financial officer later said the agreement had not been finalised. Legal scholars questioned the arrangement's constitutionality. In September 2025 China's internet regulator told domestic firms not to buy Nvidia chips."
+  },
+  {
+   "id": "e49",
+   "note": "In early 2026 Huang said the $100 billion figure was never a commitment. By late 2026 Nvidia had put about $30 billion into OpenAI."
+  },
+  {
+   "id": "e50",
+   "note": "A characterisation by critics; no regulator had made a finding as of December 2026. As of mid-2026 Nvidia reported $99 billion of investments, $25 billion of further commitments, $36 billion of cloud-service commitments and up to $105 billion of credit guarantees for an OpenAI campus.",
+   "claim": "Investors and analysts including Morgan Stanley's Lisa Shalett and Michael Burry criticised Nvidia's investments in its customers as circular financing of demand for its own chips; Huang rejected the characterisation, calling the investments strategic."
+  },
+  {
+   "id": "e51"
+  },
+  {
+   "id": "e52",
+   "note": "The designation was collective; he was not individually named Person of the Year."
+  },
+  {
+   "id": "e53",
+   "note": "Senators including Elizabeth Warren criticised the decision. Chinese authorities then told firms to pause H200 orders, and deliveries were reported largely not to have occurred.",
+   "sources": [
+    "s32",
+    "s33",
+    "s53"
+   ],
+   "claim": "On 8 December 2025 the administration said it would allow sales of Nvidia's more advanced H200 chip to approved Chinese customers, with 25% of the proceeds going to the US government; a tariff proclamation followed in January 2026."
+  },
+  {
+   "id": "e54",
+   "note": "Analysts criticised the structure as a way to avoid merger review."
+  },
+  {
+   "id": "e56"
+  },
+  {
+   "id": "e58"
+  },
+  {
+   "id": "e59",
+   "note": "An allegation attributed to unnamed officials. US agencies were reported to disagree about what the intelligence showed. China called the claims groundless; the buyer disputed the reporting; Singapore's authorities said they had found insufficient evidence of the suspected offences. No charge had been brought against that person or against Huang as of the sources consulted. Three people were indicted in New York over diversion of Nvidia equipment to the buyer. Huang said under oath that he had never provided sensitive or confidential information.",
+   "claim": "A newspaper reported that unnamed US officials held national-security suspicions connected with a Singapore-based buyer of Nvidia chips that was under investigation for diversion.",
+   "sources": [
+    "s47",
+    "s48"
+   ]
+  },
+  {
+   "id": "e60",
+   "note": "The board said it had no reason to believe secrets had been compromised.",
+   "claim": "Nvidia's board opened an independent investigation of Huang's conduct.",
+   "status": "reported",
+   "sources": [
+    "s46",
+    "s44"
+   ]
+  },
+  {
+   "id": "e61",
+   "note": "The company's announcement gave the resignation and the appointments. A commentary published on 23 November reported that the board had, on 18 November, cited a lack of candour on his part. The company's securities filings of 9 December were not seen by this research and nothing here rests on them.",
+   "sources": [
+    "s5",
+    "s46",
+    "s47",
+    "s51"
+   ]
+  },
+  {
+   "id": "e62"
+  },
+  {
+   "id": "e63",
+   "note": "Alleged. Article not opened; relayed by an encyclopedia and syndication excerpts, which differ on the year of the dismissal (2004 or 2005). Confidential settlement, no admission of liability; Nvidia denied wrongdoing.",
+   "claim": "The New York Times reported, from court records and current and former employees, that Huang had routinely berated subordinates in front of others, and that Nvidia paid more than $1 million in the mid-2000s to settle with a former human-resources vice president who said he was dismissed after objecting to Huang's conduct."
+  },
+  {
+   "id": "e64",
+   "note": "President Trump said publicly that the board had asked for and received assurances. Senators Warren and Cornyn criticised the decision. The independent committee's investigation was to continue; whether it has concluded is not known here. The board vote is dated 22 November in a filing this research did not see, and the announcement 23 November.",
+   "claim": "Nvidia's board voted unanimously to reinstate Huang as president, chief executive and director; its announcement said it was satisfied as to his candour and, on the basis of input from senior levels of the US government, confident that his reinstatement posed no national-security risk.",
+   "sources": [
+    "s6",
+    "s52",
+    "s47",
+    "s51",
+    "s55"
+   ]
+  },
+  {
+   "id": "e65",
+   "note": "Committee chairs criticised the frequency of answers that he did not recall (138 by one magazine's count for the closed session). Some lawmakers said his account differed from the general counsel's. No finding has been made.",
+   "claim": "Huang was questioned for about eleven to twelve hours in a closed-door House interview and then testified publicly under oath before the Senate Banking Committee, where he said in a prepared statement that he had never provided sensitive or confidential information and that he had been insufficiently attuned to Nvidia's place in geopolitics, and said he believed systems containing Nvidia chips were being smuggled."
+  },
+  {
+   "id": "e66",
+   "note": "Article not opened; rests on syndication excerpts. An opened report confirms from his 2 December 2026 filing that most of his roughly 811 million shares are held through three trusts and six LLCs. His spokesperson said he pays all tax legally owed. No violation alleged."
+  },
+  {
+   "id": "e67",
+   "note": "Rests on one opened news report of the filings; the filings themselves were not seen. All investigations open and without findings as of 22 December 2026. Eight shareholder suits, including a Delaware derivative action over the reinstatement, were filed between 9 November and 8 December 2026; none decided.",
+   "status": "reported",
+   "sources": [
+    "s50",
+    "s1",
+    "s2"
+   ],
+   "claim": "Nvidia was reported to have disclosed in securities filings that on reinstatement Huang's base salary was cut to $1 with no cash incentives or new equity through fiscal 2028, that he had forfeited about $189 million of unvested awards on resigning, and that the SEC, the Justice and Commerce Departments and state authorities were investigating matters relating to a Singapore-based customer, export compliance and his conduct."
+  }
+ ],
+ "custom": [
+  {
+   "id": "e101",
+   "date": "1993/2026-11",
+   "claim": "Until November 2026 Nvidia had no board chair, no chief compliance officer and no disclosed succession plan; Huang had been president, chief executive and a director since 1993. He holds no supervoting shares.",
+   "status": "reported",
+   "sources": [
+    "s46",
+    "s5",
+    "s6"
+   ],
+   "note": "On reinstating him the board kept its new chair and announced new compliance posts."
+  },
+  {
+   "id": "e102",
+   "date": "c.1997–",
+   "claim": "TSMC has manufactured Nvidia's chips since the late 1990s; by Morris Chang's account the relationship began with a letter Huang sent him in about 1997 seeking foundry capacity.",
+   "status": "reported",
+   "sources": [
+    "s70",
+    "s71"
+   ],
+   "note": "Neither source was opened; search excerpts only."
+  },
+  {
+   "id": "e103",
+   "date": "2017",
+   "claim": "By his account to Fortune he keeps no fixed office and works from conference rooms, and had the Nvidia logo tattooed on his shoulder after promising staff he would when the share price reached $100.",
+   "status": "self-reported",
+   "sources": [
+    "s14"
+   ]
+  },
+  {
+   "id": "e104",
+   "date": "2024–2025",
+   "claim": "The Denny's where the founders met has a commemorative booth, Nvidia's own blog has published an account of the founding meetings, and Denny's sold a tie-in breakfast in 2025.",
+   "status": "reported",
+   "sources": [
+    "s10",
+    "s1"
+   ]
+  },
+  {
+   "id": "e105",
+   "date": "2025–2026-11",
+   "claim": "Nvidia committed up to $10 billion to Anthropic in 2025 and bought $10 billion of its shares alongside Anthropic's November 2026 initial public offering.",
+   "status": "reported",
+   "sources": [
+    "s40"
+   ],
+   "note": "Company acts. The two companies' chief executives had disputed each other's views in public since 2025, and the same December 2026 report describes Anthropic as still opposing Nvidia's position on chip sales to China."
+  },
+  {
+   "id": "e107",
+   "date": "2025-05/2025-11",
+   "claim": "Huang's stated argument against the export controls was that they had cost Nvidia about half its share of China's AI-chip market and were accelerating Chinese rivals such as Huawei; administration officials including the Commerce Secretary were reported to hold a similar view.",
+   "status": "reported",
+   "sources": [
+    "s30",
+    "s37"
+   ],
+   "note": "His own figures and argument. That officials shared the view is as reported by a magazine in late 2025."
+  },
+  {
+   "id": "e108",
+   "date": "2026-11-12",
+   "claim": "Two senior congressional Democrats were reported to have opened an inquiry into Nvidia's dealings with the administration, by letter to the Commerce Secretary.",
+   "status": "reported",
+   "sources": [
+    "s54"
+   ],
+   "note": "No outcome located as of 22 December 2026."
+  }
+ ],
+ "sourceOverrides": {
+  "s27": {
+   "citation": "Fortune, report of a Justice Department antitrust inquiry and Nvidia's statement that it had not been subpoenaed (4 Sept. 2024)",
+   "href": null
+  },
+  "s44": {
+   "citation": "Fortune, report on his ownership filing of 2 December 2026",
+   "href": null
+  },
+  "s47": {
+   "citation": "TechCrunch, timeline of events at Nvidia, October–December 2026 (16 Dec. 2026)",
+   "href": null
+  },
+  "s50": {
+   "citation": "NPR, report on Nvidia's securities filings of 9 December 2026: pay, forfeited awards and open investigations",
+   "href": null
+  },
+  "s51": {
+   "citation": "Jeffrey Sonnenfeld et al., commentary on the Nvidia board's reinstatement decision (Fortune, 23 Nov. 2026)",
+   "href": null
+  },
+  "s52": {
+   "citation": "Fortune, report of the President's remarks on assurances given to Nvidia's board (23 Nov. 2026)",
+   "href": null
+  },
+  "s53": {
+   "citation": "TechCrunch, report of the interim chief executive's statement on H200 sales in China (17 Nov. 2026)",
+   "href": null
+  },
+  "s54": {
+   "citation": "TechCrunch, report of a congressional Democrats' inquiry concerning Nvidia (12 Nov. 2026)",
+   "href": null
+  },
+  "s55": {
+   "citation": "Fortune, report ahead of his congressional appearances, including senators' criticism of the reinstatement (28 Nov. 2026)",
+   "href": null
+  },
+  "s58": {
+   "citation": "Fortune, profile published after the resignation (14 Nov. 2026)",
+   "href": null
+  },
+  "s59": {
+   "citation": "Fortune, report on Nvidia's export-compliance practices, including his May 2025 remark on diversion (8 Dec. 2026)",
+   "href": null
+  },
+  "s65": {
+   "citation": "Jesse Drucker, report on the Huang family's estate planning (The New York Times, 5 Dec. 2024; article not opened, known as relayed by an encyclopedia)",
+   "href": null
+  },
+  "s73": {
+   "citation": "The New York Times, report on Huang family trusts and holding companies (7 Dec. 2026; article not opened, known from syndicated excerpts)",
+   "href": null
+  },
+  "s49": {
+   "citation": "Fortune, recap of the Senate Banking Committee hearing (3 Dec. 2026)",
+   "href": null
+  }
+ }
+}
