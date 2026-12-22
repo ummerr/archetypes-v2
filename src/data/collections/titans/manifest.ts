@@ -71,6 +71,36 @@ export const TITANS_MANIFEST: ManifestEntry[] = [
     publication: "provisional",
     note: "Written and reviewed with a direct competitor's models; needs a reader without that stake. Hearing transcripts, the unpublished review and both 2025 books not opened.",
   },
+  {
+    slug: "demis-hassabis",
+    research: true,
+    interpretive: true,
+    adversarial: true,
+    editorial: true,
+    verifiedOn: "2026-12-22",
+    publication: "provisional",
+    note: "Written with a competitor's models. Life before 2010 rests largely on Wikipedia; the Mallaby biography, WSJ autonomy reporting and the ICO decision were not opened. Starting epithet 'The Polymath' was tested and dropped.",
+  },
+  {
+    slug: "fei-fei-li",
+    research: true,
+    interpretive: true,
+    adversarial: true,
+    editorial: true,
+    verifiedOn: "2026-12-22",
+    publication: "provisional",
+    note: "Her memoir, the 2009 ImageNet paper and the original Maven report were not opened; Maven emails known only by relay. Starting epithet 'The Humanist' was tested and dropped.",
+  },
+  {
+    slug: "ilya-sutskever",
+    research: true,
+    interpretive: true,
+    adversarial: true,
+    editorial: true,
+    verifiedOn: "2026-12-22",
+    publication: "provisional",
+    note: "Written with a competitor's models; overlaps the Altman portrait on November 2023 and must be read with it. His deposition, most interviews and all money figures were not opened. Starting epithet 'The Seer' was tested and dropped.",
+  },
 ];
 
 // Next in the queue (Section 6 priority briefs), in intended order:

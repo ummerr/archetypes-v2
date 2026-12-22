@@ -371,6 +371,24 @@ export const CANONICAL_EXEMPLARS: ExemplarEntry[] = [
     kind: "historical",
     aliases: ["Sam Altman", "Samuel Harris Altman"],
   },
+  {
+    slug: "ilya-sutskever",
+    displayName: "Ilya Sutskever",
+    kind: "historical",
+    aliases: ["Ilya Sutskever", "Ilya Efimovich Sutskever"],
+  },
+  {
+    slug: "fei-fei-li",
+    displayName: "Fei-Fei Li",
+    kind: "historical",
+    aliases: ["Fei-Fei Li", "Li Fei-Fei"],
+  },
+  {
+    slug: "demis-hassabis",
+    displayName: "Demis Hassabis",
+    kind: "historical",
+    aliases: ["Demis Hassabis", "Sir Demis Hassabis"],
+  },
 ];
 
 export function getCanonicalExemplarBySlug(slug: string): ExemplarEntry | undefined {

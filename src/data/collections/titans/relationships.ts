@@ -162,7 +162,7 @@ export const TITANS_RELATIONSHIPS: FigureRelationship[] = [
   },
   {
     from: { slug: "geoffrey-hinton", name: "Geoffrey Hinton" },
-    to: { name: "Ilya Sutskever" },
+    to: { slug: "ilya-sutskever", name: "Ilya Sutskever" },
     type: "mentorship",
     years: "2000s–2013",
     claim:
@@ -186,5 +186,32 @@ export const TITANS_RELATIONSHIPS: FigureRelationship[] = [
     claim:
       "Co-chairs of OpenAI at its founding in 2015. Musk left the board in 2018, later founded a rival laboratory, and sued OpenAI and Altman; a 2026 verdict went against Musk on limitations grounds without a ruling on the merits.",
     citations: ["OpenAI, Introducing OpenAI (11 Dec 2015)", "Evidence and sources in the Sam Altman dossier"],
+  },
+  {
+    from: { slug: "sam-altman", name: "Sam Altman" },
+    to: { slug: "ilya-sutskever", name: "Ilya Sutskever" },
+    type: "institutional-divergence",
+    years: "2015–2024",
+    claim:
+      "Co-founders of OpenAI in 2015. Sutskever was one of the four directors who removed Altman in November 2023, publicly regretted his part within days, and left the company in May 2024. The two portraits give the same events from each side and should be read together.",
+    citations: ["Evidence and sources in the Sam Altman and Ilya Sutskever dossiers"],
+  },
+  {
+    from: { slug: "fei-fei-li", name: "Fei-Fei Li" },
+    to: { slug: "geoffrey-hinton", name: "Geoffrey Hinton" },
+    type: "infrastructure",
+    years: "2009–2012",
+    claim:
+      "The ImageNet dataset and its annual challenge, built by Li and collaborators, supplied the benchmark on which the 2012 network from Hinton's Toronto group showed what deep learning could do.",
+    citations: ["Evidence and sources in the Fei-Fei Li and Geoffrey Hinton dossiers"],
+  },
+  {
+    from: { slug: "demis-hassabis", name: "Demis Hassabis" },
+    to: { slug: "geoffrey-hinton", name: "Geoffrey Hinton" },
+    type: "partnership",
+    years: "2024",
+    claim:
+      "Both became Nobel laureates in October 2024, Hinton in physics and Hassabis in chemistry, a day apart, for work on neural networks and on protein-structure prediction respectively.",
+    citations: ["Nobel Prize outreach, press releases of 8 and 9 October 2024"],
   },
 ];
