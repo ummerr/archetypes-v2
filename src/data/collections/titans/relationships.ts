@@ -214,4 +214,22 @@ export const TITANS_RELATIONSHIPS: FigureRelationship[] = [
       "Both became Nobel laureates in October 2024, Hinton in physics and Hassabis in chemistry, a day apart, for work on neural networks and on protein-structure prediction respectively.",
     citations: ["Nobel Prize outreach, press releases of 8 and 9 October 2024"],
   },
+  {
+    from: { slug: "satya-nadella", name: "Satya Nadella" },
+    to: { slug: "sam-altman", name: "Sam Altman" },
+    type: "infrastructure",
+    years: "2019–",
+    claim:
+      "Microsoft under Nadella invested in OpenAI from 2019 and supplied its computing; in November 2023 he announced that Microsoft would hire Altman, an offer overtaken by Altman's return. Microsoft held a large minority stake after OpenAI's 2025 recapitalisation.",
+    citations: ["Evidence and sources in the Satya Nadella and Sam Altman dossiers"],
+  },
+  {
+    from: { slug: "peter-thiel", name: "Peter Thiel" },
+    to: { slug: "elon-musk", name: "Elon Musk" },
+    type: "rivalry",
+    years: "1999–2002",
+    claim:
+      "Founders of rival payments companies that merged in 2000 to form what became PayPal. The board removed Musk as chief executive that year and Thiel succeeded him; eBay bought the company in 2002.",
+    citations: ["Evidence and sources in the Peter Thiel and Elon Musk dossiers"],
+  },
 ];

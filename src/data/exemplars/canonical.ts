@@ -372,6 +372,24 @@ export const CANONICAL_EXEMPLARS: ExemplarEntry[] = [
     aliases: ["Sam Altman", "Samuel Harris Altman"],
   },
   {
+    slug: "satya-nadella",
+    displayName: "Satya Nadella",
+    kind: "historical",
+    aliases: ["Satya Nadella", "Satya Narayana Nadella"],
+  },
+  {
+    slug: "elon-musk",
+    displayName: "Elon Musk",
+    kind: "historical",
+    aliases: ["Elon Musk", "Elon Reeve Musk"],
+  },
+  {
+    slug: "peter-thiel",
+    displayName: "Peter Thiel",
+    kind: "historical",
+    aliases: ["Peter Thiel", "Peter Andreas Thiel"],
+  },
+  {
     slug: "ilya-sutskever",
     displayName: "Ilya Sutskever",
     kind: "historical",

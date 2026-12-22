@@ -101,6 +101,36 @@ export const TITANS_MANIFEST: ManifestEntry[] = [
     publication: "provisional",
     note: "Written with a competitor's models; overlaps the Altman portrait on November 2023 and must be read with it. His deposition, most interviews and all money figures were not opened. Starting epithet 'The Seer' was tested and dropped.",
   },
+  {
+    slug: "peter-thiel",
+    research: true,
+    interpretive: true,
+    adversarial: true,
+    editorial: true,
+    verifiedOn: "2026-12-22",
+    publication: "provisional",
+    note: "None of his own writings were opened: the 2009 essay, his books and op-eds are known only through other outlets and are paraphrased. Starting epithet 'The Contrarian' was tested and dropped.",
+  },
+  {
+    slug: "elon-musk",
+    research: true,
+    interpretive: true,
+    adversarial: true,
+    editorial: true,
+    verifiedOn: "2026-12-22",
+    publication: "provisional",
+    note: "Written with models from a company that is both his competitor and a reported customer of his companies. Court opinions, SEC filings and regulators' reports were not opened; several appeals are unresolved. Two earlier titles were tested and dropped.",
+  },
+  {
+    slug: "satya-nadella",
+    research: true,
+    interpretive: true,
+    adversarial: true,
+    editorial: true,
+    verifiedOn: "2026-12-22",
+    publication: "provisional",
+    note: "Most opened reporting is from one outlet. His book, the federal review board's report and the proxy statements were not opened; life before 2011 rests largely on Wikipedia. Starting epithet 'The Renewing King' was tested and dropped.",
+  },
 ];
 
 // Next in the queue (Section 6 priority briefs), in intended order:
