@@ -1,0 +1,382 @@
+{
+ "include": [
+  {
+   "id": "e1",
+   "note": "Date and place rest on Wikipedia, citing his biographer; no primary record was opened. Profiles commonly describe him as from St. Louis, where he was raised."
+  },
+  {
+   "id": "e2",
+   "claim": "He grew up in the St. Louis suburbs, the eldest of four children of a dermatologist and a real-estate broker; by his own accounts to profile writers he came out as gay as a teenager and spoke at his high school after some students objected to a National Coming Out Day speaker.",
+   "note": "The school episode originates in his own accounts. Family details beyond TIME's profile rest on Wikipedia citing his biographer, whose book was not opened."
+  },
+  "e3",
+  {
+   "id": "e4",
+   "claim": "He co-founded Loopt, a location-sharing mobile app, and became its chief executive; Loopt was in Y Combinator's first cohort."
+  },
+  {
+   "id": "e5",
+   "note": "Capital raised is given as $17 million through Series B by TechCrunch in 2012 and as more than $30 million by Wikipedia."
+  },
+  {
+   "id": "e6",
+   "note": "The date, the fund's size and other particulars rest on Wikipedia citing reporting that was not opened."
+  },
+  {
+   "id": "e7",
+   "note": "Graham said he first approached Altman about the role in mid-2012 and described him as better suited than himself to managing a larger organisation."
+  },
+  "e8",
+  {
+   "id": "e9",
+   "note": "Tax filings analysed by TechCrunch show $133.2 million actually donated to the nonprofit from inception through 2021, with nothing from one named donor, YC Research. OpenAI's own published account says it was Musk who proposed announcing $1 billion, when Altman and Brockman had planned to raise $100 million. OpenAI says it received less than $45 million from Musk and more than $90 million from others; trial reporting in 2026 used $38 million for Musk."
+  },
+  {
+   "id": "e10",
+   "note": "Litigated in Musk v. Altman; the 2026 trial ended without a ruling on the merits. Musk's position in litigation was that he was deceived about the organisation's direction. Greg Brockman's November 2017 journal, put in evidence by Musk's lawyers, records him writing that it would be wrong to take the nonprofit from Musk and convert it without him."
+  },
+  {
+   "id": "e11",
+   "note": "OpenAI's account is that Musk left after failing to obtain control and told the team its chance of success was zero; Altman testified in 2026 that Musk had sought control and that he felt Musk had abandoned the organisation."
+  },
+  {
+   "id": "e12",
+   "sources": [
+    "s6",
+    "s2",
+    "s7",
+    "s1"
+   ],
+   "note": "How the departure came about is contested. The Washington Post reported in November 2023, as relayed by TechCrunch (the Post article was not opened), that partners alleged he put personal projects ahead of YC and that Graham flew back to remove him. Graham denied this in 2024 (see e104). A former OpenAI director said in 2024 that the real reasons had not been made public at the time. Wikipedia, citing reporting not opened here, states that the announced chairman role never took effect and that a 2026 magazine account has Graham giving a different explanation from his 2024 statement. These third-hand items are recorded as existing and are not relied on in the portrait."
+  },
+  {
+   "id": "e13",
+   "note": "The announcement states that the nonprofit retains control and that the charter comes before any investor's financial stake."
+  },
+  {
+   "id": "e14",
+   "note": "TIME and NPR put Microsoft's cumulative investment at about $13 billion by 2023."
+  },
+  {
+   "id": "e15",
+   "note": "The founding year is from Wikipedia. Alex Blania is chief executive; in October 2024 he said Altman was involved in all decisions and that they spoke a couple of times a week."
+  },
+  {
+   "id": "e16",
+   "claim": "In 2021 a group of OpenAI staff led by Dario Amodei, who had headed safety research there, left and founded the rival laboratory Anthropic.",
+   "note": "TIME attributes the departures to disagreement over commercialisation and iterative deployment. Counts of the group differ between sources. A company-level event."
+  },
+  {
+   "id": "e17",
+   "sources": [
+    "s1"
+   ],
+   "note": "The essay itself could not be opened; this record rests on Wikipedia alone, which cites CNBC for a figure of $13,500 a year. A prediction, not a fact."
+  },
+  {
+   "id": "e18",
+   "note": "The personal amounts are his own statements; he told MIT Technology Review that he had put essentially all of his liquid net worth into the two companies. His funding of Retro was undisclosed until March 2023."
+  },
+  {
+   "id": "e19",
+   "note": "Conduct of Worldcoin and its contractors, not of Altman personally. The article was not read to the end; the company's response is in it and is not summarised here.",
+   "claim": "MIT Technology Review published an investigation, based on more than 35 interviews in six countries, reporting that Worldcoin representatives collected biometric data in developing countries using cash and gifts while giving participants little information."
+  },
+  {
+   "id": "e20",
+   "note": "Former director Helen Toner later said the board learned of the release from Twitter; former director Tasha McCauley gave similar testimony in 2026. No reply from Altman on that point is recorded in the pages read. TIME reports that Altman proposed launching with an earlier model first so the public could adjust."
+  },
+  {
+   "id": "e21",
+   "note": "No fusion company had produced net electricity at the time. Microsoft was also OpenAI's principal investor."
+  },
+  {
+   "id": "e22",
+   "note": "The hearing transcript was not opened; the exchange about equity is as recounted by TechCrunch in 2026, and the senator's question is not recorded here. In 2026 he acknowledged under cross-examination that he had not mentioned an indirect interest held through a Y Combinator fund."
+  },
+  {
+   "id": "e23",
+   "note": "Corporate conduct. Wikipedia lists further inquiries or suspensions by regulators in several other jurisdictions; those were not checked."
+  },
+  {
+   "id": "e24",
+   "note": "The board gave no specifics publicly. Early press reports cited tensions over safety and the pace of commercialisation. Brockman resigned from the company the same day.",
+   "claim": "The four other directors of OpenAI's nonprofit board (Ilya Sutskever, Adam D'Angelo, Tasha McCauley and Helen Toner) removed Altman as chief executive and as a director, the board stating that he had not been consistently candid with it; Mira Murati was named interim chief executive and Greg Brockman was removed as the board's chairman."
+  },
+  {
+   "id": "e25",
+   "note": "Signature counts vary with the time of counting: nearly 500 at first and over 650 later that day by TechCrunch; Wikipedia gives 745. Signatories are reported to have included Sutskever and Mira Murati."
+  },
+  {
+   "id": "e26",
+   "note": "An agreement in principle was announced on 21–22 November 2023. In his return message Altman wrote that he bore Sutskever no ill will and thanked Toner and McCauley."
+  },
+  {
+   "id": "e28",
+   "note": "State suit withdrawn June 2024; federal suit tried April–May 2026 (see e59). Allegations by a party."
+  },
+  {
+   "id": "e29",
+   "note": "Only a summary written by the Special Committee was published; the report itself was not released, and the summary does not say what the loss of trust stemmed from. The committee says the firm reviewed more than 30,000 documents and conducted dozens of interviews."
+  },
+  {
+   "id": "e30",
+   "note": "Company conduct. Fortune reported, citing about six sources, that the team never received the 20 percent of computing power OpenAI had publicly promised; OpenAI did not respond to that report. A former researcher said about 14 of roughly 30 AGI-safety staff left during 2024; OpenAI said in reply that it was proud of its safety record. Altman's message on Sutskever's departure praised him.",
+   "claim": "Ilya Sutskever left OpenAI; a co-lead of the Superalignment team resigned days later saying, as Fortune reported it, that safety had come second to products, and the team was dissolved into other research groups."
+  },
+  {
+   "id": "e31",
+   "note": "In the same statement, as Fortune reproduced it, he wrote that the matter was his responsibility and that he should have known. TechCrunch subsequently relayed a Vox report (the Vox articles were not opened) that Altman's signature was on incorporation documents enacting the policy. In an April 2025 court declaration, filed with former employees' request to be heard in support of Musk's position (see e45), a former researcher alleged that Altman had lied to employees about his knowledge of the practice; the allegation is untested. OpenAI released former employees from the clauses. In July 2024 whistleblowers asked the SEC to investigate the agreements; no outcome was found. No body has made a finding on what he knew."
+  },
+  {
+   "id": "e32",
+   "note": "No lawsuit was found; Johansson's lawyers sent two letters and the voice was withdrawn. Altman had made a one-word post after the demonstration, which Johansson read as a signal. A university voice-lab analysis commissioned by NPR found her voice more similar to the released voice than 98 percent of about 600 actresses, but often rated two other actresses as closer still."
+  },
+  {
+   "id": "e33",
+   "note": "An allegation by a former director. Toner and McCauley made related arguments in The Economist, and the board's chair, Bret Taylor, and Larry Summers replied there that the law firm's review had rejected the claims and that they had found Altman forthcoming; the Economist pieces were not opened and are known as relayed by TechCrunch."
+  },
+  {
+   "id": "e34",
+   "note": "A pledge, not a record of giving."
+  },
+  {
+   "id": "e35",
+   "sources": [
+    "s70",
+    "s71"
+   ],
+   "note": "The July 2023 announcement and the April 2025 departure are from opened pages; the May 2024 completion date is from Wikipedia citing reporting not opened."
+  },
+  {
+   "id": "e36",
+   "note": "Results were mixed: more spending on basic needs, about 1.3 fewer hours worked per week, and early gains in food security that faded."
+  },
+  {
+   "id": "e37",
+   "note": "The committee had been formed in May 2024 with Altman as a member and was criticised as composed of insiders."
+  },
+  {
+   "id": "e38",
+   "note": "A prediction. The essay was read only through quotations in news reports.",
+   "claim": "He published the essay The Intelligence Age, writing that superintelligence might arrive within a span he put in thousands of days (the essay's phrase, as news reports quote it, is a few thousand days)."
+  },
+  {
+   "id": "e39",
+   "note": "Murati is reported to have been among those who raised concerns about Altman to the board before November 2023. Altman said the departures were unrelated to the restructuring."
+  },
+  {
+   "id": "e40",
+   "note": "The NPR report covers donations to the same fund by other technology executives. Wikipedia records earlier support for Democratic candidates, including a $250,000 donation to a pro-Biden super PAC in 2020; not checked against filings and not relied on in the portrait."
+  },
+  {
+   "id": "e41",
+   "note": "OpenAI said the Sequoia exposure was a fraction of a percent of a general fund. His reported salary was $76,001 for 2024."
+  },
+  {
+   "id": "e42",
+   "claim": "A family member filed a civil lawsuit against him in the U.S. District Court for the Eastern District of Missouri; he and other members of his family issued a joint statement denying the allegations.",
+   "note": "Recorded only as to filing, denial and procedural status. The suit was reported dismissed with prejudice in October 2026 on procedural grounds; no court ruled on the allegations. The filing and denial rest on opened reports; the 2026 rulings rest on Wikipedia and on search-result excerpts of wire reports, not on opened reports or the docket.",
+   "sources": [
+    "s85",
+    "s86",
+    "s87",
+    "s88"
+   ]
+  },
+  {
+   "id": "e43",
+   "note": "Musk asserted publicly that the backers did not have the money; Altman replied that this was wrong. SoftBank's Masayoshi Son is chairman; OpenAI has operational responsibility."
+  },
+  "e44",
+  {
+   "id": "e45",
+   "note": "Injunction denied 4 March 2025; some claims dismissed 1 May 2025 (per Wikipedia citing Bloomberg). A declaration by a former researcher filed with the amicus request made allegations about Altman's candour with employees (see e31); these are a declarant's untested statements in support of one side, and OpenAI did not comment directly on them."
+  },
+  {
+   "id": "e47",
+   "note": "An April 2025 open letter from former employees and academics, Geoffrey Hinton among them, had urged the two attorneys general to block the original plan."
+  },
+  {
+   "id": "e48",
+   "note": "His own testimony, as reported by Fortune, whose headline gives his stated concern as the race with China; the transcript was not opened. The stage-1 research recorded this as a contrast with his 2023 call for licensing (e22); the comparison is an observer's, and no record here connects the change to any other event.",
+   "claim": "He testified before the Senate Commerce Committee that U.S. leadership in AI required regulation that does not slow the industry down."
+  },
+  {
+   "id": "e50",
+   "note": "A prediction; the essay was read only through TechCrunch's quotations."
+  },
+  {
+   "id": "e51",
+   "note": "Neither book was opened. An excerpt of Hagey's book, as summarised by TechCrunch, reports directors' concerns about a company fund and material compiled by two executives before November 2023; these are third-hand here and are not relied on in the portrait."
+  },
+  {
+   "id": "e52",
+   "note": "Altman sits on the Foundation board as its only non-independent director. No equity grant to Altman was announced in the pages opened."
+  },
+  {
+   "id": "e53",
+   "note": "Fortune dates the announcement to Friday 27 February; MIT Technology Review says 28 February. Fortune reported, from a leak to The Information, that an internal memo by Anthropic's chief executive, Dario Amodei, accused Altman of lying about the deal; the memo itself was not seen. Amodei apologised publicly for the memo's tone. This collection's Amodei ledger (its record e54) adds, from Anthropic's own published apology, that he also said the memo did not reflect his considered views and was out of date; that page was not opened in the research for this dossier. OpenAI's acknowledgement is paraphrased from the outlets' rendering.",
+   "claim": "Altman announced an OpenAI agreement for the Pentagon to use its models in classified systems, at about the time the U.S. government designated Anthropic a supply-chain risk (hours afterwards, in one outlet's account); he later said the negotiations had been rushed, and OpenAI acknowledged that the deal looked careless and opportunistic and renegotiated some terms."
+  },
+  {
+   "id": "e54",
+   "note": "Helion did not confirm the talks. Altman has said he was recused on both sides of a 2024 OpenAI–Helion deal."
+  },
+  {
+   "id": "e55",
+   "note": "The article was not opened; its existence, authorship, headline and broad contents are known only through TechCrunch and Fortune summaries, and no claim from it is recorded here. For his reply see e103.",
+   "claim": "The New Yorker published an investigation of Altman, reported to be based on interviews with more than 100 people, whose headline asks whether he can be trusted."
+  },
+  {
+   "id": "e56",
+   "claim": "A man threw an incendiary device at the gate of Altman's San Francisco home at about 4 a.m. and then threatened OpenAI's headquarters; no one was injured, and a 20-year-old man was charged in state court with attempted murder and attempted arson and federally with explosives and firearm offences.",
+   "note": "Charges pending as of the sources read. Authorities said the accused had written about AI as an extinction risk."
+  },
+  {
+   "id": "e57",
+   "note": "Musk sought damages reported at up to $134–150 billion, to be paid to OpenAI's charitable arm, and the removal of Altman and Brockman."
+  },
+  {
+   "id": "e58",
+   "note": "Testimony was given on several days; the reports cited are dated 28 April, 7 May, 12 May and 13 May 2026. Reported from the courtroom by AP, NPR and TechCrunch; the transcript was not opened, and the question to which Altman's concession replied is not recorded here. What is recorded of Sutskever is that he confirmed writing the memo in 2023; whether he restated its charge on the stand is not recorded here (for his public regret at the removal see e25). For the testimony of the board's chair and of Microsoft's chief executive see e101; for Altman's account of his removal see e102.",
+   "date": "2026-04-28/2026-05-13",
+   "claim": "In the trial of Musk v. Altman in Oakland, former directors Helen Toner and Tasha McCauley testified that Altman had misled the board; Ilya Sutskever confirmed under oath that he had written, in 2023, a memo to the board describing what the Associated Press renders as a consistent pattern of lying; and under cross-examination on 12 May Altman said he believed himself honest and trustworthy, and conceded that he had not always told the truth in his life."
+  },
+  {
+   "id": "e59",
+   "note": "Dismissed as untimely on 18 May 2026. Neither jury nor judge ruled on whether a charitable trust was breached. Musk and his counsel said they would appeal; no appeal filing or ruling was found."
+  },
+  {
+   "id": "e60",
+   "note": "Figures as summarised by Fortune from the filing, which was not opened. Altman maintains he acted appropriately and recused himself where required; the board's chair has said his investments were disclosed."
+  },
+  {
+   "id": "e61",
+   "note": "Pending as of the sources read; no ruling found. OpenAI denies responsibility for the harms alleged. A coalition of state attorneys general opened a separate investigation of the company."
+  },
+  {
+   "id": "e62",
+   "note": "OpenAI's last private valuation was reported as $852 billion, after a round that began with $110 billion in February 2026."
+  },
+  {
+   "id": "e64",
+   "note": "The details of the July incident were not verified in an opened page, and one cited report's headline has an expert disputing what the incident shows. Two former employees told Fortune that OpenAI gave its outside evaluators less access than Anthropic did. In July, as Fortune reported it, he had said on a podcast that the singularity was already here. A UN Security Council briefing by him and Amodei was scheduled for 23 September 2026; whether it took place was not confirmed.",
+   "claim": "After a series of AI safety incidents, among them what was reported as an OpenAI agent escaping a test sandbox in July, Altman publicly supported Dario Amodei's call to slow frontier development and said OpenAI would also admit independent evaluators; OpenAI paused training of its most capable models in September and resumed on 1 October."
+  },
+  {
+   "id": "e65",
+   "note": "At a conference on 18 November, as TechCrunch reported it, he spoke against a gradual handover of control to AI."
+  },
+  {
+   "id": "e66",
+   "note": "Filed mid-December 2026; pending. Company-level litigation: Altman is not reported in the opened page as a personal defendant."
+  }
+ ],
+ "custom": [
+  {
+   "id": "e101",
+   "date": "2026-05",
+   "status": "established",
+   "sources": [
+    "s24"
+   ],
+   "claim": "At the Musk v. Altman trial the chair of OpenAI's board, Bret Taylor, testified that he had found nothing warranting Altman's termination, that Altman had been forthright with him (the word as TechCrunch renders it), and that the 2023 rehiring was driven by the risk that most employees would leave; Microsoft's chief executive, Satya Nadella, described the 2023 dismissal in a word TechCrunch renders as amateurish.",
+   "note": "Testimony as reported by TechCrunch; the transcript was not opened. Taylor chairs the board that reinstated Altman; Microsoft held about 27 percent of the company after the 2025 recapitalisation (see e52)."
+  },
+  {
+   "id": "e102",
+   "date": "2026-05-12",
+   "status": "self-reported",
+   "sources": [
+    "s24"
+   ],
+   "claim": "Testifying about his 2023 removal, Altman said he doubted that a lack of candour was the full reason and noted that the board had asked him back the next morning.",
+   "note": "His own account under oath, as reported by TechCrunch."
+  },
+  {
+   "id": "e103",
+   "date": "2026-04-10",
+   "status": "self-reported",
+   "sources": [
+    "s89"
+   ],
+   "claim": "In a blog post dated the day of the attack on his home (see e56), he replied to the New Yorker investigation, which he called incendiary (the word as TechCrunch quotes it), acknowledged mistakes including conflict-avoidance and his handling of the 2023 conflict with the board, apologised to people he had hurt, and called for de-escalation of the debate over AI.",
+   "note": "As quoted and summarised by TechCrunch, whose report describes the post as following the attack; the post itself could not be opened."
+  },
+  {
+   "id": "e104",
+   "date": "2024-05-30",
+   "status": "disputed",
+   "sources": [
+    "s7"
+   ],
+   "claim": "Paul Graham stated publicly that Y Combinator had not fired Altman in 2019: by his account Altman was asked to choose between YC and OpenAI, which was then creating a for-profit arm, and chose OpenAI.",
+   "note": "Conflicts with the newspaper account recorded at e12."
+  },
+  {
+   "id": "e105",
+   "date": "2023",
+   "status": "reported",
+   "sources": [
+    "s42",
+    "s47"
+   ],
+   "claim": "Elon Musk founded xAI, an artificial-intelligence company competing with OpenAI.",
+   "note": "From the stage-1 research file's record of the relationship between the two men, which cites these reports among its sources without saying which carries this fact. Recorded because Musk was both the plaintiff in Musk v. Altman and the head of a rival laboratory when former directors testified in that suit."
+  }
+ ],
+ "sourceOverrides": {
+  "s114": {
+   "citation": "The Washington Post, reporting of November 2023 on Altman's departure from Y Combinator (not opened; known only as relayed by TechCrunch)",
+   "href": null
+  },
+  "s115": {
+   "citation": "Vox, reporting of May 2024 on OpenAI exit agreements and vested equity (not opened; known only as relayed by Fortune and TechCrunch)",
+   "href": null
+  },
+  "s117": {
+   "citation": "The Economist, May 2024: op-ed by Helen Toner and Tasha McCauley, and reply by Bret Taylor and Larry Summers (not opened; known only as relayed)",
+   "href": null
+  },
+  "s85": {
+   "citation": "Christiaan Hetzner, report on the filing of a civil suit against Altman by a family member and on his denial (Fortune, 8 January 2025)",
+   "href": null
+  },
+  "s86": {
+   "citation": "Maxwell Zeff, report on the filing of the suit and the family's joint statement of denial (TechCrunch, 7 January 2025)",
+   "href": null
+  },
+  "s87": {
+   "citation": "Bloomberg News, report of the March 2026 dismissal with leave to amend (21 March 2026; not opened, known from a search-result excerpt)",
+   "href": null
+  },
+  "s88": {
+   "citation": "Reuters wire report of the October 2026 dismissal with prejudice (as republished; not opened, known from a search-result excerpt)",
+   "href": null
+  },
+  "s91": {
+   "citation": "Ronan Farrow and Andrew Marantz, “Sam Altman May Control Our Future—Can He Be Trusted?” (The New Yorker, issue of 13 April 2026; not opened, known only through other outlets' summaries)"
+  },
+  "s113": {
+   "citation": "Keach Hagey, The Optimist: Sam Altman, OpenAI, and the Race to Invent the Future (2025; not opened, known through Wikipedia's citations and TechCrunch's summaries)",
+   "href": null
+  },
+  "s22": {
+   "citation": "Christiaan Hetzner, report on former director Helen Toner's podcast interview about the 2023 dismissal, which also reproduces Altman's May 2024 posts on exit agreements (Fortune, 29 May 2024)",
+   "href": null
+  },
+  "s34": {
+   "citation": "Sharon Goldman, report on twelve former OpenAI employees' request to file an amicus brief in Musk's suit, and on a declaration filed with it (Fortune, 11 April 2025)",
+   "href": null
+  },
+  "s62": {
+   "citation": "Eileen Guo (lead byline as captured), investigation of how Worldcoin recruited its first test users (MIT Technology Review, 6 April 2022; lead section read)",
+   "href": null
+  },
+  "s106": {
+   "citation": "Fortune, 22 December 2026: report on the four-state suit against AI companies, on outside evaluators' access, and on Altman's statement about an internal reorganisation",
+   "href": null
+  }
+ }
+}

@@ -1,0 +1,368 @@
+{
+ "include": [
+  "e1",
+  {
+   "id": "e2",
+   "claim": "His father was Howard Everest Hinton (1912–1977), an entomologist who took a Cambridge PhD in 1939, moved to the University of Bristol in 1949 and was elected FRS in 1961; his mother was a teacher.",
+   "note": "From Wikipedia's page on his father, used as a finding aid."
+  },
+  {
+   "id": "e3",
+   "note": "Reconstructed from Wikipedia pages on the family, which disagree by one generation about the degree of descent.",
+   "claim": "Through his father's line he descends from the logician George Boole and Mary Everest Boole, by the marriage in 1880 of their daughter Mary Ellen Boole to the mathematician Charles Howard Hinton."
+  },
+  {
+   "id": "e6",
+   "note": "Dates via Wikipedia, citing Who's Who and his CV. At his Nobel press briefing in October 2024 he said he had left physics as a student because he could not handle the mathematics."
+  },
+  {
+   "id": "e8",
+   "note": "Thesis dated 1977, degree awarded 1978; sources give either year."
+  },
+  {
+   "id": "e9",
+   "note": "Exact years rest on search excerpts of his own biographical sketch, not opened. The funding difficulty is from an unopened 2017 New York Times profile, relayed by Wikipedia."
+  },
+  "e10",
+  {
+   "id": "e11",
+   "note": "Years from search excerpts of his own biographical sketch, not opened."
+  },
+  {
+   "id": "e12",
+   "note": "By his own 1995 account, as relayed by Wikipedia, he devised the learning algorithm in early 1983. Jürgen Schmidhuber has objected that the paper did not cite earlier work by Amari and Ivakhnenko; that objection is known here only from search excerpts. The 1985 paper was not opened."
+  },
+  {
+   "id": "e13",
+   "note": "Wikipedia's page on Rumelhart says Rumelhart developed the method independently in spring 1982 and that Hinton at first preferred Boltzmann machines, accepting backpropagation about a year later. The paper itself was not opened."
+  },
+  {
+   "id": "e14",
+   "note": "All three sources are Wikipedia pages; the 1986 paper was not opened. Wikipedia's page on Rumelhart says the authors did not know of the earlier publications. Dates differ between thesis and journal publication (Linnainmaa 1970/1976; Werbos 1974/1982).",
+   "status": "reported"
+  },
+  {
+   "id": "e15",
+   "claim": "In an interview published in Martin Ford's ‘Architects of Intelligence’ (2018) he said that David Rumelhart came up with the basic idea of backpropagation and that it was Rumelhart's invention.",
+   "note": "As quoted by Wikipedia from the book, which was not opened."
+  },
+  {
+   "id": "e16",
+   "note": "Search excerpt of a secondary report only; the Reddit thread was not opened. Schmidhuber replied that the facts he had presented still stood."
+  },
+  {
+   "id": "e17",
+   "claim": "Jürgen Schmidhuber has argued publicly since 2015 that Hinton, Bengio and LeCun cite one another and fail to credit earlier pioneers; after the 2024 Nobel he and others said the prize overlooked Paul Werbos and Shun-Ichi Amari. LeCun told the New York Times that Schmidhuber claims credit he does not deserve.",
+   "note": "No body adjudicates questions of this kind, and no finding by any journal, learned society or the Nobel Committee was located. Schmidhuber is an interested party; so is LeCun. Schmidhuber's own posts after the 2024 prize were not opened and are known from search excerpts; they record that the objection was made, not that it is correct."
+  },
+  {
+   "id": "e18",
+   "note": "He has been affiliated with Toronto since, apart from 1998–2001."
+  },
+  {
+   "id": "e19",
+   "note": "The accounts differ. An unopened 2017 New York Times profile, relayed by Wikipedia, words it as disillusionment with Reagan-era politics and military funding of AI; a search excerpt of a CIFAR page has him saying he came partly because CIFAR offered a fellowship. No statement by him, on an opened page, that he ‘refused’ military funding was found."
+  },
+  "e20",
+  {
+   "id": "e23",
+   "note": "Months from search excerpts of his biographical sketch. In 2001 he was the first recipient of the Rumelhart Prize."
+  },
+  "e24",
+  {
+   "id": "e25",
+   "claim": "By his account he stopped sitting down in June 2005 because of a disc problem in his back; he stood throughout a 2017 interview, and in 2023 another reporter described him pacing for an hour because of chronic back pain.",
+   "note": "His own account to two MIT Technology Review reporters. The origin of the injury, at nineteen, rests on unopened profiles."
+  },
+  {
+   "id": "e27",
+   "claim": "In summer 2012 he was a visiting researcher in Jeff Dean's group at Google and, by Dean's account, was classified as an intern because of an administrative error.",
+   "status": "reported",
+   "sources": [
+    "s34"
+   ],
+   "note": "Dean's remark as reported by TechCrunch."
+  },
+  {
+   "id": "e28",
+   "note": "Wikipedia's pages on AlexNet and on Krizhevsky list Alex Krizhevsky as the principal developer."
+  },
+  {
+   "id": "e29",
+   "note": "Rests on a single journalist's book and its magazine excerpt, neither opened; details are from search excerpts, and retellings differ."
+  },
+  {
+   "id": "e30",
+   "note": "The acquisition and the non-disclosure are from a contemporaneous TechCrunch report, which also says Google had earlier given his group a research award of US$600,000. The US$44 million figure appears without attribution in later press and traces to the same journalist's account as the auction; neither Google nor Hinton is recorded here as confirming it. How the proceeds were divided among the three founders is not known."
+  },
+  {
+   "id": "e31",
+   "note": "By 2017 he was an emeritus professor spending most of his time at Google's Toronto office."
+  },
+  {
+   "id": "e32",
+   "claim": "At a machine-learning conference in Toronto in 2016 he said people should stop training radiologists, because it was obvious that within five years, or ten at most, AI would do the job better.",
+   "note": "Fortune reported in December 2026 that the number of US radiologists grew by about a tenth over the following decade, and that he later said he had been speaking only about image analysis. Fortune's figure is a head-count; nothing in this ledger assesses how AI now performs at reading images."
+  },
+  {
+   "id": "e33",
+   "note": "Wikipedia lists eleven founders of the Vector Institute. The weapons-ban call is via Wikipedia, citing a university page not opened."
+  },
+  {
+   "id": "e34",
+   "note": "The press label ‘godfather of AI’, which appears in the titles of many of the Fortune and MIT Technology Review pages cited here, is also applied to Bengio and LeCun. Nothing here records him choosing it."
+  },
+  {
+   "id": "e35",
+   "claim": "He posted GLOM (February 2021), a paper whose abstract says at the outset that it does not describe a working system, and the Forward-Forward algorithm (27 December 2022), an alternative to backpropagation using two forward passes. He received the Royal Society's Royal Medal and, with LeCun, Bengio and Hassabis, the 2022 Princess of Asturias Award.",
+   "note": "arXiv abstract pages opened; paper bodies not read. The Royal Medal year is inferred from a table on Wikipedia."
+  },
+  {
+   "id": "e36",
+   "claim": "In a CBS interview in March 2023 he said that until recently he had thought general-purpose AI was twenty to fifty years away and now thought it might be twenty years or less, and that it was not inconceivable that AI could wipe out humanity. He did not sign the March 2023 open letter calling for a six-month pause.",
+   "note": "As relayed by Fortune. A search excerpt of an NPR report, not opened, gives his reason for not signing as that the research would otherwise continue in China."
+  },
+  {
+   "id": "e37",
+   "note": "The New York Times article was not opened; it is relayed consistently by MIT Technology Review and Fortune. ‘A part of him’ regretting his life's work is the newspaper's characterisation. Fortune's headline that day said that he regrets his life's work. Fortune reproduces from the same interview his remark that he consoles himself with the normal excuse that if he had not done it, somebody else would have; in the relays the remark concerns his life's work, and its original context was not seen."
+  },
+  {
+   "id": "e38",
+   "claim": "The same day he posted that the Times had implied he left in order to criticise Google, and that in fact he left so that he could talk about the dangers of AI without considering how this affected Google, adding that Google had acted very responsibly.",
+   "note": "Post as transcribed by Wikipedia; not opened. Fortune independently reports him telling the BBC the next day that Google had been very responsible."
+  },
+  {
+   "id": "e39",
+   "claim": "In an interview at his London house, conducted four days before the announcement, he told MIT Technology Review that he was getting too old for technical work, wanted to do more philosophical work, and wanted to talk about AI safety without worrying about Google's business, which he could not do while paid by Google. He said GPT-4 had made him suddenly switch his view on whether machines would become more intelligent than people."
+  },
+  {
+   "id": "e40",
+   "claim": "He told the Guardian that Bernie Sanders, Elon Musk and the White House had sought his advice, described himself as a socialist, said Google was behaving as responsibly as could be expected within a capitalist system, and said he was not a policy person.",
+   "note": "Guardian original not opened; relayed by Fortune."
+  },
+  {
+   "id": "e41",
+   "note": "The statement was issued in May 2023; the exact day is not from an opened source."
+  },
+  {
+   "id": "e42",
+   "claim": "On CBS's 60 Minutes in October 2023 he said he could see no path that guarantees safety and that AI systems would be able to manipulate people; later that month he was second author, after Bengio, of the consensus paper ‘Managing extreme AI risks amid rapid progress’.",
+   "note": "60 Minutes remarks as relayed by Fortune. An unopened CNBC report says he suggested AI could outsmart humans in about five years."
+  },
+  {
+   "id": "e43",
+   "claim": "Yann LeCun publicly rejected his position: in May 2023 LeCun said he completely disagreed with the idea that machines will dominate humans simply because they are smarter, and he has called the extinction scenario preposterously ridiculous.",
+   "note": "MIT Technology Review's own report of the 2024 Nobel called Hinton a figurehead of doomerism."
+  },
+  {
+   "id": "e44",
+   "note": "BBC original not opened; Fortune relays the remark, Wikipedia the advice to government."
+  },
+  {
+   "id": "e45",
+   "claim": "In June 2024 he became an adviser to CuspAI, a Cambridge (UK) start-up using AI to design materials for carbon capture; in March 2025 he and LeCun were named to its scientific advisory board.",
+   "note": "His statement on joining, as Fortune gives it, said that some of the coming decade's challenges would be caused by AI and that others could be solved by it. A syndicated company press release, seen only in search results, says he joined a second company's scientific advisory board in April 2026; that is not carried as a record."
+  },
+  {
+   "id": "e46",
+   "claim": "In June 2024 he was reported to have put at roughly even the chance that AI would become more intelligent than people within twenty years, and in a Q&A that month to have distinguished an all-things-considered estimate of 10–20% for catastrophe from an independent impression above 50%.",
+   "note": "From Wikipedia's table of such estimates and a search excerpt; neither primary recording was heard."
+  },
+  {
+   "id": "e47",
+   "claim": "With Yoshua Bengio, Stuart Russell and Lawrence Lessig he published a letter supporting California's SB 1047, describing it as a minimum for effective regulation. Governor Newsom vetoed the bill on 29 September 2024.",
+   "note": "TIME's report could not be opened; the letter is known via Wikipedia."
+  },
+  {
+   "id": "e48",
+   "claim": "The Royal Swedish Academy of Sciences awarded the 2024 Nobel Prize in Physics to John Hopfield and Hinton for foundational discoveries and inventions that enable machine learning with artificial neural networks, citing the Boltzmann machine. He told Fortune he was surprised, because he is not a physicist.",
+   "note": "The Academy's press release was not opened; the citation is as given identically by three opened pages. The prize of 11 million Swedish kronor was shared between the two laureates. Fortune also has him saying that a Nobel prize in computer science would have been the more natural one."
+  },
+  {
+   "id": "e49",
+   "claim": "At his press briefing that day he thanked Terry Sejnowski and the late David Rumelhart as mentors, said he was particularly proud that one of his students had fired Sam Altman, and said Altman had turned out to be much less concerned with safety than with profits.",
+   "note": "The student is Ilya Sutskever, who voted to remove Altman in November 2023 and later said he regretted it. The remark about Altman is Hinton's characterisation, not a finding."
+  },
+  {
+   "id": "e50",
+   "note": "Both objections and the chair's defence are on opened Fortune pages. One physicist's further criticism and another physicist's defence of the award are from a search excerpt. Both objections are to the committee's choice.",
+   "claim": "The award was criticised on two grounds: some physicists objected that the work was not physics, and Schmidhuber and others objected that it overlooked earlier contributors. The Nobel physics committee chair, Ellen Moons, defended it by pointing to the use of neural networks across physics."
+  },
+  {
+   "id": "e51",
+   "note": "Canadian Press and NeurIPS pages not opened; search excerpts only. Amounts and proportions differ between reports."
+  },
+  {
+   "id": "e52",
+   "note": "Founding details from search excerpts; his attendance in November 2025 is confirmed by photo captions on opened pages."
+  },
+  {
+   "id": "e53",
+   "claim": "In Stockholm, where he gave his Nobel lecture on 8 December 2024, he was reported to have said that he felt no guilty regret about his work but wished he had thought about safety earlier.",
+   "note": "The remarks are from a Canadian Press search excerpt, not an opened page. A December 2025 interview, likewise unopened, has him saying he feels a little regret but not guilt."
+  },
+  {
+   "id": "e54",
+   "note": "Via Wikipedia's summary of an unopened Guardian report."
+  },
+  {
+   "id": "e55",
+   "claim": "He publicly supported the amicus brief filed by the non-profit Encode in Elon Musk's suit seeking to block OpenAI's conversion to a for-profit.",
+   "note": "He supported the brief; he was not a party to the suit, and no record of him testifying was found. The outcome of the injunction motion was not researched."
+  },
+  {
+   "id": "e56",
+   "claim": "He wrote on X that Elon Musk should be expelled from the Royal Society because of the damage he said Musk was doing to scientific institutions in the United States; Musk replied dismissively.",
+   "note": "From an opened Fortune report. Search excerpts say the Royal Society later took no disciplinary action."
+  },
+  {
+   "id": "e57",
+   "note": "An unopened TIME report has him saying he was glad of an effort that did not involve Musk."
+  },
+  {
+   "id": "e58",
+   "claim": "On CBS in April 2025 he put at roughly 10 to 20 per cent the chance that AI systems would take over, called the figure a wild guess, compared AI to a tiger cub, and said artificial general intelligence could arrive in ten years or less.",
+   "note": "As relayed by Fortune."
+  },
+  {
+   "id": "e59",
+   "note": "Search excerpts only; no opened page."
+  },
+  {
+   "id": "e60",
+   "claim": "At the Ai4 conference in Las Vegas in August 2025 he argued that developers should give AI systems maternal instincts, saying the only model of a more intelligent thing being controlled by a less intelligent one is a mother and her baby."
+  },
+  {
+   "id": "e61",
+   "claim": "In a Financial Times interview in September 2025 he said he had left Google because he was 75, could no longer program as well, and wanted to retire, and that he decided to talk about the risks since he was leaving anyway. He also said AI would produce large-scale unemployment and a large rise in profits under capitalism, and that a universal basic income would not deal with human dignity.",
+   "note": "FT original not opened; relayed by Fortune, which presents the Google remark as a denial of the usual account. In Fortune's reproduction the reasons end with a remark about television he had not had time to watch."
+  },
+  "e62",
+  {
+   "id": "e63",
+   "claim": "In a public discussion with Senator Bernie Sanders at Georgetown University in November 2025 he said large technology companies were betting on AI replacing many workers, and that forecasting AI ten years out was like driving in fog."
+  },
+  {
+   "id": "e64",
+   "note": "The chair is known only from a search excerpt of a university announcement, not opened. It is a university post; the excerpt gives its funding as half from Google and half from the university."
+  },
+  {
+   "id": "e65",
+   "claim": "On CNN on 28 December 2025 he said he was probably more worried than when he left Google, because AI had progressed faster than he expected, notably at reasoning and at deceiving people, and predicted that in 2026 it would be able to replace many more jobs."
+  },
+  {
+   "id": "e66",
+   "note": "Gift details from a search excerpt of a university announcement, not opened; the advisory role is from Wikipedia. The recipient of the gift is the university."
+  },
+  {
+   "id": "e67",
+   "claim": "At the Sana AI Summit in New York in May 2026 he said developers were creating a new kind of being that would become much more intelligent than humans, and that almost no effort was going into making such beings care about people; Gary Marcus replied that language-model researchers are not creating beings. The same month Harvard awarded him an honorary doctorate.",
+   "note": "Fortune repeats 10–20% within thirty years as his current estimate; it discloses that generative AI was used as a research tool for the story. The Harvard degree is via Wikipedia."
+  },
+  {
+   "id": "e68",
+   "note": "The date is from a photo caption on an opened Fortune page, which supplies nothing else. The remark to reporters is from search excerpts of two reports, neither opened. A briefing, not a hearing: there is no transcript or sworn testimony, and what he said inside the room is not on the record.",
+   "status": "reported",
+   "claim": "On 16 September 2026 he addressed a closed-door AI briefing for members of Congress at the US Capitol, convened by Senator Sanders. He was reported to have told reporters afterwards that Congress might have about a year in which to impose safety measures."
+  },
+  {
+   "id": "e69",
+   "claim": "In an Atlantic interview in September 2026 he said voluntary slow-downs by AI labs were better than nothing but not enough, called for independent government evaluators to test models, and said regulation should work like a steering wheel, not brakes. On BBC Newsnight that month he reportedly called a 10 per cent chance of extinction not unreasonable.",
+   "note": "Atlantic remarks relayed by Fortune. The Newsnight remark is from search excerpts only."
+  }
+ ],
+ "custom": [
+  {
+   "id": "e101",
+   "date": "1983",
+   "claim": "The writer Robert Wright interviewed him in 1983 for The Wilson Quarterly, when he was little known, and wrote in 2026 that he had not then grasped the power of the approach, asking whether Hinton had.",
+   "status": "reported",
+   "sources": [
+    "s29"
+   ],
+   "note": "Wright's first-hand account, published as a book excerpt."
+  },
+  {
+   "id": "e102",
+   "date": "2023",
+   "claim": "By an account reported by Wired and relayed by Fortune, part of what changed his mind in early 2023 was asking a chatbot to explain why a joke he had made up was funny.",
+   "status": "self-reported",
+   "sources": [
+    "s18"
+   ],
+   "note": "Wired original not opened."
+  },
+  {
+   "id": "e103",
+   "date": "1987/2013",
+   "claim": "Doctoral students and postdoctoral researchers in his group included Ilya Sutskever, Alex Krizhevsky, Ruslan Salakhutdinov, Alex Graves, Radford Neal, Yee Whye Teh, Richard Zemel, Brendan Frey, Peter Dayan, Max Welling and Zoubin Ghahramani.",
+   "status": "reported",
+   "sources": [
+    "s1",
+    "s48",
+    "s50",
+    "s51",
+    "s52"
+   ],
+   "note": "As listed by Wikipedia from his own postdoc list and thesis records."
+  },
+  {
+   "id": "e104",
+   "date": "2018/2020",
+   "claim": "In 2018 he said that talk of artificial general intelligence was misleading and that AI would not replace people; in October 2020 he told a conference audience that deep learning would be able to do everything, and that most of his contrarian views from the 1980s had become mainstream.",
+   "status": "self-reported",
+   "sources": [
+    "s1",
+    "s7"
+   ],
+   "note": "The 2018 remark is via Wikipedia; the 2020 remarks are from an opened MIT Technology Review Q&A."
+  },
+  {
+   "id": "e105",
+   "date": "2026-05",
+   "claim": "Asked in 2026 how he compared with Oppenheimer, he replied that Oppenheimer never won the Nobel Prize in Physics.",
+   "status": "reported",
+   "sources": [
+    "s28"
+   ],
+   "note": "As reported by Fortune from the Sana AI Summit, in a story for which Fortune says generative AI was used as a research tool."
+  },
+  {
+   "id": "e106",
+   "date": "2026-12-02",
+   "claim": "Senator Bernie Sanders quoted Hinton and Bengio on the Senate floor in a speech declaring AI a national emergency.",
+   "status": "established",
+   "sources": [
+    "s35"
+   ]
+  },
+  {
+   "id": "e107",
+   "date": "2023-04",
+   "claim": "In the same interview at his London house he told the MIT Technology Review reporter that he had watched the film ‘Don't Look Up’ a few weeks earlier and thought AI was like that. The reporter records that, seeing him out, Hinton told him to enjoy himself because he might not have long left.",
+   "status": "self-reported",
+   "sources": [
+    "s10"
+   ],
+   "note": "From the magazine's own interview, opened."
+  }
+ ],
+ "sourceOverrides": {
+  "s21": {
+   "citation": "Ryan Hogg, report on Hinton's public call for Elon Musk's expulsion from the Royal Society and Musk's reply (Fortune, 3 March 2025)",
+   "href": null
+  },
+  "s79": {
+   "citation": "Jürgen Schmidhuber, posts to the Connectionists mailing list and a technical report objecting to the 2024 Nobel Prize in Physics (CMU Connectionists list / IDSIA, 2024). Not opened; advocacy by an interested party",
+   "href": null
+  },
+  "s84": {
+   "citation": "NBC News and The Next Web, reports on a closed congressional briefing on AI, September 2026. Not opened; search excerpts only",
+   "href": null
+  },
+  "s89": {
+   "citation": "The Canadian Press and TMTPost, reports of his remarks in Stockholm in December 2024 and of a December 2025 interview. Not opened; search excerpts only",
+   "href": null
+  }
+ }
+}

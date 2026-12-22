@@ -1,0 +1,177 @@
+{
+ "include": [
+  "e1",
+  "e2",
+  "e3",
+  {
+   "id": "e4",
+   "note": "His own account, as relayed by biographers and an interview introduction; no first-person transcript was located."
+  },
+  "e5",
+  "e6",
+  "e8",
+  {
+   "id": "e9",
+   "note": "Accounts differ on whether Ellison was a founder from the first day or joined Miner's company within months; the company's own history and most reporting call him a co-founder."
+  },
+  "e10",
+  "e11",
+  "e12",
+  {
+   "id": "e13",
+   "note": "Settled by the company without admitting or denying the findings. No finding against Ellison personally was located."
+  },
+  "e14",
+  "e15",
+  "e16",
+  {
+   "id": "e17",
+   "note": "No primary record of Ellison saying this — date, venue or wording — was found."
+  },
+  "e18",
+  "e20",
+  {
+   "id": "e21",
+   "note": "Wording varies between reports; paraphrased here."
+  },
+  "e22",
+  {
+   "id": "e23",
+   "note": "Benioff's account."
+  },
+  {
+   "id": "e24",
+   "note": "No charges or civil judgment arose. The hiring was by Oracle's Washington office."
+  },
+  "e25",
+  "e26",
+  "e27",
+  {
+   "id": "e28",
+   "note": "Settled without admission of wrongdoing; approved by San Mateo County Superior Court in late 2005. The allegation was never adjudicated. The fee figure varies between sources."
+  },
+  "e29",
+  "e30",
+  "e31",
+  "e32",
+  "e34",
+  "e35",
+  "e36",
+  {
+   "id": "e37",
+   "note": "Harvard-side sources at the time questioned the stated reason."
+  },
+  "e38",
+  "e39",
+  {
+   "id": "e40",
+   "note": "The pledge is not legally binding."
+  },
+  "e41",
+  {
+   "id": "e42",
+   "claim": "Ellison bought Castle & Cooke's holdings on the Hawaiian island of Lāna'i — about 98% of the island, including its two resorts — from David Murdock; the price was not announced and has been reported at figures from about $300 million upward.",
+   "note": "Sale required and received Hawaii Public Utilities Commission approval for the transfer of regulated utilities (background knowledge)."
+  },
+  {
+   "id": "e43",
+   "note": "Rests partly on summaries of the 2014 New York Times Magazine article, which was not opened."
+  },
+  "e44",
+  {
+   "id": "e45",
+   "note": "A team matter; no finding concerned Ellison."
+  },
+  "e46",
+  "e47",
+  "e48",
+  "e49",
+  {
+   "id": "e50",
+   "status": "established",
+   "note": "In re Oracle Corp. Derivative Litigation, C.A. No. 2017-0337-SG (Del. Ch. May 12, 2023, Glasscock V.C.); affirmed by the Delaware Supreme Court, January 21, 2025. The court found Ellison conflicted by holding shares on both sides but the process untainted. Holdings as summarised in law-firm notes; the opinions were not opened."
+  },
+  "e51",
+  "e52",
+  "e53",
+  "e54",
+  {
+   "id": "e56",
+   "claim": "A fundraiser for President Trump's re-election was held on 19 February 2020 at Ellison's estate in Rancho Mirage, California; Ellison is reported not to have attended. About 300 Oracle employees staged a work stoppage in protest the next day, and an online petition open to the public gathered more than 8,000 signatures.",
+   "note": "Per Fortune, read in the confirming pass; his absence rests on a reference work."
+  },
+  {
+   "id": "e57",
+   "note": "What Ellison said or did on the call is not documented. No proceeding concerning him arose from it."
+  },
+  {
+   "id": "e58",
+   "note": "A reference work says he moved his primary residence to Florida in 2023; not confirmed in reporting opened for this portrait."
+  },
+  "e59",
+  {
+   "id": "e60",
+   "note": "Ellison did not respond and his company declined to comment. The same article quotes residents who accept his right to do as he wishes with his property."
+  },
+  "e61",
+  "e62",
+  {
+   "id": "e63",
+   "note": "Wording differs slightly between outlets."
+  },
+  "e64",
+  "e65",
+  "e66",
+  "e67",
+  {
+   "id": "e69",
+   "note": "As quoted by Fortune, read in the confirming pass.",
+   "date": "2025-07",
+   "claim": "In a post on X in mid-July 2025, Ellison wrote that he was 'amending' his 2010 giving pledge and would concentrate his resources on the Ellison Institute of Technology.",
+   "status": "established"
+  },
+  "e70",
+  {
+   "id": "e72",
+   "claim": "Warner Bros. Discovery agreed to merge with Paramount Skydance at $31 per share in cash, about $110–111 billion including debt, after Netflix declined to raise its offer; Paramount agreed to cover the termination fee owed to Netflix.",
+   "note": "Signing date and the size of the fee vary between sources."
+  },
+  {
+   "id": "e73",
+   "note": "From press reports; no filing or court order was seen."
+  },
+  {
+   "id": "e74",
+   "claim": "Oracle's 2026 proxy statement disclosed that Ellison had pledged 413 million Oracle shares as collateral for personal loans, more than in earlier years.",
+   "note": "The 413 million figure is confirmed from Fortune's report of the proxy. Earlier-year figures and the share of his holding (reported as roughly a third) vary between reports and were not confirmed; the proxy itself was not opened."
+  },
+  {
+   "id": "e75",
+   "note": "Per Fortune reporting read in the confirming pass; not checked against Oracle's filings.",
+   "claim": "Oracle financed its AI data-centre build-out with tens of billions of dollars of new debt and equity during 2026, with debt reported at roughly $100 billion early in the year; by November 2026 its shares traded at about $102 against a peak of about $345, and Ellison had dropped out of the top ten on wealth rankings."
+  },
+  "e55",
+  "e68"
+ ],
+ "custom": [
+  {
+   "id": "e101",
+   "date": "2003",
+   "claim": "Matthew Symonds's biography Softwar was published with Ellison's own rebuttals and glosses printed as running footnotes.",
+   "status": "established",
+   "sources": [
+    "s1"
+   ]
+  },
+  {
+   "id": "e102",
+   "date": "1999–2025",
+   "claim": "Safra Catz joined Oracle in 1999, became co-chief executive in 2014 and sole chief executive in 2019, and remained on the board as executive vice chair after 2025; Jeffrey Henley, hired as CFO in 1991, stayed for decades.",
+   "status": "established",
+   "sources": [
+    "s77",
+    "s76"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "include": [
+  "e1",
+  "e2",
+  "e4",
+  "e5",
+  "e7",
+  "e8",
+  "e9",
+  "e10",
+  {
+   "id": "e11",
+   "note": "Wozniak's account; Jobs told Isaacson he did not remember it that way. Figures vary by source.",
+   "claim": "Jobs took an Atari assignment to build the prototype circuit for the game Breakout in as few chips as possible, and had Wozniak do the engineering in four days; Wozniak has said Jobs told him the fee was $700 and paid him $350, and that he learned years later Atari had paid Jobs a chip-reduction bonus of about $5,000."
+  },
+  "e12",
+  "e13",
+  "e14",
+  "e15",
+  {
+   "id": "e16",
+   "note": "Court order for child support and welfare reimbursement, December 1980. The test figure is given as 94.1 to 94.41 percent by different sources."
+  },
+  {
+   "id": "e18",
+   "note": "Rests on Kottke's and Rod Holt's recollections. Kottke was an hourly technician, a class Apple's plan excluded. By Chrisann Brennan's account, Kottke later said Jobs had offered him a marketing job, which he did not pursue."
+  },
+  {
+   "id": "e19",
+   "note": "There were two visits. Lisa and Macintosh graphical work predated them."
+  },
+  {
+   "id": "e20",
+   "note": "Time's editors dispute that he had been slated as Man of the Year."
+  },
+  "e21",
+  "e22",
+  {
+   "id": "e23",
+   "note": "Hertzfeld's account (folklore.org), read in the confirming pass."
+  },
+  {
+   "id": "e24",
+   "note": "Hertzfeld's first-hand account (\"PC Board Esthetics\", folklore.org), read in the confirming pass. The objection came from one engineer, George Crow; Burrell Smith warned of the electrical risk.",
+   "claim": "Hertzfeld records that in mid-1981 Jobs criticised the layout of the Macintosh logic board, which already worked, on purely aesthetic grounds. When an engineer objected that no one would see it, Jobs proposed a prettier layout on the condition that they would change it back if it did not work as well. A few boards were made at a cost of about $5,000, did not work properly, and the team reverted."
+  },
+  {
+   "id": "e25",
+   "note": "Hertzfeld's account (\"Signing Party\", folklore.org), read in the confirming pass. A few signatures were added afterwards, and names were lost as the case was revised.",
+   "claim": "At Jobs's suggestion, about thirty-five members of the Macintosh team signed a sheet at a party on 10 February 1982, Jobs signing last; the signatures were engraved on the tool that moulded the case, so that they appeared inside every original Macintosh."
+  },
+  {
+   "id": "e26",
+   "note": "Hertzfeld's account (folklore.org), read in the confirming pass."
+  },
+  "e27",
+  {
+   "id": "e28",
+   "note": "Jobs said in 2005 that he was fired. Formally he lost his operating role in May and resigned in September."
+  },
+  "e30",
+  "e31",
+  "e32",
+  {
+   "id": "e33",
+   "note": "Sources give $5M or $10M depending on whether his capital injection is counted."
+  },
+  {
+   "id": "e34",
+   "note": "The $50 million figure is the commonly cited one and was not independently confirmed."
+  },
+  {
+   "id": "e35",
+   "note": "The 80 percent stake and the sum raised were not confirmed in the confirming pass. By one account Jobs had by then made himself Pixar's chief executive."
+  },
+  "e36",
+  {
+   "id": "e37",
+   "note": "Dates conflict: Isaacson places the contact after November 1986; Simpson's eulogy implies about 1982–83."
+  },
+  {
+   "id": "e38",
+   "note": "A single chain of telling: Jandali to Simpson to Jobs to Isaacson."
+  },
+  "e39",
+  "e40",
+  "e41",
+  {
+   "id": "e42",
+   "note": "Ellison and Isaacson differ on when and where the conversation took place."
+  },
+  "e43",
+  "e44",
+  "e45",
+  "e46",
+  {
+   "id": "e47",
+   "note": "The SEC charged Apple's former general counsel and former CFO, not Jobs. The former CFO, Fred Anderson, publicly disputed the finding that Jobs was unaware of the accounting implications. The SEC put the paper gain on Jobs's own backdated grant at about $20 million; he never exercised those options. The exoneration is the company's own committee's. Per Fortune's 2008 reporting, read in the confirming pass.",
+   "claim": "Two 2001 option grants at Apple were backdated, including 7.5 million options to Jobs dated 19 October 2001 but finalized in December; Apple's special committee reported in 2006 that Jobs was aware of or recommended some favourable grant dates but was unaware of the accounting implications, and Apple restated earnings."
+  },
+  {
+   "id": "e48",
+   "note": "Isaacson reports he later regretted the delay. Physicians quoted in coverage said it cannot be known whether it changed the outcome."
+  },
+  "e49",
+  {
+   "id": "e50",
+   "note": "DOJ civil settlement 2010; class settlement of $415 million approved 2015; the claims were never tried. Read in the confirming pass through Fortune and TechCrunch reporting of the filings, not the court documents themselves, which could not be opened.",
+   "claim": "Apple, under Jobs, had agreements with Google, Adobe and Pixar not to cold-call each other's employees. Unsealed evidence of Jobs's own part included an August 2007 exchange in which he urged Palm's chief executive Ed Colligan to stop the two companies recruiting from each other, was told the proposal was likely illegal, and pointed to Apple's patents; a 2005 Adobe personnel email recording an agreement between Adobe's chief executive and Jobs; and a 2007 complaint from Jobs to Eric Schmidt after which a Google recruiter was dismissed."
+  },
+  {
+   "id": "e52",
+   "note": "Fortune's account relies on one unnamed participant in the meeting."
+  },
+  "e53",
+  {
+   "id": "e54",
+   "note": "Cook's recollection, first published in 2015."
+  },
+  {
+   "id": "e55",
+   "note": "Liability found 2013, affirmed 2–1 in 2015. The finding is against Apple; Jobs was not a defendant and had died before trial."
+  },
+  {
+   "id": "e56",
+   "note": "Foxconn is a supplier. The conference transcript was not opened; wording differs across reports.",
+   "claim": "Asked at the D8 conference about worker suicides at Foxconn's Shenzhen plants, Jobs said the supplier was not a sweatshop and described the deaths as a rate still low for a workforce of that size; in an email to a customer reported the same day he wrote that Apple was attending closely to the matter."
+  },
+  {
+   "id": "e57",
+   "note": "In 2013 the Times reported that the family had given anonymously for about two decades; the amounts are not public. Neither Times piece was opened. A reference work credits him with a large gift to a Stanford hospital, which this atlas could not confirm or reconcile."
+  },
+  "e58",
+  {
+   "id": "e59",
+   "note": "The last words are Simpson's report; she was present."
+  },
+  {
+   "id": "e60",
+   "note": "Isaacson has said Ive's complaint about credit went on to add that the ideas would not have mattered without Jobs."
+  },
+  {
+   "id": "e61",
+   "note": "Brennan-Jobs has said the book is not a denunciation and that she forgave him."
+  },
+  "e63"
+ ],
+ "custom": [
+  {
+   "id": "e101",
+   "date": "1955–2011",
+   "claim": "Jobs told Walter Isaacson that he never felt abandoned and had been chosen; friends and colleagues including Del Yocam, Chrisann Brennan and Andy Hertzfeld told Isaacson they believed the adoption had marked him deeply.",
+   "status": "disputed",
+   "sources": [
+    "s1",
+    "s37"
+   ],
+   "note": "A conflict of accounts between the subject and people close to him. It cannot be resolved from the record."
+  },
+  {
+   "id": "e102",
+   "date": "2011–2015",
+   "claim": "Accounts of his character conflict: Isaacson's biography emphasises harshness persisting to the end, while Ed Catmull and Brent Schlender and Rick Tetzeli describe a man who substantially changed after NeXT and Pixar. Tim Cook publicly called Isaacson's book a disservice, Jony Ive is reported to have disparaged it, and Apple endorsed the later biography and gave its authors interviews with both.",
+   "status": "disputed",
+   "sources": [
+    "s1",
+    "s12",
+    "s13"
+   ]
+  },
+  {
+   "id": "e103",
+   "date": "2012-10",
+   "claim": "The yacht Venus, which Jobs commissioned and helped design, was launched about a year after his death.",
+   "status": "established",
+   "sources": [
+    "s47"
+   ]
+  },
+  {
+   "id": "e104",
+   "date": "1997–2011",
+   "claim": "A core group of senior colleagues at Apple and Pixar — among them Tim Cook, Jony Ive, Phil Schiller, Eddy Cue, Ed Catmull and John Lasseter — worked with Jobs for a decade or more.",
+   "status": "established",
+   "sources": [
+    "s1",
+    "s12",
+    "s13"
+   ]
+  }
+ ]
+}
