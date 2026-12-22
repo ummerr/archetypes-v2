@@ -31,7 +31,7 @@ export const DARIO_AMODEI_EVIDENCE: EvidenceRecord[] = [
       "s21",
       "s22"
     ],
-    "note": "His own account. Sources conflict on the illness and on the year."
+    "note": "His own account of the motive. Fortune and Wikipedia give the illness as hepatitis C and the year as 2006. He has put the rise in the cure rate at three or four years after the death; Fortune's summary is that drugs curing more than 95% of patients arrived within a decade."
   },
   {
     "id": "e4",
@@ -75,10 +75,11 @@ export const DARIO_AMODEI_EVIDENCE: EvidenceRecord[] = [
   {
     "id": "e8",
     "date": "2016-06-21",
-    "claim": "While at Google Brain he was lead co-author, with Chris Olah, Jacob Steinhardt, Paul Christiano, John Schulman and Dan Mané, of 'Concrete Problems in AI Safety'.",
+    "claim": "While at Google Brain he was joint first author with Chris Olah (the paper marks the two as contributing equally), with Jacob Steinhardt, Paul Christiano, John Schulman and Dan Mané, of 'Concrete Problems in AI Safety'.",
     "status": "established",
     "sources": [
-      "s24"
+      "s24",
+      "s110"
     ]
   },
   {
@@ -114,12 +115,12 @@ export const DARIO_AMODEI_EVIDENCE: EvidenceRecord[] = [
   {
     "id": "e12",
     "date": "2020",
-    "claim": "Keach Hagey's book The Optimist (2025) reports that tension at OpenAI included Amodei lobbying to keep Greg Brockman off the GPT-3 team, and that Amodei told friends he 'felt psychologically abused' by Altman while Altman told colleagues the tension made him hate his job.",
+    "claim": "Books published in 2025 report tension at OpenAI in personal terms: Keach Hagey's The Optimist is relayed as saying Amodei lobbied to keep Greg Brockman off the GPT-3 team, and Karen Hao's Empire of AI is reported by Fortune to attribute to both Amodei siblings a description of Altman's conduct as psychologically abusive.",
     "status": "reported",
     "sources": [
       "s27"
     ],
-    "note": "From Keach Hagey's The Optimist as relayed by Business Insider; the book was not consulted. Compare his own account at 13."
+    "note": "Neither book was opened. Which book carries which claim is uncertain: the Fortune article opened in the confirming pass attributes the abuse language to Hao, an earlier relay to Hagey. Compare his own account at e13."
   },
   {
     "id": "e13",
@@ -175,22 +176,22 @@ export const DARIO_AMODEI_EVIDENCE: EvidenceRecord[] = [
     "id": "e18",
     "date": "2022",
     "claim": "In mid-2022 Anthropic had an early version of Claude and Amodei decided not to release it publicly; OpenAI released ChatGPT in November 2022.",
-    "status": "self-reported",
+    "status": "reported",
     "sources": [
       "s25"
     ],
-    "note": "His and the company's account, as reported by TIME."
+    "note": "His and the company's account as reported by TIME (not opened). Fortune (28 Nov 2026) reports the same on the word of former employees."
   },
   {
     "id": "e19",
     "date": "2023-09-19",
-    "claim": "Anthropic published its first Responsible Scaling Policy (AI Safety Levels with capability thresholds and required safeguards) and, the same day, described its Long-Term Benefit Trust: an independent body of five financially disinterested trustees holding Class T stock with the right to elect a growing share, eventually a majority, of the board.",
+    "claim": "Anthropic published its first Responsible Scaling Policy (AI Safety Levels with capability thresholds and required safeguards) and, the same day, described its Long-Term Benefit Trust: an independent body of five financially disinterested trustees holding Class T stock with the right to elect a growing share, a majority within four years, eventually a majority, of the board.",
     "status": "established",
     "sources": [
       "s5",
       "s4"
     ],
-    "note": "Anthropic's own post calls the Trust an experiment and discloses provisions allowing it to be changed without trustee consent by stockholder supermajorities."
+    "note": "Anthropic's own post calls the Trust an experiment and discloses provisions allowing it to be changed without trustee consent by stockholder supermajorities. By the November 2026 IPO the Trust was reported to appoint four of seven directors, with one of its five seats vacant."
   },
   {
     "id": "e20",
@@ -224,7 +225,7 @@ export const DARIO_AMODEI_EVIDENCE: EvidenceRecord[] = [
   {
     "id": "e23",
     "date": "2024-08-21",
-    "claim": "In a letter to Governor Newsom on California's SB 1047, Amodei wrote that after amendments the bill's 'benefits likely outweigh its costs', while noting remaining concerns; the company did not formally endorse it.",
+    "claim": "In a letter to Governor Newsom on California's SB 1047, Amodei wrote that after amendments the bill's 'benefits likely outweigh its costs', adding that the company was not certain of this, while noting remaining concerns; the company did not formally endorse it.",
     "status": "established",
     "sources": [
       "s37"
@@ -314,7 +315,7 @@ export const DARIO_AMODEI_EVIDENCE: EvidenceRecord[] = [
     "sources": [
       "s30"
     ],
-    "note": "A forecast, not a finding."
+    "note": "A forecast, not a finding. Read in Fortune's same-day relay; the Axios original was not opened. In May 2026 Fortune reported that he had softened the forecast ahead of the IPO."
   },
   {
     "id": "e33",
@@ -437,7 +438,7 @@ export const DARIO_AMODEI_EVIDENCE: EvidenceRecord[] = [
   {
     "id": "e46",
     "date": "2026-01-26",
-    "claim": "Amodei published 'The Adolescence of Technology', a roughly 19,000–20,000-word essay on risks from powerful AI (misuse including bioweapons, autocracy, labour displacement, concentration of wealth) and policy responses; coverage of it reported the co-founders' pledge to give away 80% of their wealth.",
+    "claim": "Amodei published 'The Adolescence of Technology', a roughly 19,000–20,000-word essay on risks from powerful AI (misuse including bioweapons, autocracy, labour displacement, concentration of wealth) and policy responses; the essay itself states that all the co-founders have pledged to donate 80% of their wealth.",
     "status": "established",
     "sources": [
       "s33",
@@ -466,7 +467,7 @@ export const DARIO_AMODEI_EVIDENCE: EvidenceRecord[] = [
   {
     "id": "e51",
     "date": "2026-02-24",
-    "claim": "Anthropic released Responsible Scaling Policy v3.0, restructuring its commitments into unilateral measures and industry-wide recommendations and adding public 'Frontier Safety Roadmap' goals and periodic Risk Reports; independent analysts and press reported that the prior commitment to pause development if safeguards lagged was dropped.",
+    "claim": "Anthropic released Responsible Scaling Policy v3.0, restructuring its commitments into unilateral measures and industry-wide recommendations and adding public 'Frontier Safety Roadmap' goals and periodic Risk Reports; independent analysts and press reported that the prior commitment not to train a more capable model unless adequate safeguards could be assured in advance was dropped.",
     "status": "established",
     "sources": [
       "s4",
@@ -488,7 +489,7 @@ export const DARIO_AMODEI_EVIDENCE: EvidenceRecord[] = [
   {
     "id": "e53",
     "date": "2026-02-27",
-    "claim": "President Trump directed federal agencies to stop using Anthropic's technology (with a six-month phase-out for the Pentagon), and Secretary Hegseth declared Anthropic a supply-chain risk; OpenAI announced a Pentagon agreement the same day.",
+    "claim": "President Trump directed federal agencies to stop using Anthropic's technology (with a six-month phase-out for the Pentagon), and Secretary Hegseth declared Anthropic a supply-chain risk; OpenAI announced a Pentagon agreement within hours.",
     "status": "established",
     "sources": [
       "s52",
@@ -505,7 +506,7 @@ export const DARIO_AMODEI_EVIDENCE: EvidenceRecord[] = [
       "s53",
       "s2"
     ],
-    "note": "Memo contents as reported; the apology is published on Anthropic's site."
+    "note": "Memo contents as reported by Fortune from The Information's leak, which also has it disparaging OpenAI's staff and its chief executive's truthfulness; the element about donations rests on Axios, not opened. The apology is on Anthropic's site: it covers tone, and also says the memo did not reflect his considered views and was out of date."
   },
   {
     "id": "e55",
@@ -551,7 +552,7 @@ export const DARIO_AMODEI_EVIDENCE: EvidenceRecord[] = [
   {
     "id": "e61",
     "date": "2026-09-12",
-    "claim": "Amodei published 'We Must Pace the Frontier', calling on companies and governments to slow frontier AI development via embedded third-party evaluators and domestic and international coordination, and saying Anthropic would adopt the first step unilaterally; Sam Altman publicly agreed within hours.",
+    "claim": "Amodei published 'We Must Pace the Frontier', calling on companies and governments to slow frontier AI development via embedded third-party evaluators and domestic and international coordination, and saying Anthropic would adopt the first step unilaterally; Sam Altman publicly agreed shortly afterwards.",
     "status": "established",
     "sources": [
       "s57"
@@ -561,13 +562,13 @@ export const DARIO_AMODEI_EVIDENCE: EvidenceRecord[] = [
   {
     "id": "e62",
     "date": "2026-09-24",
-    "claim": "Axios reported that a memo circulating among Trump allies cast Amodei as the face of AI 'doomerism' and tied Anthropic's leadership to effective altruism.",
+    "claim": "Axios and the Wall Street Journal reported, as relayed by Fortune, that a memo attacking Amodei — alleging a record of attacking the President and deep Democratic ties — was circulated before the two dined at the White House on 27 September 2026; a separate earlier memo targeted AI-safety advocates and effective altruism generally.",
     "status": "reported",
     "sources": [
       "s59",
       "s48"
     ],
-    "note": "Authorship of the memo is unclear."
+    "note": "Authorship unclear; originals not opened."
   },
   {
     "id": "e63",
@@ -578,21 +579,22 @@ export const DARIO_AMODEI_EVIDENCE: EvidenceRecord[] = [
       "s10",
       "s65"
     ],
-    "note": "Fortune reports the IPO filing describes the pledges as voluntary and not legally binding, with no timeline."
+    "note": "Fortune reports the IPO filing describes the pledges as voluntary and revocable, not legally binding, with timing and recipients uncertain. The Fund's 5% is subject to stockholder approval."
   },
   {
     "id": "e64",
     "date": "2026-11-18",
-    "claim": "On the eve of the IPO, a coalition including the Center for AI Safety published a statement titled 'Anthropic is Not a Safe AI Company', alleging that the company races to build recursively self-improving AI while warning of it, weakened its RSP, and lobbied to weaken SB 1047, New York's RAISE Act and other bills.",
+    "claim": "On the eve of the IPO a coalition including the Center for AI Safety published a statement declaring that Anthropic is not a safe AI company; Fortune reports it launched with 89 signatories under the name 'MisAnthropic Statement'.",
     "status": "alleged",
     "sources": [
       "s58"
-    ]
+    ],
+    "note": "The statement itself was not opened. Its specific allegations — reported elsewhere as racing to build self-improving AI, weakening the scaling policy, and lobbying to weaken state bills — are unverified here."
   },
   {
     "id": "e65",
     "date": "2026-11-19",
-    "claim": "Anthropic began trading on Nasdaq under the ticker ANT after pricing its IPO at $83 per share, the largest IPO on record (about $93.5B gross including the underwriters' option, plus about $26B in a concurrent private placement to chip and cloud companies including Nvidia, Google and Microsoft).",
+    "claim": "Anthropic began trading on Nasdaq under the ticker ANT after pricing its IPO at $83 per share, the largest IPO on record by proceeds (about $93.5B gross including the underwriters' option, plus about $26B in a concurrent private placement to chip and cloud companies including Nvidia, Google and Microsoft).",
     "status": "established",
     "sources": [
       "s9",
@@ -606,17 +608,18 @@ export const DARIO_AMODEI_EVIDENCE: EvidenceRecord[] = [
     "status": "established",
     "sources": [
       "s6"
-    ]
+    ],
+    "note": "Smaller-scale research was not paused; the essay describes most such steps as experiments rather than permanent commitments. See e111 on an earlier disclosure."
   },
   {
     "id": "e56",
     "date": "2026-02",
-    "claim": "Mrinank Sharma, a senior safeguards/safety researcher at Anthropic, resigned with a public letter warning that 'the world is in peril'.",
+    "claim": "Mrinank Sharma, a safeguards researcher at Anthropic, resigned in February 2026 with a public letter of warning.",
     "status": "reported",
     "sources": [
       "s70"
     ],
-    "note": "His title is given inconsistently across outlets, and the letter reportedly cited no specific policy dispute. Aggregator-quality sourcing."
+    "note": "The letter, as quoted by Fortune, said he had repeatedly seen how hard it is to let values govern actions inside the organisation. In December 2026 he gave a sworn declaration in a suit by four state attorneys general (see e105). Anthropic disputes the suit's claims."
   },
   {
     "id": "e67",
@@ -626,12 +629,12 @@ export const DARIO_AMODEI_EVIDENCE: EvidenceRecord[] = [
     "sources": [
       "s56"
     ],
-    "note": "The designation denotes influence, not endorsement. The profile was not opened; its contents are as described in other coverage."
+    "note": "The designation denotes influence, not endorsement. The profile was not opened; its contents are as described in other coverage. TIME's site could not be opened in the confirming pass of 22 December 2026 either; the profile remains unread."
   },
   {
     "id": "e101",
     "date": "2026",
-    "claim": "The constitution Anthropic published for its Claude models says the company believes AI may be one of the most dangerous technologies in human history and is developing it anyway, and calls this a calculated bet rather than a contradiction.",
+    "claim": "The constitution Anthropic published for its Claude models says the company believes AI might be one of the most world-altering and potentially dangerous technologies in human history, is developing it anyway, and calls this a calculated bet.",
     "status": "established",
     "sources": [
       "s20"
@@ -650,7 +653,7 @@ export const DARIO_AMODEI_EVIDENCE: EvidenceRecord[] = [
   {
     "id": "e103",
     "date": "2025–2026",
-    "claim": "Amodei's regular company-wide talks are known inside Anthropic as 'DVQ', for 'Dario Vision Quest', a name he has said was not his; he also writes long internal essays, two of which leaked.",
+    "claim": "Amodei's regular company-wide talks are known inside Anthropic as 'DVQ', for 'Dario Vision Quest', a name he has said he resisted at first and then accepted; he also writes at length to staff on Slack, and two such messages leaked.",
     "status": "reported",
     "sources": [
       "s46",
@@ -669,6 +672,77 @@ export const DARIO_AMODEI_EVIDENCE: EvidenceRecord[] = [
       "s8"
     ],
     "note": "Run-rate is an annualised extrapolation, not recognised revenue. Company figures."
+  },
+  {
+    "id": "e105",
+    "date": "2026-12",
+    "claim": "Four state attorneys general sued major AI companies in December 2026, filing sworn declarations from former staff. A former Anthropic safeguards researcher alleges the company relaxed part of its model-theft security standard about eight days before a model release in early 2026 and gave him no reasons; the filing is reported to cite an internal note by Amodei describing the company's security in disparaging terms. Another former employee alleges the decisions he saw were consistent with commercial incentives being the primary driver.",
+    "status": "alleged",
+    "sources": [
+      "s101"
+    ],
+    "note": "Allegations in a pending suit, as reported by NPR on 19 December 2026. Anthropic told NPR it disagrees with the suit's claims. Filed days before this record was written; nothing has been tested in court."
+  },
+  {
+    "id": "e106",
+    "date": "2026-09 to 2026-11",
+    "claim": "A second Anthropic researcher resigned publicly in September 2026, saying the leading AI companies were gambling with lives; a senior alignment researcher at the company publicly agreed with part of the criticism. Fortune reported in November 2026 a widening break between Anthropic and the AI-safety community, with former employees alleging the company had abandoned an early principle of not pushing the frontier; the same article carries the company's replies and notes very low staff attrition.",
+    "status": "reported",
+    "sources": [
+      "s103",
+      "s102"
+    ],
+    "note": "Critics' views and former employees' allegations, as reported."
+  },
+  {
+    "id": "e107",
+    "date": "2026-08 to 2026-10",
+    "claim": "The evaluation organisation METR, given internal access to Anthropic from August to October 2026, concluded that the company's research pace had roughly doubled, largely through AI automation, and said Anthropic had redacted most of the evidence it found most informative; a co-founder acknowledged heavy redaction, citing commercial sensitivity.",
+    "status": "reported",
+    "sources": [
+      "s102"
+    ],
+    "note": "As reported by Fortune, 28 November 2026. Bears on the commitment in e61 to admit outside evaluators."
+  },
+  {
+    "id": "e108",
+    "date": "2026-10 to 2026-11",
+    "claim": "Reporting on Anthropic's IPO filing says the founders together hold a bare majority of votes through a special share class, that the Long-Term Benefit Trust appoints four of seven directors and can be dissolved by the founders acting with a majority of voting shareholders or by an investor supermajority (outlets differ), and that each founder sold roughly $282 million of stock in the offering.",
+    "status": "reported",
+    "sources": [
+      "s104",
+      "s105"
+    ],
+    "note": "From Fortune and NPR coverage of the prospectus; the filing itself could not be opened."
+  },
+  {
+    "id": "e109",
+    "date": "2026-03",
+    "claim": "The Washington Post reported, as relayed by Fortune, that Anthropic's model, inside a Palantir system used by the US military, helped identify and prioritise targets in Iran.",
+    "status": "reported",
+    "sources": [
+      "s106"
+    ],
+    "note": "Relayed reporting; the original was not opened. The Pentagon dispute (e52) concerned two specific restrictions, not military use as such."
+  },
+  {
+    "id": "e110",
+    "date": "2026-04-21",
+    "claim": "Bloomberg reported, as relayed by TechCrunch, that an unauthorised group gained access to the restricted Mythos model through a vendor on the day it was announced; Anthropic said it was investigating and had found no impact on its own systems.",
+    "status": "reported",
+    "sources": [
+      "s107"
+    ]
+  },
+  {
+    "id": "e111",
+    "date": "2026-10-26",
+    "claim": "Fortune's coverage of the IPO prospectus says it disclosed that the company had recently paused training of a next-generation model for more than a month on safety and security grounds.",
+    "status": "reported",
+    "sources": [
+      "s109"
+    ],
+    "note": "Whether this is the same delay later announced in e66 could not be settled; the prospectus was not opened."
   }
 ];
 
@@ -1080,5 +1154,59 @@ export const DARIO_AMODEI_SOURCES: DossierSource[] = [
     "citation": "Anthropic, Claude Opus 4 and 4.1 can now end a rare subset of conversations (Anthropic, 2025)",
     "kind": "primary",
     "href": "https://www.anthropic.com/research/end-subset-conversations"
+  },
+  {
+    "id": "s101",
+    "citation": "Former OpenAI and Anthropic staff say the companies prioritised winning over safety (NPR, 2026)",
+    "kind": "reporting",
+    "href": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+  },
+  {
+    "id": "s102",
+    "citation": "Anthropic's IPO and the culture clash with the AI-safety community (Fortune, 2026)",
+    "kind": "reporting",
+    "href": "https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism/"
+  },
+  {
+    "id": "s103",
+    "citation": "Anthropic researcher resigns, warning AI companies are gambling with lives (Fortune, 2026)",
+    "kind": "reporting",
+    "href": "https://fortune.com/2026/09/09/anthropic-researcher-resigns-warn-ai-companies-gambling-with-lives/"
+  },
+  {
+    "id": "s104",
+    "citation": "Anthropic founders' giving pledge and the IPO filing (Fortune, 2026)",
+    "kind": "reporting",
+    "href": "https://fortune.com/2026/10/26/anthropic-founders-80-billion-giving-pledge/"
+  },
+  {
+    "id": "s105",
+    "citation": "Anthropic's IPO and its mission (NPR, 2026)",
+    "kind": "reporting",
+    "href": "https://www.npr.org/2026/11/21/nx-s1-6048678/anthropic-ipo-mission-ai-safety"
+  },
+  {
+    "id": "s106",
+    "citation": "The Anthropic–OpenAI feud and the Pentagon dispute (Fortune, 2026)",
+    "kind": "reporting",
+    "href": "https://fortune.com/2026/03/05/anthropic-openai-feud-pentagon-dispute-ai-safety-dilemma-personalities/"
+  },
+  {
+    "id": "s107",
+    "citation": "Unauthorized group has gained access to Anthropic's exclusive cyber tool Mythos, report claims (TechCrunch, 2026)",
+    "kind": "reporting",
+    "href": "https://techcrunch.com/2026/04/21/unauthorized-group-has-gained-access-to-anthropics-exclusive-cyber-tool-mythos-report-claims/"
+  },
+  {
+    "id": "s109",
+    "citation": "Anthropic S-1 risk factors (Fortune, 2026)",
+    "kind": "reporting",
+    "href": "https://fortune.com/2026/10/26/anthropic-s1-risk-factors-existential-risk-pentagon-dario-amodei/"
+  },
+  {
+    "id": "s110",
+    "citation": "Amodei, Olah et al., Concrete Problems in AI Safety (arXiv:1606.06565) (arXiv, 2016)",
+    "kind": "primary",
+    "href": "https://arxiv.org/abs/1606.06565"
   }
 ];

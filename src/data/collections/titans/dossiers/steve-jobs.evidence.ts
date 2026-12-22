@@ -84,7 +84,7 @@ export const STEVE_JOBS_EVIDENCE: EvidenceRecord[] = [
   {
     "id": "e11",
     "date": "1975",
-    "claim": "Jobs took an Atari assignment to design the game Breakout and had Wozniak do the engineering in four days; Wozniak has said Jobs told him the fee was $700 and paid him $350, and that he learned years later Atari had paid Jobs a chip-reduction bonus of about $5,000.",
+    "claim": "Jobs took an Atari assignment to build the prototype circuit for the game Breakout in as few chips as possible, and had Wozniak do the engineering in four days; Wozniak has said Jobs told him the fee was $700 and paid him $350, and that he learned years later Atari had paid Jobs a chip-reduction bonus of about $5,000.",
     "status": "disputed",
     "sources": [
       "s11",
@@ -156,7 +156,7 @@ export const STEVE_JOBS_EVIDENCE: EvidenceRecord[] = [
       "s49",
       "s38"
     ],
-    "note": "Rests on Kottke's and Rod Holt's recollections. Kottke was an hourly technician, a class Apple's plan excluded."
+    "note": "Rests on Kottke's and Rod Holt's recollections. Kottke was an hourly technician, a class Apple's plan excluded. By Chrisann Brennan's account, Kottke later said Jobs had offered him a marketing job, which he did not pursue."
   },
   {
     "id": "e19",
@@ -209,28 +209,29 @@ export const STEVE_JOBS_EVIDENCE: EvidenceRecord[] = [
     "sources": [
       "s5",
       "s1"
-    ]
+    ],
+    "note": "Hertzfeld's account (folklore.org), read in the confirming pass."
   },
   {
     "id": "e24",
     "date": "1981-07",
-    "claim": "Hertzfeld records that Jobs objected to the Macintosh logic-board layout on aesthetic grounds over engineers' objections, and that a costly prettier layout was tried, did not work, and was abandoned.",
+    "claim": "Hertzfeld records that in mid-1981 Jobs criticised the layout of the Macintosh logic board, which already worked, on purely aesthetic grounds. When an engineer objected that no one would see it, Jobs proposed a prettier layout on the condition that they would change it back if it did not work as well. A few boards were made at a cost of about $5,000, did not work properly, and the team reverted.",
     "status": "reported",
     "sources": [
       "s5"
     ],
-    "note": "Hertzfeld's account, from his published story; the page could not be opened in this check."
+    "note": "Hertzfeld's first-hand account (\"PC Board Esthetics\", folklore.org), read in the confirming pass. The objection came from one engineer, George Crow; Burrell Smith warned of the electrical risk."
   },
   {
     "id": "e25",
     "date": "1982-02",
-    "claim": "Jobs had members of the Macintosh team sign a sheet whose signatures were engraved inside the moulded case of the original Macintosh.",
+    "claim": "At Jobs's suggestion, about thirty-five members of the Macintosh team signed a sheet at a party on 10 February 1982, Jobs signing last; the signatures were engraved on the tool that moulded the case, so that they appeared inside every original Macintosh.",
     "status": "reported",
     "sources": [
       "s5",
       "s1"
     ],
-    "note": "Hertzfeld's account. The number of signatures was not verified."
+    "note": "Hertzfeld's account (\"Signing Party\", folklore.org), read in the confirming pass. A few signatures were added afterwards, and names were lost as the case was revised."
   },
   {
     "id": "e26",
@@ -239,7 +240,8 @@ export const STEVE_JOBS_EVIDENCE: EvidenceRecord[] = [
     "status": "reported",
     "sources": [
       "s5"
-    ]
+    ],
+    "note": "Hertzfeld's account (folklore.org), read in the confirming pass."
   },
   {
     "id": "e27",
@@ -323,7 +325,8 @@ export const STEVE_JOBS_EVIDENCE: EvidenceRecord[] = [
     "sources": [
       "s28",
       "s1"
-    ]
+    ],
+    "note": "The 80 percent stake and the sum raised were not confirmed in the confirming pass. By one account Jobs had by then made himself Pixar's chief executive."
   },
   {
     "id": "e36",
@@ -440,14 +443,14 @@ export const STEVE_JOBS_EVIDENCE: EvidenceRecord[] = [
   {
     "id": "e47",
     "date": "2001 to 2007",
-    "claim": "Two 2001 option grants at Apple were backdated, including 7.5 million options to Jobs dated 19 October 2001 but finalized in December; Apple's special committee reported in October 2006 that Jobs was aware of some favourable grant dates but did not benefit and was unaware of the accounting implications, and Apple restated $84 million.",
+    "claim": "Two 2001 option grants at Apple were backdated, including 7.5 million options to Jobs dated 19 October 2001 but finalized in December; Apple's special committee reported in 2006 that Jobs was aware of or recommended some favourable grant dates but was unaware of the accounting implications, and Apple restated earnings.",
     "status": "established",
     "sources": [
       "s14",
       "s15",
       "s16"
     ],
-    "note": "The SEC charged Apple's former general counsel and former CFO, not Jobs. The finding that he did not benefit is the company's own committee's."
+    "note": "The SEC charged Apple's former general counsel and former CFO, not Jobs. The former CFO, Fred Anderson, publicly disputed the finding that Jobs was unaware of the accounting implications. The SEC put the paper gain on Jobs's own backdated grant at about $20 million; he never exercised those options. The exoneration is the company's own committee's. Per Fortune's 2008 reporting, read in the confirming pass."
   },
   {
     "id": "e48",
@@ -473,13 +476,13 @@ export const STEVE_JOBS_EVIDENCE: EvidenceRecord[] = [
   {
     "id": "e50",
     "date": "2005 to 2010",
-    "claim": "Apple, under Jobs, had agreements with Google, Adobe and Pixar not to cold-call each other's employees; unsealed evidence included a 2007 Jobs complaint to Eric Schmidt after which a Google recruiter was fired, and a sworn statement by Palm CEO Ed Colligan that Jobs proposed a no-hire pact in 2007 and raised patent litigation when he refused.",
+    "claim": "Apple, under Jobs, had agreements with Google, Adobe and Pixar not to cold-call each other's employees. Unsealed evidence of Jobs's own part included an August 2007 exchange in which he urged Palm's chief executive Ed Colligan to stop the two companies recruiting from each other, was told the proposal was likely illegal, and pointed to Apple's patents; a 2005 Adobe personnel email recording an agreement between Adobe's chief executive and Jobs; and a 2007 complaint from Jobs to Eric Schmidt after which a Google recruiter was dismissed.",
     "status": "established",
     "sources": [
       "s17",
       "s18"
     ],
-    "note": "DOJ civil settlement 2010; class settlement of $415 million approved 2015. Neither carried an admission."
+    "note": "DOJ civil settlement 2010; class settlement of $415 million approved 2015; the claims were never tried. Read in the confirming pass through Fortune and TechCrunch reporting of the filings, not the court documents themselves, which could not be opened."
   },
   {
     "id": "e52",
@@ -489,7 +492,7 @@ export const STEVE_JOBS_EVIDENCE: EvidenceRecord[] = [
     "sources": [
       "s23"
     ],
-    "note": "Fortune's account relies on unnamed attendees."
+    "note": "Fortune's account relies on one unnamed participant in the meeting."
   },
   {
     "id": "e53",
@@ -524,12 +527,12 @@ export const STEVE_JOBS_EVIDENCE: EvidenceRecord[] = [
   {
     "id": "e56",
     "date": "2010-06-01",
-    "claim": "Asked at the D8 conference about a series of worker suicides at Foxconn's Shenzhen plants, Jobs said Foxconn was not a sweatshop, described its on-site amenities, called the deaths troubling and said Apple was 'all over' it.",
+    "claim": "Asked at the D8 conference about worker suicides at Foxconn's Shenzhen plants, Jobs said the supplier was not a sweatshop and described the deaths as a rate still low for a workforce of that size; in an email to a customer reported the same day he wrote that Apple was attending closely to the matter.",
     "status": "established",
     "sources": [
       "s20"
     ],
-    "note": "Foxconn is a supplier. Wording differs across transcriptions."
+    "note": "Foxconn is a supplier. The conference transcript was not opened; wording differs across reports."
   },
   {
     "id": "e57",
@@ -540,7 +543,7 @@ export const STEVE_JOBS_EVIDENCE: EvidenceRecord[] = [
       "s21",
       "s22"
     ],
-    "note": "In 2013 the Times reported that the family had given anonymously for about two decades; the amounts are not public."
+    "note": "In 2013 the Times reported that the family had given anonymously for about two decades; the amounts are not public. Neither Times piece was opened. A reference work credits him with a large gift to a Stanford hospital, which this atlas could not confirm or reconcile."
   },
   {
     "id": "e58",
@@ -570,7 +573,8 @@ export const STEVE_JOBS_EVIDENCE: EvidenceRecord[] = [
     "sources": [
       "s24",
       "s1"
-    ]
+    ],
+    "note": "Isaacson has said Ive's complaint about credit went on to add that the ideas would not have mattered without Jobs."
   },
   {
     "id": "e61",
@@ -606,7 +610,7 @@ export const STEVE_JOBS_EVIDENCE: EvidenceRecord[] = [
   {
     "id": "e102",
     "date": "2011–2015",
-    "claim": "Accounts of his character conflict: Isaacson's biography emphasises harshness persisting to the end, while Ed Catmull and Brent Schlender and Rick Tetzeli describe a man who substantially changed after NeXT and Pixar; Tim Cook and Jony Ive publicly preferred the latter account.",
+    "claim": "Accounts of his character conflict: Isaacson's biography emphasises harshness persisting to the end, while Ed Catmull and Brent Schlender and Rick Tetzeli describe a man who substantially changed after NeXT and Pixar. Tim Cook publicly called Isaacson's book a disservice, Jony Ive is reported to have disparaged it, and Apple endorsed the later biography and gave its authors interviews with both.",
     "status": "disputed",
     "sources": [
       "s1",

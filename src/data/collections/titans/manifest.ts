@@ -17,9 +17,9 @@ export const TITANS_MANIFEST: ManifestEntry[] = [
     interpretive: true,
     adversarial: true,
     editorial: true,
-    verifiedOn: "2026-12-17",
+    verifiedOn: "2026-12-22",
     publication: "provisional",
-    note: "Stage 1 corroborated by search only; cited pages could not be opened. Needs a confirming pass before `published`.",
+    note: "Partly confirmed 2026-12-22 (see research/titans/<slug>/05-confirmation.md): reporting opened, court and filing sources not. Stays provisional until those are read.",
   },
   {
     slug: "dario-amodei",
@@ -27,9 +27,9 @@ export const TITANS_MANIFEST: ManifestEntry[] = [
     interpretive: true,
     adversarial: true,
     editorial: true,
-    verifiedOn: "2026-12-17",
+    verifiedOn: "2026-12-22",
     publication: "provisional",
-    note: "Stage 1 corroborated by search only; cited pages could not be opened. Needs a confirming pass before `published`.",
+    note: "Partly confirmed 2026-12-22 (see research/titans/<slug>/05-confirmation.md): reporting opened, court and filing sources not. Stays provisional until those are read.",
   },
   {
     slug: "steve-jobs",
@@ -37,9 +37,9 @@ export const TITANS_MANIFEST: ManifestEntry[] = [
     interpretive: true,
     adversarial: true,
     editorial: true,
-    verifiedOn: "2026-12-17",
+    verifiedOn: "2026-12-22",
     publication: "provisional",
-    note: "Stage 1 corroborated by search only; cited pages could not be opened. Needs a confirming pass before `published`.",
+    note: "Partly confirmed 2026-12-22 (see research/titans/<slug>/05-confirmation.md): reporting opened, court and filing sources not. Stays provisional until those are read.",
   },
 ];
 

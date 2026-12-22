@@ -86,7 +86,8 @@ export const LARRY_ELLISON_EVIDENCE: EvidenceRecord[] = [
       "s10",
       "s8",
       "s4"
-    ]
+    ],
+    "note": "Accounts differ on whether Ellison was a founder from the first day or joined Miner's company within months; the company's own history and most reporting call him a co-founder."
   },
   {
     "id": "e10",
@@ -269,7 +270,7 @@ export const LARRY_ELLISON_EVIDENCE: EvidenceRecord[] = [
       "s25",
       "s27"
     ],
-    "note": "Settled without admission of wrongdoing; approved by San Mateo County Superior Court in late 2005. The allegation was never adjudicated."
+    "note": "Settled without admission of wrongdoing; approved by San Mateo County Superior Court in late 2005. The allegation was never adjudicated. The fee figure varies between sources."
   },
   {
     "id": "e29",
@@ -392,7 +393,7 @@ export const LARRY_ELLISON_EVIDENCE: EvidenceRecord[] = [
   {
     "id": "e42",
     "date": "2012-06",
-    "claim": "Ellison bought Castle & Cooke's holdings on the Hawaiian island of Lāna'i — about 98% of the island, including its two resorts — from David Murdock; the price was not disclosed and has been widely reported as about $300 million.",
+    "claim": "Ellison bought Castle & Cooke's holdings on the Hawaiian island of Lāna'i — about 98% of the island, including its two resorts — from David Murdock; the price was not announced and has been reported at figures from about $300 million upward.",
     "status": "established",
     "sources": [
       "s44",
@@ -520,11 +521,12 @@ export const LARRY_ELLISON_EVIDENCE: EvidenceRecord[] = [
   {
     "id": "e56",
     "date": "2020-02-19",
-    "claim": "Ellison hosted a fundraiser for President Trump's re-election at his Porcupine Creek estate in Rancho Mirage, California; several hundred Oracle employees staged a work stoppage in protest the next day and a petition gathered several thousand signatures.",
+    "claim": "A fundraiser for President Trump's re-election was held on 19 February 2020 at Ellison's estate in Rancho Mirage, California; Ellison is reported not to have attended. About 300 Oracle employees staged a work stoppage in protest the next day, and an online petition open to the public gathered more than 8,000 signatures.",
     "status": "established",
     "sources": [
       "s50"
-    ]
+    ],
+    "note": "Per Fortune, read in the confirming pass; his absence rests on a reference work."
   },
   {
     "id": "e57",
@@ -543,7 +545,8 @@ export const LARRY_ELLISON_EVIDENCE: EvidenceRecord[] = [
     "status": "established",
     "sources": [
       "s49"
-    ]
+    ],
+    "note": "A reference work says he moved his primary residence to Florida in 2023; not confirmed in reporting opened for this portrait."
   },
   {
     "id": "e59",
@@ -634,13 +637,13 @@ export const LARRY_ELLISON_EVIDENCE: EvidenceRecord[] = [
   },
   {
     "id": "e69",
-    "date": "2025",
-    "claim": "Ellison wrote in a social-media post, since deleted, that he was 'amending' his 2010 giving pledge and would direct his philanthropy largely through the Ellison Institute of Technology.",
-    "status": "reported",
+    "date": "2025-07",
+    "claim": "In a post on X in mid-July 2025, Ellison wrote that he was 'amending' his 2010 giving pledge and would concentrate his resources on the Ellison Institute of Technology.",
+    "status": "established",
     "sources": [
       "s70"
     ],
-    "note": "The post itself was not located."
+    "note": "As quoted by Fortune, read in the confirming pass."
   },
   {
     "id": "e70",
@@ -655,11 +658,12 @@ export const LARRY_ELLISON_EVIDENCE: EvidenceRecord[] = [
   {
     "id": "e72",
     "date": "2026-02-27",
-    "claim": "Warner Bros. Discovery signed a merger agreement with Paramount Skydance at $31 per share in cash, about $110–111 billion including debt, after Netflix declined to raise its offer; Paramount paid Netflix's $2.8 billion termination fee.",
+    "claim": "Warner Bros. Discovery agreed to merge with Paramount Skydance at $31 per share in cash, about $110–111 billion including debt, after Netflix declined to raise its offer; Paramount agreed to cover the termination fee owed to Netflix.",
     "status": "established",
     "sources": [
       "s58"
-    ]
+    ],
+    "note": "Signing date and the size of the fee vary between sources."
   },
   {
     "id": "e73",
@@ -674,23 +678,24 @@ export const LARRY_ELLISON_EVIDENCE: EvidenceRecord[] = [
   {
     "id": "e74",
     "date": "2026-09",
-    "claim": "Oracle's 2026 proxy statement disclosed that Ellison had pledged 413 million Oracle shares, about 36% of his holding, as collateral for personal loans, up from 346 million a year earlier and 317 million in 2021.",
+    "claim": "Oracle's 2026 proxy statement disclosed that Ellison had pledged 413 million Oracle shares as collateral for personal loans, more than in earlier years.",
     "status": "established",
     "sources": [
       "s66",
       "s67"
-    ]
+    ],
+    "note": "The 413 million figure is confirmed from Fortune's report of the proxy. Earlier-year figures and the share of his holding (reported as roughly a third) vary between reports and were not confirmed; the proxy itself was not opened."
   },
   {
     "id": "e75",
     "date": "2026-02 to 2026-12",
-    "claim": "Oracle financed its AI data-centre build-out with tens of billions of dollars of new debt and equity during 2026, reporting about $125 billion of long-term debt by spring and fiscal 2026 capital expenditure of about $55.7 billion; its shares fell below $100 in early December 2026, roughly 70% under their September 2025 peak, and Ellison dropped out of the top ten on wealth rankings in November.",
+    "claim": "Oracle financed its AI data-centre build-out with tens of billions of dollars of new debt and equity during 2026, with debt reported at roughly $100 billion early in the year; by November 2026 its shares traded at about $102 against a peak of about $345, and Ellison had dropped out of the top ten on wealth rankings.",
     "status": "reported",
     "sources": [
       "s64",
       "s65"
     ],
-    "note": "Figures from press reports, some of low authority; not checked against Oracle's filings."
+    "note": "Per Fortune reporting read in the confirming pass; not checked against Oracle's filings."
   },
   {
     "id": "e55",

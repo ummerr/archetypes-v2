@@ -8,14 +8,14 @@ export const STEVE_JOBS: Dossier = {
   centralQuestion:
     "Can the desire to make something beautiful coexist with tenderness toward the people who make it possible?",
   summary:
-    "He fought for a handsome circuit board no customer would see, and denied his daughter in a sworn statement. A portrait of care for things and care for people in one life — and of the argument, still unsettled among those who knew him, about whether he changed.",
+    "He wanted the circuit board no customer would see to be handsome, and denied his daughter in a sworn statement. A portrait of care for things and care for people in one life — and of the argument, still unsettled among those who knew him, about whether he changed.",
 
   opening: {
     heading: "Two statements, a week apart",
     paragraphs: [
       "On 19 October 2011, two weeks after Steve Jobs died, Apple held a memorial for its employees. Jony Ive, who had designed its products beside him since 1997, spoke about how Jobs treated ideas: how carefully he protected them when they were new and easily crushed.[e60]",
       "Days later Walter Isaacson's authorised biography was published. In it the same man is quoted saying that it hurt when Jobs took credit for his designs.[e60]",
-      "Both statements belong to the person who made them, and he should not be made a witness for either side: Ive was later among the colleagues who publicly preferred a different biography, one arguing that Isaacson's had dwelt on the harshness and missed how far Jobs had changed.[e102] That quarrel — between people who were there, about which book has him right — is the firmest thing this portrait has to stand on. It is why the portrait asks a question rather than delivering a verdict: what is the relation between a person's care for what is made and his care for those who make it?",
+      "Both statements belong to the person who made them, and he should not be made a witness for either side: by the biographer's own later account, Ive's complaint went on to say that the ideas would not have mattered without Jobs, and Ive is reported to have spoken of the book with contempt. Tim Cook called it a disservice, and Apple publicly preferred a later biography, one arguing that Isaacson's had dwelt on the harshness and missed how far Jobs had changed.[e60][e102] That quarrel — between people who were there, about which book has him right — is the firmest thing this portrait has to stand on. It is why the portrait asks a question rather than delivering a verdict: what is the relation between a person's care for what is made and his care for those who make it?",
     ],
   },
 
@@ -34,7 +34,7 @@ export const STEVE_JOBS: Dossier = {
       years: "1972–1976",
       paragraphs: [
         "He lasted about six months as an enrolled student at Reed College and stayed around for another eighteen. By his own later account — the only source for it — he slept on friends' floors, returned bottles for the deposit, walked across Portland on Sundays for a free meal at the Hare Krishna temple, and sat in on a calligraphy class he would credit for the typography of the Macintosh.[e7][e8] He spent time on an apple-farm commune, took a technician's job at Atari, and went to India looking for a teacher who had died before he arrived.[e9][e10] Back in California, from the mid-1970s, he practised Zen with a priest who would later conduct his wedding.[e12][e40]",
-        "The same years hold an episode of another kind. Atari gave him the job of designing a game; his friend Steve Wozniak did the engineering in four days. Wozniak has said he was told the fee was seven hundred dollars and paid half, and learned much later of a bonus of several thousand. Jobs said he did not remember it that way.[e11]",
+        "The same years hold an episode of another kind. Atari gave him the job of building the circuit for a new game in as few chips as possible; his friend Steve Wozniak did the engineering in four days. Wozniak has said he was told the fee was seven hundred dollars and paid half, and learned much later of a bonus of several thousand. Jobs said he did not remember it that way.[e11]",
       ],
     },
     {
@@ -42,8 +42,8 @@ export const STEVE_JOBS: Dossier = {
       years: "1976–1985",
       paragraphs: [
         "Apple was three signatures on a partnership agreement in April 1976; one partner left within a fortnight.[e13] The company was incorporated the next year around the Apple II.[e14] The graphical interface of the Macintosh drew in part on work at Xerox's research centre, which Apple saw not by theft, as the legend has it, but under an arrangement that let Xerox buy Apple stock before the public offering; Apple's own graphical work had already begun.[e19] The Macintosh project itself was started by someone else; Jobs took it over in 1981.[e22]",
-        "A colleague borrowed a phrase from television for his effect on that team — a field around him in which reality bent.[e23] He had their signatures moulded into the inside of the case, where no customer would see them.[e25] He told them, in substance, that pirates had the better of it over the navy, and they flew a flag.[e26] He also insisted, over the engineers' objections, on a more beautiful layout for the logic board. By the account of the engineer who recorded it, the beautiful version did not work, and they went back.[e24]",
-        "In May 1978 a daughter, Lisa, was born to Chrisann Brennan. He denied he was the father.[e15] When the county sued for support in 1980 he denied it in a sworn statement; a blood test put the probability at about ninety-four percent, and a court ordered him to pay.[e16] Two years later a magazine profile quoted him disputing the test with a statistic about how many men it could implicate.[e20] The company named a computer Lisa and maintained that it was an acronym; years later he conceded the obvious.[e21] As the company went public, early hourly employees — among them a friend from Reed and India — received no stock. By their recollection he declined to make an exception to a plan that excluded hourly staff; Wozniak sold and gave some of his own shares.[e18]",
+        "A colleague borrowed a phrase from television for his effect on that team — a field around him in which reality bent.[e23] At his suggestion some thirty-five of them signed a sheet at a party, he last, and the signatures were engraved into the mould of the case, where no customer would see them.[e25] He told them, in substance, that pirates had the better of it over the navy, and they flew a flag.[e26] He also asked for a more beautiful layout of the logic board, a part no customer would see, and agreed in advance to go back if it worked less well. By the account of the engineer who recorded it, the new board failed, and they went back.[e24]",
+        "In May 1978 a daughter, Lisa, was born to Chrisann Brennan. He denied he was the father.[e15] When the county sued for support in 1980 he denied it in a sworn statement; a blood test put the probability at about ninety-four percent, and a court ordered him to pay.[e16] Two years later a magazine profile quoted him disputing the test with a statistic about how many men it could implicate.[e20] The company named a computer Lisa and maintained that it was an acronym; years later he conceded the obvious.[e21] As the company went public, early hourly employees — among them a friend from Reed and India — received no stock. By their recollection he declined to make an exception to a plan that excluded hourly staff, though the friend is also reported to have said he was offered a different job; Wozniak sold and gave some of his own shares.[e18]",
         "By the middle of 1985, after a struggle with the chief executive he had recruited, the board had taken his division from him. He resigned that September. He later said he was fired.[e28]",
       ],
     },
@@ -52,7 +52,7 @@ export const STEVE_JOBS: Dossier = {
       years: "1985–1996",
       paragraphs: [
         "The next decade is usually told as exile. It can also be read as two ventures run in parallel. At NeXT he commissioned a logo for a reported hundred thousand dollars and unveiled a cube-shaped computer in 1988, with outside money from an investor who took a sixth of the company.[e30] It sold about fifty thousand machines before the company stopped making hardware.[e32] It was on one of them that the World Wide Web was first written.[e31]",
-        "He bought the group that became Pixar from Lucasfilm in 1986 as a maker of graphics hardware and software. It lost money in that form for years; he funded it personally, took most of the equity, and explored selling it.[e33][e34] What it eventually made, under John Lasseter's direction and Ed Catmull's management, was *Toy Story*, in 1995, by which time he owned about four-fifths of the company.[e35] He could have overruled the film-makers and largely did not. Those who argue that he changed place the change in these years; the mechanism — that he learned from watching people do work he could not do — is their interpretation and this portrait's, not a documented fact.[e102]",
+        "He bought the group that became Pixar from Lucasfilm in 1986 as a maker of graphics hardware and software. It lost money in that form for years; he funded it personally, took most of the equity, and explored selling it.[e33][e34] What it eventually made, under John Lasseter's direction and Ed Catmull's day-to-day management, was *Toy Story*, in 1995, by which time he is generally said to have owned about four-fifths of the company.[e35] He could have overruled the film-makers and largely did not. Those who argue that he changed place the change in these years; the mechanism — that he learned from watching people do work he could not do — is their interpretation and this portrait's, not a documented fact.[e102]",
         "The family record of these years is of connections made in adulthood. He contacted his birth mother and met a sister, the novelist Mona Simpson, and they became close; accounts differ on the date.[e37] By his account to his biographer, he learned that he had once eaten at a restaurant run by his biological father without either knowing, and chose never to contact him.[e38] He acknowledged Lisa over the 1980s, and she lived with him during high school, with periods of estrangement.[e39] In 1991 he married Laurene Powell; they had three children.[e40]",
       ],
     },
@@ -61,7 +61,7 @@ export const STEVE_JOBS: Dossier = {
       years: "1997–2010",
       paragraphs: [
         "Apple bought NeXT at the end of 1996, eleven years after he had left, and he became interim chief executive the following September.[e41][e43] That August he had announced a settlement with Microsoft and a hundred and fifty million dollars of its money, to boos from an audience of Apple loyalists.[e44] He cut the product line by about seventy percent, to four machines in a grid, and ended the company's charitable programmes.[e45] Then came the sequence everyone knows: the iMac, the iPod and the stores, the music store, the iPhone, the iPad.[e46] A core of senior colleagues stayed with him for a decade or longer.[e104]",
-        "The same years contain conduct by Apple in which his personal part is variously evidenced. The company's own inquiry into backdated stock options found that he had known some grant dates were chosen favourably, had not benefited, and had not understood the accounting; regulators charged two former executives and not him.[e47] Apple under him had agreements with several firms not to cold-call each other's employees. The evidence of his own role, none of it opened for this portrait, is a complaint he sent to Google's chief executive, after which a recruiter there was dismissed, and a rival chief executive's sworn statement that Jobs proposed a pact which he refused. The government's case and a class action both settled without admission.[e50] A court later found that Apple had conspired with publishers to raise e-book prices, citing his emails among its evidence; he was not a defendant and had died before trial.[e55] Asked in 2010 about a series of suicides at a supplier's plants in China, he said the supplier was not a sweatshop, and also called the deaths troubling and said Apple was attending to them.[e56] After a faulty product launch he is reported, on the word of unnamed attendees, to have berated the assembled team and replaced its head on the spot.[e52]",
+        "The same years contain conduct by Apple in which his personal part is variously evidenced. The company's own inquiry into backdated stock options found that he had known of or recommended some favourable grant dates and had not understood the accounting — a finding the former finance chief publicly disputed. He never exercised the options in question; regulators charged two former executives and not him.[e47] Apple under him had agreements with several firms not to cold-call each other's employees. The evidence of his own role, read here through press reports of the filings and not the filings themselves, includes his 2007 message urging Palm's chief executive to stop the two companies recruiting from each other, which drew the reply that the idea was probably illegal; an Adobe personnel email recording an agreement between its chief executive and Jobs; and a complaint he sent to Google's chief executive, after which a recruiter there was dismissed. The government's case and a class action both settled; the claims were never tried.[e50] A court later found that Apple had conspired with publishers to raise e-book prices, citing his emails among its evidence; he was not a defendant and had died before trial.[e55] Asked in 2010 about a series of suicides at a supplier's plants in China, he said the supplier was not a sweatshop and that the rate was low for a workforce of its size; in an email to a customer reported the same day he wrote that Apple was attending closely to it.[e56] After a faulty product launch he is reported, on the word of one unnamed participant, to have berated the assembled team and replaced its head on the spot.[e52]",
       ],
     },
     {
@@ -78,18 +78,18 @@ export const STEVE_JOBS: Dossier = {
     "Nearly everything known about the private man comes through a small number of tellers, and they disagree. His eldest daughter published a memoir in 2018 describing coldness and withheld money alongside affection; she has said the book is not a denunciation and that she forgave him. His widow, his other children and his sister answered that it was not the father and husband they remembered.[e61] He was married for twenty years and raised three children in a household this atlas knows almost nothing about, and has no business reconstructing.[e40]",
     "That imbalance shapes any portrait. The harms are from the public years and are documented: a sworn denial, a magazine quotation, court files. Whatever tenderness there was happened mostly in private and is attested by people who loved him. A reader weighing the two is weighing a record against a silence.",
     "He practised Zen with the same teacher from the mid-1970s, and that teacher married him in 1991.[e12][e40] Those who want his spiritual practice to explain his kindness or his harshness will find the record supports neither.",
-    "On giving, the record is an absence with a footnote. A newspaper found no public record of major personal gifts in his lifetime; after his death it reported that the family had given anonymously for two decades, in amounts no one has documented.[e57]",
+    "On giving, the record is an absence with a footnote. A newspaper column in 2011 reported no public record of personal gifts; after his death the same paper reported that the family had given anonymously for two decades, in amounts no one has documented. A reference work credits him with a large hospital gift that this atlas could not confirm.[e57]",
   ],
 
   gift: [
-    "The capacity he made visible is taste treated as an obligation: the conviction that how a thing is made matters even where no one will check. He said he learned it at a workbench; whatever its origin, the logic board argument shows him acting on it, at cost, and losing.[e4][e24]",
+    "The capacity he made visible is taste treated as an obligation: the conviction that how a thing is made matters even where no one will check. He said he learned it at a workbench; whatever its origin, the logic board episode shows him acting on it, at modest cost, on terms he set, and accepting the result.[e4][e24]",
     "One piece of evidence is usually filed here and belongs somewhere more interesting. The signatures inside the Macintosh case are a gesture toward people — an acknowledgment, hidden where only they would know to look, that the machine had makers.[e25] It is counterevidence to this portrait's own tension, and should be held against it.",
     "The related gift was editorial: recognising what mattered in other people's work and removing what surrounded it — a product line cut to four machines being the plainest instance.[e45] It was not infallible. He bought Pixar for its hardware, and came to its real value late.[e34]",
   ],
 
   cost: [
     "The costs on the record are specific episodes, and each has a qualification that belongs with it. A child's paternity denied in a sworn statement, against a test — and later acknowledged.[e16][e39] A friend who received no stock, by that friend's account, under a company plan that excluded his class of employee.[e18] A colleague who said it hurt to see his designs credited elsewhere, and who also defended him.[e60]",
-    "A second cost was institutional, and here his personal share is not established. The no-cold-call agreements were alleged, in a class action that settled without admission, to have suppressed the pay of a large class of engineers across several companies.[e50] The evidence of his part in them is described above. A sensibility that fought over the look of an unseen circuit board coexisted, in the same company, with that.",
+    "A second cost was institutional. The no-cold-call agreements were alleged, in a class action that settled without admission, to have suppressed the pay of a large class of engineers across several companies.[e50] His part in them is evidenced, as described above, but was never tried. A sensibility that cared about the look of an unseen circuit board coexisted, in the same company, with that.",
   ],
 
   shadow: [
@@ -101,9 +101,9 @@ export const STEVE_JOBS: Dossier = {
         "The first NeXT computer — an expensively finished machine that sold about fifty thousand units — and, earlier, the handsome logic board that did not work.[e30][e32][e24]",
       evidence: ["e30", "e32", "e24"],
       reading:
-        "Pearson's Creator fears mediocrity; the trap is perfectionism, the vision held too dear to be tested against a market or a manufacturing line. In both episodes the standard was pursued past the point where it served the thing being made.",
+        "Pearson's Creator fears mediocrity; the trap is perfectionism, the vision held too dear to be tested against a market or a manufacturing line. At NeXT the standard was pursued past the point where it served the thing being made; the logic board is the same impulse in miniature.",
       limits:
-        "NeXT's software outlived its hardware and went back to Apple with him, so the failure was partial.[e41] In the logic-board episode he gave way when the board did not work. This may simply be what expensive research looks like.",
+        "NeXT's software outlived its hardware and went back to Apple with him, so the failure was partial.[e41] In the logic-board episode he had agreed in advance to give way, and did — which is the opposite of a vision held too dear to test. This may simply be what expensive research looks like.",
     },
     {
       system: "jungian",
@@ -262,7 +262,7 @@ export const STEVE_JOBS: Dossier = {
       objection:
         "Company conduct was entered in a personal “ledger”: the no-cold-call agreements, e-book pricing, option backdating, a supplier's factories, a stock plan.",
       resolution:
-        "The device was dropped and each episode now states who was charged, who was a party, and what the evidence of his own role is. How much of that conduct was his character is not established.",
+        "The device was dropped and each episode now states who was charged, who was a party, and what the evidence of his own role is. For the hiring agreements the reported filings show his own hand; for the rest, how much was his is not established.",
       unresolved: true,
     },
     {
@@ -276,13 +276,19 @@ export const STEVE_JOBS: Dossier = {
       resolution:
         "The situational reading now leads; the grading language was removed in favour of named episodes; the signatures in the case are acknowledged as evidence against the portrait's own tension.",
     },
+    {
+      objection:
+        "A later pass that opened the first-hand sources found the portrait had dramatised the logic-board story: one engineer objected, the trial cost about five thousand dollars, and Jobs had himself proposed reverting if it failed. It also found the evidence of his personal role in the hiring agreements was stronger than the portrait had allowed.",
+      resolution:
+        "Both corrected in the text and the ledger. The first correction weakens the portrait's picture of an uncompromising aesthete; the second strengthens the case against him. Neither was convenient, which is some evidence the check was real.",
+    },
   ],
 
   evidence: STEVE_JOBS_EVIDENCE,
   sources: STEVE_JOBS_SOURCES,
-  verifiedOn: "2026-12-17",
+  verifiedOn: "2026-12-22",
   verification: {
     level: "search-corroborated",
-    note: "The evidence below was assembled from web-search results cross-checked across outlets, and for the major biographies from recall of the books. The research environment could not open any cited page — including the Stanford address, the court records and the first-hand accounts on folklore.org — so no claim here has been read against its original. The portrait therefore uses no verbatim quotation. Its weighting leans on Isaacson's biography, which several of his colleagues disputed. A confirming pass with the sources open is still owed.",
+    note: "The evidence below was first assembled from web-search results and, for the major biographies, from recall of the books. A confirming pass on 22 December 2026 then opened what it could: Andy Hertzfeld's first-hand accounts on folklore.org and Fortune's and TechCrunch's reporting were read and several records corrected from them. The court opinions, the 1983 Time profile, the Stanford address, the 2018 family statement and the biographies themselves could not be opened, and some thirty-five records were checked only against Wikipedia, which is not independent confirmation. The portrait therefore still uses no verbatim quotation. Its weighting leans on Isaacson's biography, which several of his colleagues disputed. A confirming pass with the sources open is still owed.",
   },
 };
