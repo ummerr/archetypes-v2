@@ -9,6 +9,7 @@ import { useTheme } from "@/components/ThemeProvider";
 import Particles from "@/components/Particles";
 import ResonanceConstellation from "@/components/home/ResonanceConstellation";
 import ClusterRibbon from "@/components/home/ClusterRibbon";
+import FeaturedPortrait from "@/components/home/FeaturedPortrait";
 import {
   CLUSTER_CHIPS,
   clustersContainingSystem,
@@ -231,6 +232,9 @@ export default function Home() {
               <span className="inline-block w-6 h-px bg-current align-middle ml-3" />
             </p>
           </div>
+
+          {/* This week's portrait */}
+          <FeaturedPortrait light={light} />
 
           {/* Two ways to cast — paired doors */}
           <div className="max-w-6xl mx-auto mt-16 md:mt-20">

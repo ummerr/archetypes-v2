@@ -7,7 +7,8 @@ import type {
 } from "@/data/collections/types";
 import { getCanonicalExemplarBySlug } from "@/data/exemplars/canonical";
 import { archetypeDisplayName } from "@/lib/resonance";
-import { getExemplarRecord } from "@/lib/exemplars";
+import { getExemplarRecord, traditionAppearances } from "@/lib/exemplars";
+import { FEATURED_PORTRAITS } from "@/data/featured";
 
 export function getCollections(): Collection[] {
   return COLLECTIONS;
@@ -168,6 +169,26 @@ export function collectionIntegrityErrors(): string[] {
       if (r.citations.length === 0) {
         errors.push(`relationship ${r.from.name} → ${r.to.name}: undocumented`);
       }
+    }
+  }
+  // The home page's featured rotation is a hand-kept copy; hold it to its sources.
+  for (const f of FEATURED_PORTRAITS) {
+    const at = `featured "${f.slug}"`;
+    const record = getExemplarRecord(f.slug);
+    if (!record) {
+      errors.push(`${at}: not a figure`);
+      continue;
+    }
+    if (f.kind === "dossier") {
+      const d = PUBLISHED_DOSSIERS.find((x) => x.slug === f.slug);
+      if (!d) errors.push(`${at}: no published dossier`);
+      else {
+        if (d.epithet !== f.epithet) errors.push(`${at}: epithet differs from the dossier`);
+        if (d.centralQuestion !== f.question) errors.push(`${at}: question differs from the dossier`);
+      }
+    } else {
+      const n = new Set(traditionAppearances(record).map((a) => a.system)).size;
+      if (n !== f.traditions) errors.push(`${at}: read by ${n} traditions, card says ${f.traditions}`);
     }
   }
   return errors;
