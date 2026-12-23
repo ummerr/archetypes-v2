@@ -1,0 +1,418 @@
+{
+ "include": [
+  {
+   "id": "e1",
+   "note": "The date rests on Wikipedia (citing the ACM Turing Award page, not opened). Fortune's 2018 profile, which was opened, says he 'was born in Paris, raised in Montreal' and gives his age as 54 in June 2018, which is consistent. A search summary says the Canadian Encyclopedia gives the same date and place [s141, not opened]."
+  },
+  {
+   "id": "e2",
+   "note": "Fortune: 'Growing up in Montreal in the 1970s'. The year of the move and his age at the time were not established; unopened secondary sites disagree. Wikipedia adds that the family had emigrated to France from Morocco and that he and his brother spent a year in Morocco; those details rest on Wikipedia alone and are not carried as separate events."
+  },
+  {
+   "id": "e3",
+   "note": "Rests on Wikipedia (infobox and text, citing the Mathematics Genealogy Project and CIFAR). Fortune confirms only that he majored in computer engineering and was in graduate school at McGill when he read a paper by Geoffrey Hinton. The years 1986 and 1988 for the first two degrees come from a search summary of the ACM page, not from an opened page."
+  },
+  {
+   "id": "e4",
+   "note": "Wikipedia only (citing his own CV, a dead link). The order, the dates and the Bell Labs group are not established here. His later co-authorship with Yann LeCun and Léon Bottou, who were at Bell Labs, is documented [s93, s99]."
+  },
+  {
+   "id": "e5",
+   "note": "Both statements rest on Wikipedia. The Mila article gives 1993 as the founding year and LISA as the original name; no opened primary source dates the founding."
+  },
+  {
+   "id": "e6",
+   "note": "Author lists as given in Wikipedia's citations; LeCun is first author of the former and Bottou of the latter. The papers were not opened."
+  },
+  {
+   "id": "e7",
+   "note": "The paper was not opened; the citation and the description are Wikipedia's. Wikipedia's word-embedding article dates the first papers in the series to 2000. Bengio is first author."
+  },
+  {
+   "id": "e8",
+   "note": "Wikipedia for both. The date he became co-director was not established."
+  },
+  {
+   "id": "e9",
+   "note": "Wikipedia only. The message was posted by a lab member on his behalf."
+  },
+  {
+   "id": "e11",
+   "note": "Wikipedia. Its ICLR article says founded in 2012 and held from 2013; its LeCun article says co-founded in 2013."
+  },
+  {
+   "id": "e12",
+   "note": "arXiv abstract page opened. Wikipedia counts this paper and one by Sutskever, Vinyals and Le of the same year as the origin of sequence-to-sequence translation, after Kalchbrenner and Blunsom in 2013."
+  },
+  {
+   "id": "e13",
+   "note": "arXiv abstract page opened. Wikipedia credits the invention to Goodfellow ('initially developed by Ian Goodfellow and his colleagues at Université de Montréal'); Goodfellow's PhD was supervised by Bengio and Aaron Courville. Jürgen Schmidhuber claims priority for adversarial networks from 1991 [s12, s29]."
+  },
+  {
+   "id": "e14",
+   "note": "arXiv abstract page opened; author order is Bahdanau, Cho, Bengio. The abstract's terms are '(soft-)search' and '(soft-)alignments', not 'attention'. Accepted at ICLR 2015 as an oral presentation. Cho was then a postdoctoral fellow in his group [s13]; Bahdanau's position at the time was not established from an opened page."
+  },
+  {
+   "id": "e15",
+   "note": "Company post, opened. The length and substance of the advisory role were not established."
+  },
+  {
+   "id": "e16",
+   "note": "Bibliographic details from Wikipedia; the book and its site were not opened. Author order is Goodfellow, Bengio, Courville."
+  },
+  {
+   "id": "e17",
+   "note": "Founder lists agree across Fortune, TechCrunch and Wikipedia. Fortune traces the company to a September 2015 meeting at which Bengio asked colleagues whether a business could help universities and start-ups compete with large technology companies, after which Gagné drew up the plan; a caption in the same article calls it his company. Bengio's title, board position and stake were not established. The article says he acknowledged that he had not been spending much time at the offices, being occupied with research far from commercial application, and an investor told it this was his only material ownership in an AI platform."
+  },
+  {
+   "id": "e18",
+   "note": "Both pages opened. The federal figure is Fortune's relay of the Montreal Gazette and was not checked against a government source."
+  },
+  {
+   "id": "e19",
+   "note": "Microsoft's own blog and TechCrunch, both opened. In December 2016 Microsoft Ventures had become the first announced backer of Element AI [s19]. Fortune in 2023 described him as 'formerly an advisor to Microsoft' [s38]; when the role ended was not established."
+  },
+  {
+   "id": "e20",
+   "note": "The restructuring rests on Wikipedia. The Facebook pages name McGill and the Université de Montréal as recipients, not Mila, and give no amounts."
+  },
+  {
+   "id": "e21",
+   "note": "TechCrunch opened. The company was eight months old."
+  },
+  {
+   "id": "e23",
+   "note": "Both articles opened. ‘Full-time professor’ is MIT Technology Review's phrase; the reason for staying is his own, given to that magazine. The motive for founding the company is the Fortune reporter's narration, not a quotation. The same Fortune article says he advised several companies during this period, mentions a technology-transfer company he had co-founded years earlier, and quotes a fellow researcher, Michael Mozer, saying that he had not sold out. ‘The last academic purist standing’ is Fortune's phrase for how he came to be seen.",
+   "status": "reported",
+   "claim": "MIT Technology Review wrote in 2018 that he remained a full-time professor at the Université de Montréal while Geoffrey Hinton and Yann LeCun had joined Google and Facebook; he told it that academia was the best place for long-term research. Fortune reported that Hinton and LeCun had kept their academic positions on joining those companies in 2013, narrated his reason for co-founding Element AI as a wish to stop the drain of researchers to large companies, and quoted him saying that the way AI was done concentrated expertise, wealth and power in a few companies."
+  },
+  {
+   "id": "e24",
+   "note": "The funding statement is the journalist's, without figures. Google's and Microsoft's gifts are documented separately [s17, s21]. Mila's own accounts were not opened. The article also reports overheard remarks by students about working for companies; those are not carried here.",
+   "claim": "Fortune reported that his university laboratory was largely funded by large technology companies, and that Element AI's plan was to pay researchers from his laboratory, among other universities, to work for the company several hours a month while keeping their academic posts."
+  },
+  {
+   "id": "e25",
+   "note": "All from one opened article. Gebru's remark is paraphrased closely from the quotation there; the article describes her as close to him. Whether the laboratory's composition changed afterwards is not recorded here.",
+   "claim": "In the same profile Timnit Gebru said that he signed letters against autonomous weapons and wanted to stay independent while his laboratory supplied the world with a mostly white or Asian group of men to build AI; Fortune counted seven women among 100 students listed on the laboratory's website. He replied that the website was out of date, that he was ‘ashamed’ of the situation and that he was widening recruitment and earmarking funds for under-represented students. Pedro Domingos said he believed Bengio thought his could be the ethical AI company, and called him ‘a little naive’; Bengio rejected the description."
+  },
+  {
+   "id": "e26",
+   "note": "Single source, opened; the quotation is in the quotes section.",
+   "claim": "Fortune reported that Element AI, first pitched as serving small organisations that could not afford their own AI, had turned to the 2,000 largest companies in the world because its need for large data sets was prohibitive for small ones; its chief executive said smaller customers would follow. Bengio told the reporter he wanted the company to become as large as one of the technology giants. Asked whether that would perpetuate the concentration of wealth and power he had criticised, he answered that the idea was not to create one company and be the richest in the world but to change the way business is done, to make it less concentrated and more democratic. The reporter wrote that his words did not sound much different from the slogans once chosen by large technology companies."
+  },
+  {
+   "id": "e27",
+   "note": "Fortune for the boycott (single source; it reports that the university and Hanwha then gave assurances, and that Element AI's co-founders had vowed not to build AI for offensive military use). The MIT Technology Review interview of 17 November 2018 was opened; in it he also said he wanted to stop talk of an AI arms race."
+  },
+  {
+   "id": "e29",
+   "note": "MIT Technology Review and Fortune opened; the ACM announcement was not. Wikipedia gives the citation as being for conceptual and engineering breakthroughs that made deep neural networks a critical component of computing. Press coverage of the award, Fortune's included, calls the three laureates the ‘godfathers’ of deep learning, a label later extended to AI at large. He received the Killam Prize in the same year [s90]."
+  },
+  {
+   "id": "e30",
+   "note": "TechCrunch opened. The valuation was never confirmed by the company. TechCrunch noted then that the company was not forthcoming about who its customers were [s24]."
+  },
+  {
+   "id": "e31",
+   "note": "TechCrunch opened. Terms were not disclosed; TechCrunch's sources put the price at about $500 million and one source estimated that about half the staff would be affected. Nothing opened says who decided on the sale.",
+   "claim": "ServiceNow announced it would acquire Element AI; a ServiceNow spokesperson said Gagné would join the company and Bengio would become a technical advisor, that most technical staff would be kept, and that it expected to wind down most of Element AI's customers after the deal closed."
+  },
+  {
+   "id": "e32",
+   "note": "The Globe and Mail articles were not opened; this rests on Wikipedia's summary of them. No statement by Bengio on the outcome was found on the pages this atlas could open, which did not include his own site or any Canadian newspaper; that is a limit of the search and not evidence that he said nothing.",
+   "claim": "The Globe and Mail reported, from a document, that Element AI had been sold for US$230 million, far below its 2019 valuation, that the company had been running out of money and options, and that the founders saw most of the value of their holdings wiped out; some employees received termination notices within hours of the announcement. The acquisition closed on 8 January 2021."
+  },
+  {
+   "id": "e35",
+   "note": "Fortune's report of 29 March opened; it counted more than 1,100 signatories. Fortune later called him ‘the first signatory’ [s38]. Wikipedia says he endorsed the pause at a press conference. The letter itself was not opened. No pause took place. Geoffrey Hinton did not sign (see this collection's Hinton record)."
+  },
+  {
+   "id": "e36",
+   "note": "Criticism of the letter and its signatories as a group, not of Bengio by name. All three news pages opened; the authors' statement itself was not, and is paraphrased from TechCrunch's relay, which lists among the harms worker exploitation, data theft and the concentration of power. Fortune also relays Narayanan's public comment that the letter fuelled hype and would probably benefit the companies it was meant to regulate.",
+   "claim": "Timnit Gebru, Emily Bender, Angelina McMillan-Major and Margaret Mitchell published a response saying that the letter's hypothetical risks were the focus of what they called a dangerous ideology, longtermism, which ignores the harms already resulting from deployed AI systems; Sayash Kapoor and Arvind Narayanan argued that the letter dwelt on speculative threats and proposed nothing to mitigate existing harms."
+  },
+  {
+   "id": "e37",
+   "note": "The magazine described his position at that date as 'more agnostic' than Hinton's."
+  },
+  {
+   "id": "e38",
+   "note": "Fortune's relay opened; the FT article was not. His words are paraphrased here because they are known at one remove.",
+   "claim": "In an interview with the Financial Times, as relayed by Fortune, he said that competition among technology companies over AI was not healthy, that he saw danger to political systems, to democracy and to truth itself, and that humans risked losing control of more advanced systems within the decade."
+  },
+  {
+   "id": "e39",
+   "note": "Fortune's relay of the BBC interview opened; the BBC page was not, and his words are paraphrased. The reference to his life's work belongs to the headlines, not to the words relayed. By the same report and Wikipedia, the statement's signatories also included the chief executives of OpenAI and Anthropic. An author note in Fortune credits David Krueger, who trained under Bengio, with initiating the statement [s78].",
+   "claim": "He told the BBC, as Fortune relays the interview, that it was emotionally hard for people inside the field, that one could say he felt lost, and that one had to keep going and engage; in the same week he signed the Center for AI Safety's one-sentence statement that mitigating the risk of extinction from AI should be a global priority alongside pandemics and nuclear war."
+  },
+  {
+   "id": "e40",
+   "note": "Four opened articles (Fortune and MIT Technology Review, June 2023; TechCrunch, October 2024). The 2024 remark is TechCrunch's relay of a Wall Street Journal interview and is paraphrased. LeCun and Pineau also said, per MIT Technology Review, that those warning of catastrophe aimed to influence technology law; LeCun's example was OpenAI, which he described as being ahead and shutting the door behind it. The same article ties Meta's position to its open-source strategy. None of these remarks names an interest of Bengio's. Pineau's membership of Mila is from Wikipedia [s15].",
+   "claim": "Yann LeCun, then Meta's chief AI scientist, called fears of an AI takeover ‘preposterously ridiculous’, compared asking for AI safety now to asking in 1930 how to make the turbojet safe before it had been invented, and suggested that Hinton and Bengio were perhaps guilty of a failure of imagination. Joelle Pineau, Meta's vice-president of AI research, called the conversation ‘unhinged’, said the focus on future risk left little room to discuss present harms, and said that putting an infinite cost on one outcome made rational discussion of any other impossible. Meredith Whittaker, president of Signal, said there was no more evidence than in 1950 that AI would pose existential risks, that the claim was closer to an article of faith than to scientific discourse, and that it was a significant thing to cast oneself as the creator of an entity that could be more powerful than human beings. In October 2024 LeCun again dismissed, in blunt terms, the idea that AI would soon threaten humanity."
+  },
+  {
+   "id": "e41",
+   "note": "Wikipedia's table records the opposing side as the winner on a 3% shift in the audience vote. The Munk Debates' own figures were not opened."
+  },
+  {
+   "id": "e42",
+   "note": "TechCrunch's summary opened; a search summary identifies the body as the subcommittee on privacy, technology and the law. His written testimony, published on his blog, was not reachable. Amodei is the chief executive of Anthropic (see this collection's portrait of him). TechCrunch also reports Bengio's suggestion that social media accounts be restricted to identified humans."
+  },
+  {
+   "id": "e43",
+   "note": "The first two rest on Wikipedia alone; the Economist piece and the UN release were not opened. The consciousness report is described by MIT Technology Review (opened), which says no current system met the markers."
+  },
+  {
+   "id": "e44",
+   "note": "arXiv abstract page opened; the body of the paper was not read. By the research notes for this portrait the paper lists large-scale social harms and malicious use alongside loss of control."
+  },
+  {
+   "id": "e45",
+   "note": "TechCrunch opened for the announcement. The interim report rests on Wikipedia (citing TIME, not opened)."
+  },
+  {
+   "id": "e47",
+   "note": "MIT Technology Review opened for the ARIA appointment. The letter and TIME's report were not opened; the letter is known through Wikipedia. Whether the ARIA role was paid was not established."
+  },
+  {
+   "id": "e48",
+   "note": "Both originals opened. The facilitation is disclosed in the author note on the page itself; what it consisted of is not stated. His piece opens with a statement of respect for Li's scientific work. For the two op-eds, only his carries such a note on the pages as opened."
+  },
+  {
+   "id": "e49",
+   "note": "All four opened. Wiener's word for her statement is paraphrased, as in this collection's portrait of Li. TechCrunch's coverage of the bill noted that Li had reportedly founded an AI start-up that April, backed by a venture firm that strongly opposed the bill; her text as extracted for her portrait mentions no such interest. TechCrunch reported that she did not immediately respond to its request for comment; no later reply to the charge was found on the pages opened (see the Li record). Which version of the bill each text addressed was not established.",
+   "claim": "His op-ed disputed Li's account of the bill's shutdown provision: she wrote that it mandated a ‘kill switch’ for all models above a threshold; he wrote that developers must be able to shut down models ‘only if they are under their control’; Wiener later said that her piece misstated the bill, which required shutdown only of a model in the developer's possession.",
+   "sources": [
+    "s50",
+    "s51",
+    "s54",
+    "s53"
+   ]
+  },
+  {
+   "id": "e50",
+   "note": "Fortune opened. The letter's issuing body is not named in the passage read."
+  },
+  {
+   "id": "e51",
+   "note": "Bill vetoed 29 September 2024; not enacted. Wikipedia for the date; Fortune (September 2026) for their urging him to sign and for the governor's stated reason, the bill's focus on model size over actual risk."
+  },
+  {
+   "id": "e52",
+   "note": "arXiv abstract opened. Wikipedia gives 96 experts. The report was not read."
+  },
+  {
+   "id": "e53",
+   "note": "arXiv abstract opened. The abstract presents this as a proposal; it reports no built system. At Davos the previous month he had argued that the greatest risks came from giving AI systems agency, and Demis Hassabis replied that it was too late to expect developers to forgo agents [s60]."
+  },
+  {
+   "id": "e55",
+   "note": "TechCrunch and Fortune opened; LawZero's site was not reachable. Funders named at launch: Jaan Tallinn, Eric Schmidt, Open Philanthropy and the Future of Life Institute (TechCrunch); in January 2026 Fortune named the Gates Foundation, Coefficient Giving (formerly Open Philanthropy) and FLI. Amounts per donor were not found. TechCrunch says the name refers to Asimov's Zeroth Law of Robotics, and relays his remark to the Financial Times that he had little faith in OpenAI and Google to prioritise safety."
+  },
+  {
+   "id": "e57",
+   "note": "Fortune opened for both; the WSJ interview itself was not, and his words are paraphrased; see the source note on the date of the page that relays it [s68]. On 15 October the report he chairs had issued its first Key Update [s69].",
+   "claim": "He told the Wall Street Journal, as relayed by Fortune, that machines much smarter than humans and bent on their own preservation would be competitors to humanity, and on 22 October signed the Future of Life Institute's Statement on Superintelligence, which calls for a prohibition on developing superintelligence until there is broad scientific consensus that it can be done safely and strong public buy-in."
+  },
+  {
+   "id": "e60",
+   "note": "First-person interview extract, opened. The extract continues that this was human: a researcher is excited about the work and wants to see its good side, which makes for some bias against attending to what could go wrong. In the same piece he said GPT-5 was where the trend predicted and that the landscape for AI governance was ‘not good’. In November 2024 he had written, as quoted by TechCrunch, that OpenAI's ‘o’ series showed ‘a new form of computational scaling’ [s58]."
+  },
+  {
+   "id": "e61",
+   "note": "Fortune opened. Fortune notes that, by his own admission, this view is not common among researchers focused on catastrophic risk. No independent evaluation of the method was found on the pages opened. In the same interview he said that three years earlier he had had no notion of how the problem could be fixed, described his earlier inattention as what psychologists call motivated cognition, and said the change had come while thinking about whether his children would have a future."
+  },
+  {
+   "id": "e62",
+   "note": "Wikipedia for the date. Fortune places him in New Delhi during the summit, addressing an event on the report by video link. In an interview there he said countries without a trustworthy technology partner should prepare a ‘Plan B’ and warned against a world of ‘two hegemons’ [s76].",
+   "claim": "The second International AI Safety Report was released under his chairmanship ahead of the AI Impact Summit in New Delhi.",
+   "sources": [
+    "s62",
+    "s75",
+    "s76"
+   ]
+  },
+  {
+   "id": "e63",
+   "note": "Wikipedia for the vote and dates; Fortune (September 2026) independently describes him as co-chair."
+  },
+  {
+   "id": "e64",
+   "note": "Fortune opened; the podcast was not, and his words are paraphrased. The family reference is his own public statement; a different interview refers to his children [e61]. Nothing in the portrait rests on either.",
+   "claim": "Fortune relayed statements he made on a podcast in late 2025: that he should have seen the danger much earlier and had paid little attention to potentially catastrophic risks, and that the change came for him with ChatGPT and with the thought of whether a grandchild would have a future; he also said cognitive jobs would be automated first and manual trades later."
+  },
+  {
+   "id": "e65",
+   "note": "Fortune interview, opened. Fortune describes him as a long-time advocate of open source."
+  },
+  {
+   "id": "e66",
+   "note": "Fortune opened. The next day Fortune quoted him saying recent frontier models showed higher rates of misalignment than earlier ones [s81]."
+  },
+  {
+   "id": "e67",
+   "note": "NOT from an opened page: search summaries of BetaKit, The Logic and a press release. They say about a quarter must be matched by philanthropy and that most of the money is for computing in Canada. Conditions, schedule and each government's share were not established. The Globe and Mail had reported on 19 February 2026 that Ottawa planned a major investment in LawZero [s123, not opened; known through Wikipedia's citation]."
+  },
+  {
+   "id": "e68",
+   "note": "Two Fortune reports opened; the Council record was not.",
+   "claim": "As co-chair of the UN panel he briefed the UN Security Council at a session organised by France on malicious use and loss of control of advanced AI, saying that the goal was AI that could be shown to remain under human control."
+  },
+  {
+   "id": "e69",
+   "note": "Fortune opened; the paper was not, and its terms are paraphrased. Fortune records critics who think its timeline too short, among them Sayash Kapoor and Arvind Narayanan, who found that AI agents failed to produce acceptable research papers in a small test.",
+   "claim": "He was a co-author, with Geoffrey Hinton, OpenAI's chief scientist and an Anthropic co-founder among more than twenty others, of a paper warning that the automation of AI research could become self-accelerating."
+  },
+  {
+   "id": "e70",
+   "note": "Only the TechCrunch report of Sanders's speech was opened. The CBS interview is known from Wikipedia's citation and the keynote from a search listing.",
+   "claim": "CBS News published an interview with him; on 2 December Senator Bernie Sanders quoted him and Hinton at length on the Senate floor; a NeurIPS listing gives him a keynote on 5 December."
+  }
+ ],
+ "custom": [
+  {
+   "id": "e71",
+   "date": "2018-06",
+   "status": "reported",
+   "sources": [
+    "s2"
+   ],
+   "claim": "Fortune's profile described him as believing human-like AI possible but as impatient with the far-reaching ethical worries, popularised by figures such as Elon Musk, that rest on machines outsmarting people; it said he was more interested in the ethical choices of the people building and using AI.",
+   "note": "The journalist's characterisation, in an opened article; not a quotation from him."
+  },
+  {
+   "id": "e73",
+   "date": "2024-07/2025-06",
+   "status": "reported",
+   "sources": [
+    "s49",
+    "s65"
+   ],
+   "claim": "This atlas notes, as its own observation and not any source's, that two reports a year apart name one funder in common: Fortune reported in July 2024 that the Center for AI Safety, the non-profit of a proponent of SB 1047, was funded by Open Philanthropy; TechCrunch in June 2025 named Open Philanthropy among the founding funders of LawZero.",
+   "note": "Both pages opened. The order of dates runs against any inference of influence: his letter and op-ed for the bill are of August 2024, and the funding of LawZero was announced ten months later. Fortune's article also mentions organisations funded by Jaan Tallinn, an individual who was later a LawZero funder, but only in describing a list that a critic of the bill had posted. No source reports the overlap, none says that a funder directed his support for the bill, and no amounts are given."
+  },
+  {
+   "id": "e74",
+   "date": "2015",
+   "status": "disputed",
+   "sources": [
+    "s29",
+    "s12"
+   ],
+   "claim": "Jürgen Schmidhuber argued in a 2015 article that Bengio, Hinton and LeCun cite one another heavily and fail to credit earlier pioneers of the field; LeCun dismissed the charge.",
+   "note": "Wikipedia's article on Schmidhuber, used as a finding aid; his article was not opened. As Wikipedia relays it, LeCun's reply was directed at Schmidhuber and not at the citations. No finding by a society or journal against Bengio was found on the pages opened. Schmidhuber is an interested party, and so are those who answer him."
+  },
+  {
+   "id": "e76",
+   "date": "2018-06",
+   "status": "reported",
+   "sources": [
+    "s2"
+   ],
+   "claim": "In Fortune's 2018 profile he is reported as saying that governments should regulate the field more aggressively, while distributing wealth more equally and investing in education and the social safety net; rejecting a critic's description of him as naive, he said that scientists had a responsibility to engage with civil society and with governments.",
+   "note": "Opened article. The first statement is the reporter's paraphrase; the second paraphrases a quotation. Both predate the founding of LawZero by seven years."
+  },
+  {
+   "id": "e77",
+   "date": "2019/2023",
+   "status": "reported",
+   "sources": [
+    "s1",
+    "s38"
+   ],
+   "claim": "Wikipedia lists him as scientific and technical advisor to Recursion Pharmaceuticals and scientific advisor to Valence Discovery; Fortune in 2023 described him as formerly an advisor to Microsoft and a collaborator with IBM.",
+   "note": "The two advisory roles rest on Wikipedia alone, which cites a company page archived in 2019. Whether they continue, whether they were paid, and what the collaboration with IBM consisted of were not established."
+  }
+ ],
+ "sourceOverrides": {
+  "s37": {
+   "citation": "Tristan Bove, report relaying Bengio's May 2023 interview with the Financial Times (Fortune, 2023)",
+   "href": null
+  },
+  "s38": {
+   "citation": "Eleanor Pringle, report relaying Bengio's May 2023 interview with the BBC and the Center for AI Safety statement (Fortune, 2023)",
+   "href": null
+  },
+  "s39": {
+   "citation": "Jeremy Kahn, report of Yann LeCun's remarks on fears of AI takeover, June 2023 (Fortune, 2023)",
+   "href": null
+  },
+  "s40": {
+   "citation": "Melissa Heikkilä, report of remarks by Yann LeCun and Joelle Pineau on existential-risk claims, June 2023 (MIT Technology Review, 2023)",
+   "href": null
+  },
+  "s41": {
+   "citation": "Will Douglas Heaven, article on the spread of existential-risk arguments in AI, June 2023 (MIT Technology Review, 2023)",
+   "href": null
+  },
+  "s55": {
+   "citation": "Anthony Ha, report relaying Yann LeCun's interview with the Wall Street Journal, October 2024 (TechCrunch, 2024)",
+   "href": null
+  },
+  "s57": {
+   "citation": "Marco Quiroz-Gutierrez, report on a September 2024 open letter by AI scientists from several countries (Fortune, 2024)",
+   "href": null
+  },
+  "s59": {
+   "citation": "Maxwell Zeff, review of the 2024 debate over AI catastrophic-risk regulation (TechCrunch, 2025)",
+   "href": null
+  },
+  "s66": {
+   "citation": "Beatrice Nolan, report on the launch of LawZero, relaying Bengio's announcement, June 2025 (Fortune, 2025)",
+   "href": null
+  },
+  "s68": {
+   "citation": "Marco Quiroz-Gutierrez, report relaying Bengio's interview with the Wall Street Journal, autumn 2025 (Fortune, 2025)",
+   "href": null
+  },
+  "s72": {
+   "citation": "Garrison Lovely, first-person interview extracts with researchers concerned about AI risk, including Bengio, December 2025 (MIT Technology Review, 2025)",
+   "href": null
+  },
+  "s73": {
+   "citation": "Sharon Goldman, interview with Bengio on LawZero's board and his change in outlook, January 2026 (Fortune, 2026)",
+   "href": null
+  },
+  "s77": {
+   "citation": "Orianna Rosa Royle, report relaying Bengio's remarks on a podcast about employment and about his change of view, March 2026 (Fortune, 2026)",
+   "href": null
+  },
+  "s78": {
+   "citation": "David Krueger, commentary on AI agents and safety, March 2026 (Fortune (commentary), 2026)",
+   "href": null
+  },
+  "s81": {
+   "citation": "Beatrice Nolan, report on a security incident involving OpenAI models, quoting Bengio, July 2026 (Fortune, 2026)",
+   "href": null
+  },
+  "s82": {
+   "citation": "Catherina Gioino, report on AI safety legislation in Washington, September 2026 (Fortune, 2026)",
+   "href": null
+  },
+  "s83": {
+   "citation": "Eva Roytburg, report on the UN Security Council session on AI, September 2026 (Fortune, 2026)",
+   "href": null
+  },
+  "s85": {
+   "citation": "Catherina Gioino, report on a paper about the automation of AI research and on its critics, October 2026 (Fortune, 2026)",
+   "href": null
+  },
+  "s115": {
+   "citation": "Sean Silcoff, report, from a document, on the price paid for Element AI (The Globe and Mail, 2020). Not opened",
+   "href": null
+  },
+  "s116": {
+   "citation": "Sean Silcoff, two reports on the sale of Element AI and the layoffs that followed (The Globe and Mail, 2020). Not opened",
+   "href": null
+  },
+  "s124": {
+   "citation": "CBS News staff, interview with Bengio, November 2026 (CBS News, 2026). Not opened",
+   "href": null
+  },
+  "s126": {
+   "citation": "BBC News staff, interview with Bengio, May 2023 (BBC News, 2023). Not opened",
+   "href": null
+  }
+ }
+}

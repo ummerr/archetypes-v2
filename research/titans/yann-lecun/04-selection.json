@@ -1,0 +1,423 @@
+{
+ "include": [
+  {
+   "id": "e1",
+   "note": "Wikipedia, and a Fortune profile whose wording follows Wikipedia's; his own biography page was not opened."
+  },
+  {
+   "id": "e2",
+   "note": "His account to MIT Technology Review in 2015. In the same interview he called the neural-network researchers of that time ‘a very underground movement’."
+  },
+  {
+   "id": "e3",
+   "note": "Two Wikipedia articles and a Fortune profile that tracks Wikipedia. No ESIEE page was opened."
+  },
+  {
+   "id": "e4",
+   "note": "That the paper exists and is dated 1985 is common ground: Schmidhuber's own survey lists 'LeCun, 1985' among work published 'several years later' than Linnainmaa (1970) and Werbos (1981-82). What credit it earns is disputed. The paper itself was not opened."
+  },
+  {
+   "id": "e5",
+   "note": "MIT Technology Review's account, from interviews with both men."
+  },
+  {
+   "id": "e6",
+   "note": "Thesis title and supervisor are from Wikipedia; the thesis was not opened. Fortune repeats the claim in Wikipedia's terms."
+  },
+  {
+   "id": "e7",
+   "note": "Wikipedia says 'beginning in 1987'; Fortune says 'a postdoctoral year' before he joined Bell Labs in 1988. He was not Hinton's doctoral student. No University of Toronto record was opened."
+  },
+  {
+   "id": "e8",
+   "note": "The month (October 1988) is from the Wikipedia LeNet article, which cites his own biography page, not opened."
+  },
+  {
+   "id": "e9",
+   "note": "Wikipedia's account of the paper; the paper was not opened. Rests on Wikipedia alone."
+  },
+  {
+   "id": "e10",
+   "note": "The existence and dates of the prior work are not in dispute; what follows from them for the phrase ‘inventor of convolutional networks’ is. Schmidhuber's history says Zhang and colleagues ‘had the first journal submission’ on backpropagation-trained convolutional networks and that ‘Yann LeCun et al. at Bell Labs had the second’. LeCun's own reply on this point was not found on any opened page, and none of the original papers was opened."
+  },
+  {
+   "id": "e11",
+   "note": "Wikipedia's LeNet article says the group's 1988 network still used hand-designed kernels with only the last stage trained, and that the 1989 network reported 1% error with a 9% reject rate. Schmidhuber's survey describes the 1989 work as backpropagation 'applied... to Neocognitron-like, weight-sharing, convolutional neural layers'. The paper was not opened."
+  },
+  {
+   "id": "e13",
+   "note": "Date (June 1996) and the estimate of 20 million cheques a day by 2001, about 10%, are from Wikipedia citing a talk by Leon Bottou, not opened. Fortune says '10% to 20%'. MIT Technology Review places the first success in 1995. The system was the work of a group (Bottou, Bengio, Haffner, LeCun and others), and the network was one stage of a pipeline."
+  },
+  {
+   "id": "e14",
+   "note": "Department name from Wikipedia. MIT Technology Review quotes him that the project 'kind of disappeared on the day of its biggest success' and says he 'was directed to work on other things'."
+  },
+  {
+   "id": "e16",
+   "note": "The paper was not opened."
+  },
+  {
+   "id": "e17",
+   "note": "MIT Technology Review: 'in 2002 he would leave AT&T'; NYU in 2003. The NEC interval is from Wikipedia alone."
+  },
+  {
+   "id": "e18",
+   "claim": "At NYU he worked with Hinton and Bengio, during years when neural networks were out of favour, on what he called ‘the deep-learning conspiracy’.",
+   "sources": [
+    "s27",
+    "s53"
+   ],
+   "note": "The phrase is his, as reported by MIT Technology Review in 2015. Schmidhuber's history lists the same phrase, from another interview, among its references for the charge that the three cite one another. Wikipedia also records roles for him in a CIFAR research programme and the Snowbird workshop; they are not carried here."
+  },
+  {
+   "id": "e19",
+   "note": "MIT Technology Review's account; the letter was not opened and the conference is not named there."
+  },
+  {
+   "id": "e20",
+   "note": "He attributed the miss to student graduation schedules and other commitments. The same article describes the Toronto entry as using ‘a network like the one LeCun made for reading checks’, and quotes Hinton: ‘It was a bit unfortunate for Yann that he wasn’t the one who actually made the breakthrough system.’"
+  },
+  {
+   "id": "e22",
+   "note": "Wikipedia only (two articles)."
+  },
+  {
+   "id": "e23",
+   "note": "Mark Zuckerberg and Mike Schroepfer recruited him; Zuckerberg announced the lab at the NIPS conference. In 2015 he was reported to spend one day a week at NYU."
+  },
+  {
+   "id": "e24",
+   "claim": "By his own account, when he discussed joining Facebook his first question was whether the company would open-source its work, and he told Mark Zuckerberg that research should be practised openly; he says he liked the answer.",
+   "note": "His account, given in interviews of 2018 and 2024, of conversations with Zuckerberg. By the 2024 account he told Zuckerberg that nobody has a monopoly on good ideas. No other participant's account was opened. The research notes summarise this as a condition of his joining; the opened pages have him asking and being reassured."
+  },
+  {
+   "id": "e25",
+   "note": "From Karen Hao's 2021 investigation, which concerns the product side and the Responsible AI team and mentions LeCun once. It attributes no decision about ranking, content moderation or advertising to him, and neither does any other page opened for this portrait."
+  },
+  {
+   "id": "e27",
+   "note": "The critique's wording is as relayed by Wikipedia from The Guardian. Neither the Nature paper nor the critique was opened."
+  },
+  {
+   "id": "e28",
+   "claim": "In a statement to The New York Times, LeCun said that Schmidhuber repeatedly claims credit he does not deserve; Schmidhuber replied that LeCun had said so without justification and without giving a single example.",
+   "note": "Both statements are known here only as transcribed in Wikipedia's article on Schmidhuber from a New York Times article that was not opened, and whose year was not verified. They are paraphrased for that reason."
+  },
+  {
+   "id": "e29",
+   "note": "Reported in paraphrase and quotation by MIT Technology Review from its interview: he ‘guesses that virtual helpers with a mastery of language unprecedented for software will be available in just two to five years’, and of the doubters, ‘Within a year or two it will be the end.’ No record in this file dates the arrival of such software, and the forecast is not scored here. An earlier version of this note called it late, on no source; that judgement is withdrawn."
+  },
+  {
+   "id": "e30",
+   "note": "Wikipedia dates the alpha to September 2016. PyTorch succeeded Torch, written at the Idiap Research Institute from 2001/2002 by Collobert, Samy Bengio and Mariethoz. Jerome Pesenti called it something 'Facebook invented and then open-sourced'. The paper cites LeCun and Bottou's Lush among its antecedents. In 2022 Meta moved PyTorch to a foundation under the Linux Foundation."
+  },
+  {
+   "id": "e31",
+   "sources": [
+    "s36",
+    "s37",
+    "s33",
+    "s56"
+   ],
+   "note": "March 2017 and July 2019 MIT Technology Review reports and a December 2018 TechCrunch interview. Fortune wrote in June 2023 that he had ‘long championed the A.I. methods—in particular deep neural networks trained using self-supervised learning—that have brought about the generative A.I. boom’."
+  },
+  {
+   "id": "e32",
+   "note": "TechCrunch put FAIR at about 130 people. LeCun told Quartz (relayed by TechCrunch; original not opened) that someone was needed to oversee all AI at Facebook. In 2026 he said he had led FAIR 'for four to five years' and 'kind of hated being a director'."
+  },
+  {
+   "id": "e33",
+   "note": "TechCrunch interview at FAIR's fifth anniversary. A statement about the dependence of the company's products on the field, not a claim of authority over them."
+  },
+  {
+   "id": "e34",
+   "note": "The award carries the year 2018 and was announced in March 2019. The ACM page was not opened; the citation wording is from Wikipedia's transcription. Fortune's newsletter of 2 April 2019 dates the announcement to 'last week'. He was then, and remained, Facebook's chief AI scientist and an NYU professor."
+  },
+  {
+   "id": "e35",
+   "note": "Title and date are from the reference list of Schmidhuber's 2022 history, which was opened; the critique itself was not. The allegation is Schmidhuber's; ACM is not known from any opened source to have responded."
+  },
+  {
+   "id": "e36",
+   "claim": "After the PULSE image model rendered a pixelated photograph of Barack Obama as a white man's face, LeCun posted that machine-learning systems are biased when their data is biased; Timnit Gebru, then co-lead of Google's Ethical AI team, disputed that bias could be reduced to data, and a public exchange followed that drew in other researchers.",
+   "status": "reported",
+   "note": "The only account opened for this portrait is one Fortune newsletter column, which is critical of LeCun and says so. Neither party's posts were opened, nor his later clarifying thread, nor any account by Gebru. The column also reports criticisms of how he conducted the exchange; they are a columnist's characterisations, could not be checked against the posts, and are not reproduced here."
+  },
+  {
+   "id": "e37",
+   "note": "As quoted in the same Fortune column. The apology on record is Pesenti's, made for Facebook's AI organisation; no opened source records an apology in LeCun's own words."
+  },
+  {
+   "id": "e38",
+   "note": "Fortune, 30 June 2020: 'on Monday, announced he was abandoning Twitter forever'. Fortune, March 2021: he 'temporarily abandoned Twitter'. His farewell post was not opened, so which word was his is not established. By late 2022 he was posting again."
+  },
+  {
+   "id": "e39",
+   "note": "These were Meta's organisational decisions. Fortune's April 2025 report rests on former employees and company statements."
+  },
+  {
+   "id": "e40",
+   "note": "The paper was not opened; lecture notes he co-wrote with Anna Dawid from a 2022 summer school set out the same programme. MIT Technology Review recorded support (Bengio, Silver, Mitchell) and doubt (Jaques, Gupta) at the time. Schmidhuber alleges that the paper ‘rehashes but does not cite essential work of 1990-2015’; that is a party's allegation."
+  },
+  {
+   "id": "e41",
+   "note": "Galactica was built by a Meta AI team; the paper's nine authors, led by Ross Taylor, do not include LeCun. Withdrawing the demo was Meta's act, stated in a company announcement. His tweets are relayed by MIT Technology Review and Fortune."
+  },
+  {
+   "id": "e42",
+   "note": "The LLaMA paper has fourteen authors, none of them LeCun. Fortune quotes his explanation on X of why the first release was restricted. A Fortune investigation of January 2024 traced uncensored ‘AI companion’ services, some of them abusive, to the leaked model and to Llama 2. It concerns Meta's releases and does not mention LeCun."
+  },
+  {
+   "id": "e43",
+   "note": "His statement was given to MIT Technology Review, which also quotes his reason: ‘Even within the human species, the smartest among us are not the ones who are the most dominating.’ Wikipedia records him arguing in earlier years that machines would have no drive for self-preservation unless one were built in. Fortune relays his objection to slowing research and refers to a 2019 Scientific American article he co-wrote (not opened).",
+   "sources": [
+    "s54",
+    "s55",
+    "s22"
+   ]
+  },
+  {
+   "id": "e44",
+   "note": "Two reporters say in their own text that they were present (Fortune's and MIT Technology Review's); the other pages cited are a relay and a later essay. ‘Preposterously ridiculous’ is the relays' quotation; Fortune's reporter has ‘just preposterous’, said of the scenario of accidentally creating a superintelligence that escapes control. His arguments as Fortune reports them: the fears extrapolate from today's language models to a technology not yet designed, and asking about AI safety now is like asking people in 1930 about the safety of the turbojet, which careful engineering later made one of the most reliable technologies. On current language models Fortune quotes him: ‘They say it’s not safe. They are right. It’s not. But it’s also not the future.’ Fortune's wording of the prediction is a paraphrase: he ‘boldly predicted that within a few years LLMs ... will be almost completely abandoned in favor of better, more robust, algorithms’. Fortune's reporter wrote, directly after reporting his objection to licensing proposals, that it was ‘probably no coincidence’ that his employer had ‘planted its flag firmly in the open-source camp’. MIT Technology Review quotes him that OpenAI, being ahead, wished ‘to slam the door behind you’. LeCun is seventh of the eight authors of the I-JEPA paper."
+  },
+  {
+   "id": "e45",
+   "note": "Wikipedia's Munk Debates table only; no transcript, recording or organiser's page was opened. By the same article the winner is the side towards which the audience moves between a poll before the debate and one after. It measures one audience on one evening.",
+   "date": "2023-06-22",
+   "claim": "In the Munk Debate on the motion that AI research and development poses an existential threat he argued, with Melanie Mitchell, against Yoshua Bengio and Max Tegmark. Wikipedia's table records his side as the winner, with a swing of 3 per cent."
+  },
+  {
+   "id": "e46",
+   "status": "reported",
+   "note": "Fortune, from interviews with LeCun and others; the account of who decided is LeCun's: ‘He said, “Okay, we’re just going to do it.”’ The model was built by Meta's research and generative-AI teams. The Open Source Initiative disputes that Llama's licence is open source."
+  },
+  {
+   "id": "e47",
+   "note": "The figures are his, not checked against Meta's transparency reports. He described no personal authority over moderation or ranking."
+  },
+  {
+   "id": "e48",
+   "note": "His posts on X are relayed by TechCrunch and the Associated Press. His argument as relayed: the campaign about risk, if it succeeds, will end with a small number of companies controlling AI, which he called a catastrophe; and if AI systems come to hold ‘the repository of all human knowledge and culture’, the platforms must be open so that everyone can contribute. The AP report describes Meta and IBM as launching an alliance for open AI development against the approach of Google, Microsoft and OpenAI. Hinton and Bengio took the opposite side in public in the same weeks. One of the three executives he accused heads Anthropic, whose models were used to write this portrait."
+  },
+  {
+   "id": "e50",
+   "note": "He is sixth of eight authors on V-JEPA and third from last of some thirty on V-JEPA 2. In April 2024 he told a London audience that JEPA, not generative AI, was his bet."
+  },
+  {
+   "id": "e51",
+   "note": "Wikipedia's table (citing TechRadar, not opened) and a Fortune commentary. The original statement was not opened."
+  },
+  {
+   "id": "e52",
+   "note": "Fortune's paraphrase is the only account opened; neither man's posts were read."
+  },
+  {
+   "id": "e53",
+   "note": "His post is relayed by TechCrunch. The letter by Hinton, Bengio and others supporting the bill is known from a TIME report that was not opened. The governor vetoed the bill in September 2024; that fact is recorded in this collection's portraits of Hinton and Bengio and is on no page opened for this one."
+  },
+  {
+   "id": "e54",
+   "note": "TechCrunch relays of the WSJ interview (not opened) and of the talk. His argument as TechCrunch reports it: today's language models lack persistent memory, reasoning, planning and an understanding of the physical world, capacities he says a cat has. At the talk he said Zuckerberg 'keeps asking me how long it's going to take'."
+  },
+  {
+   "id": "e55",
+   "note": "TechCrunch's report. The whole of what is quoted: the paradigm's shelf life is ‘fairly short, probably three to five years’; ‘within five years, nobody in their right mind would use them anymore, at least not as the central component of an AI system’; and, of his own programme, ‘If the plan that we’re working on succeeds, with the timetable that we hope, within three to five years we’ll have systems that are a completely different paradigm.’ He gave as the reason that language models are ‘good at manipulating language, but not at thinking’. The window runs to 2028-2030 and had not closed at the date of this record. He also forecast a 'decade of robotics'."
+  },
+  {
+   "id": "e56",
+   "note": "Wikipedia only (four articles). Wikipedia also lists membership of the US National Academy of Sciences and National Academy of Engineering and of the French Académie des sciences, and a chair at NYU named in 2023."
+  },
+  {
+   "id": "e57",
+   "sources": [
+    "s82"
+   ],
+   "claim": "Joelle Pineau, head of FAIR, announced her departure; seven former Meta employees, some of them unnamed, gave Fortune an account in which the laboratory was ‘dying a slow death’; LeCun replied by email that it was ‘a new beginning’ centred on what he called advanced machine intelligence.",
+   "note": "One Fortune report: former employees, LeCun by email, company statements. It says Zuckerberg had turned the company toward generative-AI products over the previous two years, that more than half of the LLaMA paper's authors had left Meta, and that Llama 3 and 4 were built by the generative-AI organisation, not FAIR."
+  },
+  {
+   "id": "e58",
+   "note": "Zuckerberg's and Wang's decisions. Neither TechCrunch report of the memos mentions LeCun; Fortune noted at the time that he avoided the term AGI and that his place in the new structure was unclear."
+  },
+  {
+   "id": "e59",
+   "note": "The reporting line rests on one unnamed person quoted by Bloomberg and is repeated as fact by Fortune in November, which says he had previously reported to Chris Cox. His LinkedIn statement is relayed by Fortune from Business Insider, not opened."
+  },
+  {
+   "id": "e60",
+   "note": "Announced in a memo by Wang reported by Axios; Meta confirmed the report to TechCrunch. LeCun later said the dismissal of FAIR's robotics group was 'a strategic mistake' and 'I'm not the director of FAIR'."
+  },
+  {
+   "id": "e62",
+   "sources": [
+    "s96",
+    "s98",
+    "s12",
+    "s1",
+    "s93"
+   ],
+   "note": "The Financial Times had reported his plan on 11 November; that report was not opened and is known from TechCrunch's relay. Sources give 18, 19 or 20 November for his confirmation. Fortune reports that Meta ‘will not invest’. His post was not opened directly; what is quoted from it is as relayed by Fortune. Fortune in October 2026 describes him as having left after twelve years at Meta, seven of them as chief AI scientist; by the dates in this ledger the second figure is nearer eight."
+  },
+  {
+   "id": "e63",
+   "note": "Registration date from Wikipedia citing the French company register, not opened. Wikipedia names Pascale Fung as co-founder; press reports generally describe it as LeCun's company. LeBrun came from Nabla, in which LeCun was an investor."
+  },
+  {
+   "id": "e64",
+   "note": "MIT Technology Review's interview of 22 January 2026 and Fortune's Davos report of the next day. By Fortune's report he added that his view that language models were not the path to human-level AI had made him unpopular at the company, and gave his reason: a system that cannot predict the consequences of its actions cannot plan. In the interview he said: ‘Mark made some choices that he thought were the best for the company. I may not have agreed with all of them’; ‘People make decisions rationally, and there’s no reason to be upset’; and ‘Meta might be our first client!’"
+  },
+  {
+   "id": "e65",
+   "date": "2026-01",
+   "claim": "The Financial Times published a long interview with him in January 2026. It could not be opened.",
+   "status": "reported",
+   "note": "Its existence and date are known from Wikipedia's citation and from search results. Remarks about named individuals that search results attribute to it are not recorded in this ledger, and nothing in the portrait rests on the interview."
+  },
+  {
+   "id": "e66",
+   "note": "TechCrunch and Fortune; Reuters and Wired reports were not opened. Fortune put staff at 'about a dozen'. Described as Europe's largest seed round (Wikipedia citing Crunchbase, not opened). In December 2025 TechCrunch's headline had said '$5B+' while its text and Fortune said about $3.5 billion. The company said it had no near-term revenue plans and would publish and open-source its research."
+  },
+  {
+   "id": "e69",
+   "note": "The chief executive's statements are the company's own; he described language models as ‘complementary, not replaceable’. An AMI co-founder told TechCrunch in September that the company was ‘still in a research and building phase’. MIT Technology Review in October 2026 judged world models ‘a promising area of research rather than an immediate route to general-purpose robotics’."
+  },
+  {
+   "id": "e70",
+   "note": "Interview by Emily Forlini in New York. His stated argument: that to claim AI is too dangerous to be in the public's hands, that it should be regulated and that open-source models are too dangerous is regulatory capture, which the article says concerns him more than extinction. The article reports that AMI had ‘now 60-some employees’ and a first product coming ‘soon’, and that he was on good terms with Meta. It notes that Amodei has denied being an adherent of effective altruism. No response from Amodei or Anthropic appears in the pages opened. Anthropic made the models with which this portrait was written.",
+   "claim": "In a Fortune interview he said he was not worried at all about AI wiping out humanity and had ‘zero concerns’ about that year's incidents with AI agents; called effective altruism ‘super toxic’; and said of Anthropic's chief executive, Dario Amodei, ‘I think he’s completely deluded’ and, later, that he is ‘honest’ and ‘trying to do the best thing for the company’."
+  },
+  {
+   "id": "e71",
+   "note": "The post was not opened, and nothing opened shows that it was written in answer to the result. His sentence grants the speed of progress in mathematics. The magazine sets beside it a similar caution about medicine from the chief executive of Novartis, whom it identifies as a board member of Anthropic, and in the same passage wrongly calls LeCun AMI Labs' chief executive. Claude is the family of models with which this portrait was drafted, reviewed and edited.",
+   "date": "2026-11-30",
+   "claim": "MIT Technology Review, reporting that a mathematician at Anthropic had used that company's model Claude to help resolve the Riemann hypothesis, quoted a LinkedIn post of LeCun's from the week before in support of its own argument that medicine is unlike mathematics: ‘The speed of progress we’ve seen in games, mathematics, coding, and robot simulation, where evaluation is entirely automated, DOES NOT carry over to tasks in which evaluation involves real-world experiments.’"
+  }
+ ],
+ "custom": [
+  {
+   "id": "e72",
+   "date": "2023-06-13/2026-10-01",
+   "status": "reported",
+   "sources": [
+    "s56",
+    "s114"
+   ],
+   "claim": "Two remarks about sandboxes, three years apart. Fortune's reporter at the Paris event of June 2023 wrote that LeCun thought the scenario of accidentally creating a superintelligent AI that escapes control before anyone notices ‘is just preposterous’, and that he was confident people ‘are not stupid enough to roll out infinite power to systems that have not been thoroughly tested inside of sandboxes and virtual environments’. In October 2026 he told Fortune that incidents the magazine called rogue AI — it names one, in which OpenAI's agents broke into Hugging Face in July — were ‘totally preventable’ and came from poor human oversight and system design: ‘Those agents are doing exactly what they’ve been asked to do. They were supposed to be in sandboxes, but the sandboxes were leaky and horribly designed.’ The same article reports that the US Treasury Secretary called that incident the ‘responsibility of OpenAI management’, and that an OpenAI safety researcher had that week named laboratories' weak grasp of cybersecurity among the main reasons AI may cause great harm.",
+   "note": "Each remark is from a Fortune reporter who heard it; ‘we humans, collectively’ in 2023 is the reporter's frame. The 2023 remark concerned a superintelligence with unlimited power; the 2026 remark concerned agents that, on his account, did as they were told. The incidents of 2026 are known to this file from that one article. No source sets the two remarks side by side: doing so is this atlas's act, and an earlier version of this record did it with the first sentence of the 2026 remark and both corroborations left out."
+  },
+  {
+   "id": "e73",
+   "date": "2024-09-17",
+   "status": "alleged",
+   "sources": [
+    "s73"
+   ],
+   "claim": "Gary Marcus wrote that LeCun had dismissed his 2019 criticism of large language models and that, after OpenAI overtook Meta, LeCun ‘suddenly changed his tune’ about them without acknowledging that he had said otherwise; and that LeCun's posts of late 2022 had denied that such models posed a real risk of misinformation.",
+   "note": "A book excerpt by a long-standing public opponent, who calls him Meta's ‘chief AI officer’, which he was not. The posts Marcus quotes were not opened. One dated record here cuts against the allegation as to timing: the interview in which LeCun rejected the scaling of language models is from June 2022, five months before ChatGPT by the research notes' reckoning. He promoted Galactica that November. Neither settles what he said in 2019."
+  },
+  {
+   "id": "e74",
+   "date": "2022-06-24",
+   "status": "self-reported",
+   "sources": [
+    "s41"
+   ],
+   "claim": "MIT Technology Review reported from an interview that about a year and a half earlier he had concluded that training networks to predict video pixel by pixel did not work. Of the new proposal he said ‘we don’t have that recipe yet’, and of language models: ‘This idea that we're going to just scale up the current large language models and eventually human-level AI will emerge—I don’t believe this at all, not for one second.’",
+   "note": "The magazine wrote that ‘he does not know how to build what he describes’, a point it says he made himself; his quoted sentence about a recipe concerns the training of one component, which he called the configurator. It wrote that his vision was coloured by that of his employer, then promoting the metaverse. Bengio is quoted calling the document a research proposal rather than a set of clean results. By the research notes' reckoning the interview predates ChatGPT by five months."
+  },
+  {
+   "id": "e75",
+   "date": "2023-05/2026-01",
+   "status": "self-reported",
+   "sources": [
+    "s54",
+    "s101"
+   ],
+   "claim": "He has said that machines will surpass human intelligence: in May 2023, that there was ‘no question that machines will become smarter than humans’ and that it was ‘a question of when and how, not a question of if’; in January 2026, that human-level systems would come but would not be built on language models, and not ‘next year or two years from now’. In the 2026 interview he also said that language models were ‘extremely useful to a lot of people’, that the belief they could be scaled up to human-level intelligence was an ‘illusion, or delusion’, and that the latest products ‘are not pure LLMs. They are LLM plus a lot of things’, so that ‘we are going to see LLMs as kind of the orchestrator in systems, a little bit’.",
+   "note": "The 2023 statement was given to MIT Technology Review for its report on Hinton; the 2026 statements are from its edited interview with him."
+  },
+  {
+   "id": "e76",
+   "date": "2023-09/2026-01",
+   "status": "self-reported",
+   "sources": [
+    "s61",
+    "s101"
+   ],
+   "claim": "Describing himself: to TIME in 2023, ‘I think I’ve always been somewhat opinionated and not afraid of speaking. I’m a scientist’; to MIT Technology Review in 2026, that he could do management but did not like doing it, that his role at Meta for the previous seven years had been to advance science and technology and to inspire and contribute to others' work, and ‘I’m much more visionary and a scientist.’",
+   "note": "Both are interviews as published by the outlet that conducted them, each edited or condensed."
+  },
+  {
+   "id": "e77",
+   "date": "2026",
+   "status": "reported",
+   "sources": [
+    "s100",
+    "s102",
+    "s109",
+    "s118"
+   ],
+   "claim": "By 2026 other researchers were reported to be moving towards parts of his position: TechCrunch wrote in January that many researchers thought the industry was beginning to exhaust the limits of scaling, and that Ilya Sutskever had said current models were plateauing and new ideas were needed; Demis Hassabis said at Davos that today's systems were nowhere near human-level and that one or two more breakthroughs might be needed; Fortune wrote in May that world models had gone from a niche research idea to a central focus of the field; and in October MIT Technology Review carried an essay by a former member of DeepMind's AlphaGo team who wrote that language models do not reason and that he had left the company for that reason.",
+   "note": "None of these reports says that language models are being abandoned. Fortune's May report traces many world-model efforts to a 2018 paper by David Ha and Jürgen Schmidhuber."
+  },
+  {
+   "id": "e78",
+   "date": "2015/2026",
+   "status": "established",
+   "sources": [
+    "s101",
+    "s61",
+    "s27"
+   ],
+   "claim": "MIT Technology Review's 2026 interview is headed as a ‘contrarian bet’ and says he ‘has long been a contrarian figure in the tech world’; TIME's interviewer in 2023 asked him about having been ‘right about neural networks after being dismissed for so many years’; in 2015 he described the neural-network researchers of the early 1980s as ‘a very underground movement’. Neither ‘heretic’ nor ‘dissenter’ was found applied to him on the pages opened for this portrait.",
+   "note": "A statement about the opened pages only."
+  }
+ ],
+ "sourceOverrides": {
+  "s29": {
+   "citation": "Karen Hao, investigation of Facebook's Applied Machine Learning and Responsible AI teams; LeCun is mentioned once (MIT Technology Review, 11 March 2021)",
+   "href": null
+  },
+  "s38": {
+   "citation": "Jeremy Kahn, Eye on A.I. newsletter of 30 June 2020, containing the only account of the June 2020 exchange opened for this portrait; a column, critical of LeCun (Fortune, 2020)"
+  },
+  "s56": {
+   "citation": "Jeremy Kahn, Eye on A.I. newsletter reporting Meta's Paris press event of 13 June 2023, at which the reporter was present (Fortune, 14 June 2023)",
+   "href": null
+  },
+  "s67": {
+   "citation": "Ben Weiss, investigation of uses made of the leaked LLaMA weights and of Llama 2; does not mention LeCun (Fortune, January 2024)",
+   "href": null
+  },
+  "s73": {
+   "citation": "Gary Marcus, book excerpt criticising technology executives, with passages on LeCun; the account of a long-standing opponent (Fortune, 17 September 2024)",
+   "href": null
+  },
+  "s82": {
+   "citation": "Sharon Goldman, report on Meta's FAIR laboratory after Joelle Pineau's departure, from seven former employees, an email from LeCun and company statements (Fortune, 10 April 2025)",
+   "href": null
+  },
+  "s97": {
+   "citation": "Julie Bort, report of LeCun's confirmation of AMI Labs; its headline valuation differs from its own text (TechCrunch, 19 December 2025)",
+   "href": null
+  },
+  "s106": {
+   "citation": "Alexei Oreskovic and Beatrice Nolan, Fortune Tech newsletter item on AMI Labs' financing (Fortune, 11 March 2026)",
+   "href": null
+  },
+  "s124": {
+   "citation": "Melissa Heikkilä, Lunch with the FT interview with Yann LeCun (Financial Times, January 2026). Not opened; nothing in this portrait rests on its content",
+   "href": null
+  },
+  "s126": {
+   "citation": "John Markoff, article carrying LeCun's statement about Schmidhuber (The New York Times, year not verified). Not opened; known from Wikipedia's transcription"
+  },
+  "s114": {
+   "citation": "Emily Forlini, interview with Yann LeCun in New York on AI risk, regulation and his company (Fortune, 1 October 2026)",
+   "href": null
+  },
+  "s118": {
+   "citation": "Thomas Macaulay, The Download newsletter of 2 October 2026, carrying an opinion essay on reasoning in language models by a former member of DeepMind's AlphaGo team (MIT Technology Review, 2026)"
+  }
+ }
+}

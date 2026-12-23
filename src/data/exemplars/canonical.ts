@@ -372,6 +372,24 @@ export const CANONICAL_EXEMPLARS: ExemplarEntry[] = [
     aliases: ["Sam Altman", "Samuel Harris Altman"],
   },
   {
+    slug: "timnit-gebru",
+    displayName: "Timnit Gebru",
+    kind: "historical",
+    aliases: ["Timnit Gebru", "Timnit Gebru, PhD"],
+  },
+  {
+    slug: "yann-lecun",
+    displayName: "Yann LeCun",
+    kind: "historical",
+    aliases: ["Yann LeCun", "Yann André LeCun"],
+  },
+  {
+    slug: "yoshua-bengio",
+    displayName: "Yoshua Bengio",
+    kind: "historical",
+    aliases: ["Yoshua Bengio", "Yoshua Bengio, OC"],
+  },
+  {
     slug: "satya-nadella",
     displayName: "Satya Nadella",
     kind: "historical",

@@ -131,6 +131,36 @@ export const TITANS_MANIFEST: ManifestEntry[] = [
     publication: "provisional",
     note: "Most opened reporting is from one outlet. His book, the federal review board's report and the proxy statements were not opened; life before 2011 rests largely on Wikipedia. Starting epithet 'The Renewing King' was tested and dropped.",
   },
+  {
+    slug: "yoshua-bengio",
+    research: true,
+    interpretive: true,
+    adversarial: true,
+    editorial: true,
+    verifiedOn: "2026-12-22",
+    publication: "provisional",
+    note: "Written with models from a company whose views on AI risk are close to his; assume a tilt in his favour. His own essays and testimony, his institute's site and the Canadian press were not reachable. Two earlier titles were tested and dropped.",
+  },
+  {
+    slug: "yann-lecun",
+    research: true,
+    interpretive: true,
+    adversarial: true,
+    editorial: true,
+    verifiedOn: "2026-12-22",
+    publication: "provisional",
+    note: "Written with models from a company whose positions he publicly rejects; assume the tilt runs against him. His own posts, papers and a 2026 interview were not opened. Two earlier titles were tested and dropped.",
+  },
+  {
+    slug: "timnit-gebru",
+    research: true,
+    interpretive: true,
+    adversarial: true,
+    editorial: true,
+    verifiedOn: "2026-12-22",
+    publication: "provisional",
+    note: "Written with models from a company she has publicly criticised; assume the tilt runs against her. Her papers, the primary documents of the 2020 dispute and two long profiles were not opened. Two earlier titles were tested and dropped.",
+  },
 ];
 
 // Next in the queue (Section 6 priority briefs), in intended order:

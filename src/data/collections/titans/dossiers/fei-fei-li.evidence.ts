@@ -773,6 +773,16 @@ export const FEI_FEI_LI_EVIDENCE: EvidenceRecord[] = [
       "s67"
     ],
     "note": "Outlets' assessments. The column's subject was the secrecy of companies in this field. At the sale the company had one commercial product, with subscription tiers up to $95 a month."
+  },
+  {
+    "id": "e107",
+    "date": "2017-02-22",
+    "claim": "Her laboratory posted to arXiv the paper ‘Using Deep Learning and Google Street View to Estimate the Demographic Makeup of the US’, with her doctoral student Timnit Gebru as first of seven authors and Li as last; it estimated the income, race, education and voting patterns of American precincts from the cars detected in 50 million Street View images. In an interview of February 2018 the first author said that this work was what made her want to study fairness, because she needed to understand its possible repercussions, surveillance among them.",
+    "status": "reported",
+    "sources": [
+      "s31"
+    ],
+    "note": "Added in the edit of the portrait of Timnit Gebru in this collection, whose review found that the paper was entered only under the first author's name. Wikipedia's article on Gebru, opened for this portrait, records the paper, its seven authors and its journal publication in December 2017. The abstract (arXiv:1702.06683) and the interview (MIT Technology Review, 14 February 2018) were opened in the research for that portrait and are cited there, with links, as its records e13 and e101; neither is in this portrait's source list. The abstract, the only part of the paper read, gives the resolution as the single precinct, about a thousand people, identifies no individual, offers the method as a cheaper and faster complement to the census survey, and says nothing of consent or of misuse. No statement by Li about the paper was found."
   }
 ];
 
